@@ -18,113 +18,113 @@ Wersja uzupełniona o materiały do 11 grudnia 2026 r.
 
 ## Spis treści
 
-- [1. Wprowadzenie do przedmiotu i architektury sieci komputerowych](#1-wprowadzenie-do-przedmiotu-i-architektury-sieci-komputerowych)
-  - [1.1. Zakres opracowania i hierarchia źródeł](#11-zakres-opracowania-i-hierarchia-źródeł)
-  - [1.2. Geneza internetu, ARPANET i dokumenty RFC](#12-geneza-internetu-arpanet-i-dokumenty-rfc)
-  - [1.3. Organizacje zarządzające zasobami internetu](#13-organizacje-zarządzające-zasobami-internetu)
-    - [Hierarchia przydziału zasobów internetowych](#hierarchia-przydziału-zasobów-internetowych)
-  - [1.4. Klasyfikacja sieci ze względu na zasięg geograficzny](#14-klasyfikacja-sieci-ze-względu-na-zasięg-geograficzny)
-- [2. Warstwa fizyczna, topologie i media transmisyjne](#2-warstwa-fizyczna-topologie-i-media-transmisyjne)
-  - [2.1. Topologia fizyczna a topologia logiczna](#21-topologia-fizyczna-a-topologia-logiczna)
-  - [2.2. Media transmisyjne i złącza kablowe](#22-media-transmisyjne-i-złącza-kablowe)
-  - [2.3. Jednostki przepustowości i obliczenia czasu transmisji](#23-jednostki-przepustowości-i-obliczenia-czasu-transmisji)
-- [3. Modele referencyjne ISO/OSI i TCP/IP oraz klasyfikacja urządzeń](#3-modele-referencyjne-isoosi-i-tcpip-oraz-klasyfikacja-urządzeń)
-  - [3.1. Model odniesienia ISO/OSI (7 warstw)](#31-model-odniesienia-isoosi-7-warstw)
-  - [3.2. Model TCP/IP (DoD) a model ISO/OSI](#32-model-tcpip-dod-a-model-isoosi)
-  - [3.3. Enkapsulacja i dekapsulacja danych](#33-enkapsulacja-i-dekapsulacja-danych)
-  - [3.4. Klasyfikacja urządzeń sieciowych według warstw \[Wykład\]](#34-klasyfikacja-urządzeń-sieciowych-według-warstw-wykład)
-- [4. Warstwa łącza danych: Ethernet, adresacja MAC i protokół ARP](#4-warstwa-łącza-danych-ethernet-adresacja-mac-i-protokół-arp)
-  - [4.1. Budowa ramki Ethernet II oraz ramki tagowanej IEEE 802.1Q](#41-budowa-ramki-ethernet-ii-oraz-ramki-tagowanej-ieee-8021q)
-  - [4.2. MTU i ramki Jumbo (Jumbo Frames)](#42-mtu-i-ramki-jumbo-jumbo-frames)
-  - [4.3. Adres fizyczny MAC (Media Access Control)](#43-adres-fizyczny-mac-media-access-control)
-  - [4.4. Protokół ARP (Address Resolution Protocol) oraz NDP](#44-protokół-arp-address-resolution-protocol-oraz-ndp)
-- [5. Przełączanie (Switching), sieci VLAN i kontrola pętli (STP)](#5-przełączanie-switching-sieci-vlan-i-kontrola-pętli-stp)
-  - [5.1. Zasada działania przełącznika (Switcha) i tablica adresów MAC](#51-zasada-działania-przełącznika-switcha-i-tablica-adresów-mac)
-  - [5.2. Domeny kolizyjne i domeny rozgłoszeniowe](#52-domeny-kolizyjne-i-domeny-rozgłoszeniowe)
-  - [5.3. Architektura łączenia przełączników w sieci L2 \[Wykład / Tablica\]](#53-architektura-łączenia-przełączników-w-sieci-l2-wykład-tablica)
-  - [5.4. Sieci wirtualne VLAN (IEEE 802.1Q) \[Wykład / Tablica\]](#54-sieci-wirtualne-vlan-ieee-8021q-wykład-tablica)
-  - [5.5. Pętle w warstwie 2 i protokoły z rodziny STP (Spanning Tree Protocol)](#55-pętle-w-warstwie-2-i-protokoły-z-rodziny-stp-spanning-tree-protocol)
-- [6. Warstwa sieciowa: adresowanie IPv4, podsieci (CIDR/VLSM) i IPv6](#6-warstwa-sieciowa-adresowanie-ipv4-podsieci-cidrvlsm-i-ipv6)
-  - [6.1. Budowa adresu IPv4 i klasy historyczne](#61-budowa-adresu-ipv4-i-klasy-historyczne)
-  - [6.2. Specjalne i zarezerwowane zakresy adresów IPv4](#62-specjalne-i-zarezerwowane-zakresy-adresów-ipv4)
-  - [6.3. CIDR, formaty zapisu maski podsieci oraz obliczanie adresów](#63-cidr-formaty-zapisu-maski-podsieci-oraz-obliczanie-adresów)
-  - [6.4. Podział na podsieci o zmiennej długości maski (VLSM)](#64-podział-na-podsieci-o-zmiennej-długości-maski-vlsm)
-  - [6.5. Protokół IPv6 (Internet Protocol version 6)](#65-protokół-ipv6-internet-protocol-version-6)
-- [7. Protokoły pomocnicze warstwy sieciowej i autokonfiguracja: ICMP, IGMP, DHCP](#7-protokoły-pomocnicze-warstwy-sieciowej-i-autokonfiguracja-icmp-igmp-dhcp)
-  - [7.1. Protokół ICMP (Internet Control Message Protocol)](#71-protokół-icmp-internet-control-message-protocol)
-  - [7.2. Protokół IGMP (Internet Group Management Protocol)](#72-protokół-igmp-internet-group-management-protocol)
-  - [7.3. Protokół DHCP (Dynamic Host Configuration Protocol) i SLAAC](#73-protokół-dhcp-dynamic-host-configuration-protocol-i-slaac)
-- [8. Routing statyczny, dynamiczny oraz komunikacja między VLAN-ami](#8-routing-statyczny-dynamiczny-oraz-komunikacja-między-vlan-ami)
-  - [8.1. Komunikacja między VLAN-ami (Inter-VLAN Routing) \[Wykład / Tablica\]](#81-komunikacja-między-vlan-ami-inter-vlan-routing-wykład-tablica)
-  - [8.1.1. Topologia H1–H6, RT1–RT5 i przełącznik rdzeniowy](#811-topologia-h1h6-rt1rt5-i-przełącznik-rdzeniowy)
-  - [8.1.2. Połączony schemat routingu statycznego i NAT z tablicy](#812-połączony-schemat-routingu-statycznego-i-nat-z-tablicy)
-  - [8.2. Tablica routingu: trasy Connected, statyczne i dynamiczne oraz AD](#82-tablica-routingu-trasy-connected-statyczne-i-dynamiczne-oraz-ad)
-  - [8.3. Protokoły routingu dynamicznego: OSPF, BGP i IS-IS](#83-protokoły-routingu-dynamicznego-ospf-bgp-i-is-is)
-    - [8.3.7. Materiał do samodzielnego przygotowania](#837-materiał-do-samodzielnego-przygotowania)
-      - [8.3.7.1. BGP w praktyce operatorskiej: sesja, prefiksy i polityka](#8371-bgp-w-praktyce-operatorskiej-sesja-prefiksy-i-polityka)
-      - [8.3.7.2. Schematy topologii BGP z tablicy: kolejne etapy](#8372-schematy-topologii-bgp-z-tablicy-kolejne-etapy)
-  - [8.4. Technologie operatorskie: MPLS oraz VPLS](#84-technologie-operatorskie-mpls-oraz-vpls)
-- [9. Warstwa transportowa: protokoły TCP i UDP oraz fragmentacja IP](#9-warstwa-transportowa-protokoły-tcp-i-udp-oraz-fragmentacja-ip)
-  - [9.1. Porównanie protokołów TCP i UDP](#91-porównanie-protokołów-tcp-i-udp)
-  - [9.2. Mechanizm działania TCP: 3-Way Handshake, flagi i potwierdzenia ACK](#92-mechanizm-działania-tcp-3-way-handshake-flagi-i-potwierdzenia-ack)
-  - [9.3. Zakresy portów i zestawienie portów znanych usług \[Wykład\]](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład)
-  - [9.4. Fragmentacja pakietów IP (IPv4 a IPv6)](#94-fragmentacja-pakietów-ip-ipv4-a-ipv6)
-- [10. Warstwa aplikacji, system nazw domenowych (DNS) i protokół HTTP](#10-warstwa-aplikacji-system-nazw-domenowych-dns-i-protokół-http)
-  - [10.1. System nazw domenowych DNS (Domain Name System)](#101-system-nazw-domenowych-dns-domain-name-system)
-  - [10.2. Przebieg połączenia HTTP/HTTPS krok po kroku \[Wykład\]](#102-przebieg-połączenia-httphttps-krok-po-kroku-wykład)
-- [11. Bezpieczeństwo sieciowe, NAT, Firewalle oraz praktyka inżynierska (NOC)](#11-bezpieczeństwo-sieciowe-nat-firewalle-oraz-praktyka-inżynierska-noc)
-  - [11.1. Translacja adresów sieciowych NAT / PAT \[Tablica / notatki\]](#111-translacja-adresów-sieciowych-nat-pat-tablica-notatki)
-  - [11.2. Zapory sieciowe (Firewalle) i listy kontroli dostępu (ACL)](#112-zapory-sieciowe-firewalle-i-listy-kontroli-dostępu-acl)
-  - [11.3. Bezpieczeństwo w warstwie 2: IEEE 802.1X oraz MACsec (802.1AE) \[Wykład\]](#113-bezpieczeństwo-w-warstwie-2-ieee-8021x-oraz-macsec-8021ae-wykład)
-  - [11.4. Praktyka eksploatacji sieci produkcyjnych: Okna serwisowe i NOC \[Wykład\]](#114-praktyka-eksploatacji-sieci-produkcyjnych-okna-serwisowe-i-noc-wykład)
-- [12. Diagnostyka warstwowa sieci (metodyka L1 → L7) \[Wykład\]](#12-diagnostyka-warstwowa-sieci-metodyka-l1-l7-wykład)
-  - [12.1. Metodyka diagnostyki od L1 do L7](#121-metodyka-diagnostyki-od-l1-do-l7)
-  - [12.2. Pytanie z wykładu: adresacja IP jest poprawna, ale ping nie działa — co sprawdzić?](#122-pytanie-z-wykładu-adresacja-ip-jest-poprawna-ale-ping-nie-działa-co-sprawdzić)
-  - [12.3. Laboratorium sieciowe w Linuxie: plan pracy i testy usług](#123-laboratorium-sieciowe-w-linuxie-plan-pracy-i-testy-usług)
-- [13. Słownik najważniejszych pojęć, skrótów i protokołów](#13-słownik-najważniejszych-pojęć-skrótów-i-protokołów)
-  - [13.1. ACL](#term-access-control-list)
-  - [13.2. ARP](#term-arp)
-  - [13.3. AS](#term-as)
-  - [13.4. ASN](#term-asn)
-  - [13.5. BGP](#term-bgp)
-  - [13.6. BPDU](#term-bpdu)
-  - [13.7. CAM](#term-cam)
-  - [13.8. FDB](#term-fdb)
-  - [13.9. CIDR](#term-cidr)
-  - [13.10. CRC](#term-crc)
-  - [13.11. FCS](#term-fcs)
-  - [13.12. CSMA/CD](#term-csmacd)
-  - [13.13. DHCP](#term-dhcp)
-  - [13.14. DNS](#term-dns)
-  - [13.15. EtherType](#term-ethertype)
-  - [13.16. FIB](#term-fib)
-  - [13.17. ICMP](#term-icmp)
-  - [13.18. IGMP](#term-igmp)
-  - [13.19. IPsec](#term-ipsec)
-  - [13.20. MAC](#term-mac)
-  - [13.21. MACsec](#term-macsec)
-  - [13.22. MPLS](#term-mpls)
-  - [13.23. MSS](#term-mss)
-  - [13.24. MTU](#term-mtu)
-  - [13.25. NAT](#term-nat)
-  - [13.26. PAT](#term-pat)
-  - [13.27. NDP](#term-ndp)
-  - [13.28. NGFW](#term-ngfw)
-  - [13.29. NOC](#term-noc)
-  - [13.30. OSPF](#term-ospf)
-  - [13.31. PDU](#term-pdu)
-  - [13.32. RFC](#term-rfc)
-  - [13.33. RSTP](#term-rstp)
-  - [13.34. SFD](#term-sfd)
-  - [13.35. STP](#term-stp)
-  - [13.36. VLAN](#term-vlan)
-  - [13.37. VPLS](#term-vpls)
-  - [13.38. VXLAN](#term-vxlan)
-  - [13.39. WAF](#term-waf)
-  - [13.40. Unicast](#term-unicast)
-  - [13.41. Broadcast](#term-broadcast)
-  - [13.42. Multicast](#term-multicast)
-- [14. Najważniejsze informacje i zagadnienia do powtórki](#14-najważniejsze-informacje-i-zagadnienia-do-powtórki)
+- [Wprowadzenie do przedmiotu i architektury sieci komputerowych](#sec-1)
+  - [Zakres opracowania i hierarchia źródeł](#sec-1-1)
+  - [Geneza internetu, ARPANET i dokumenty RFC](#sec-1-2)
+  - [Organizacje zarządzające zasobami internetu](#sec-1-3)
+    - [Hierarchia przydziału zasobów internetowych](#sec-1-3-1)
+  - [Klasyfikacja sieci ze względu na zasięg geograficzny](#sec-1-4)
+- [Warstwa fizyczna, topologie i media transmisyjne](#sec-2)
+  - [Topologia fizyczna a topologia logiczna](#sec-2-1)
+  - [Media transmisyjne i złącza kablowe](#sec-2-2)
+  - [Jednostki przepustowości i obliczenia czasu transmisji](#sec-2-3)
+- [Modele referencyjne ISO/OSI i TCP/IP oraz klasyfikacja urządzeń](#sec-3)
+  - [Model odniesienia ISO/OSI (7 warstw)](#sec-3-1)
+  - [Model TCP/IP (DoD) a model ISO/OSI](#sec-3-2)
+  - [Enkapsulacja i dekapsulacja danych](#sec-3-3)
+  - [Klasyfikacja urządzeń sieciowych według warstw \[Wykład\]](#sec-3-4)
+- [Warstwa łącza danych: Ethernet, adresacja MAC i protokół ARP](#sec-4)
+  - [Budowa ramki Ethernet II oraz ramki tagowanej IEEE 802.1Q](#sec-4-1)
+  - [MTU i ramki Jumbo (Jumbo Frames)](#sec-4-2)
+  - [Adres fizyczny MAC (Media Access Control)](#sec-4-3)
+  - [Protokół ARP (Address Resolution Protocol) oraz NDP](#sec-4-4)
+- [Przełączanie (Switching), sieci VLAN i kontrola pętli (STP)](#sec-5)
+  - [Zasada działania przełącznika (Switcha) i tablica adresów MAC](#sec-5-1)
+  - [Domeny kolizyjne i domeny rozgłoszeniowe](#sec-5-2)
+  - [Architektura łączenia przełączników w sieci L2 \[Wykład / Tablica\]](#sec-5-3)
+  - [Sieci wirtualne VLAN (IEEE 802.1Q) \[Wykład / Tablica\]](#sec-5-4)
+  - [Pętle w warstwie 2 i protokoły z rodziny STP (Spanning Tree Protocol)](#sec-5-5)
+- [Warstwa sieciowa: adresowanie IPv4, podsieci (CIDR/VLSM) i IPv6](#sec-6)
+  - [Budowa adresu IPv4 i klasy historyczne](#sec-6-1)
+  - [Specjalne i zarezerwowane zakresy adresów IPv4](#sec-6-2)
+  - [CIDR, formaty zapisu maski podsieci oraz obliczanie adresów](#sec-6-3)
+  - [Podział na podsieci o zmiennej długości maski (VLSM)](#sec-6-4)
+  - [Protokół IPv6 (Internet Protocol version 6)](#sec-6-5)
+- [Protokoły pomocnicze warstwy sieciowej i autokonfiguracja: ICMP, IGMP, DHCP](#sec-7)
+  - [Protokół ICMP (Internet Control Message Protocol)](#sec-7-1)
+  - [Protokół IGMP (Internet Group Management Protocol)](#sec-7-2)
+  - [Protokół DHCP (Dynamic Host Configuration Protocol) i SLAAC](#sec-7-3)
+- [Routing statyczny, dynamiczny oraz komunikacja między VLAN-ami](#sec-8)
+  - [Komunikacja między VLAN-ami (Inter-VLAN Routing) \[Wykład / Tablica\]](#sec-8-1)
+  - [Topologia H1–H6, RT1–RT5 i przełącznik rdzeniowy](#sec-8-1-1)
+  - [Połączony schemat routingu statycznego i NAT z tablicy](#sec-8-1-2)
+  - [Tablica routingu: trasy Connected, statyczne i dynamiczne oraz AD](#sec-8-2)
+  - [Protokoły routingu dynamicznego: OSPF, BGP i IS-IS](#sec-8-3)
+    - [Materiał do samodzielnego przygotowania](#sec-8-3-7)
+      - [BGP w praktyce operatorskiej: sesja, prefiksy i polityka](#sec-8-3-7-1)
+      - [Schematy topologii BGP z tablicy: kolejne etapy](#sec-8-3-7-2)
+  - [Technologie operatorskie: MPLS oraz VPLS](#sec-8-4)
+- [Warstwa transportowa: protokoły TCP i UDP oraz fragmentacja IP](#sec-9)
+  - [Porównanie protokołów TCP i UDP](#sec-9-1)
+  - [Mechanizm działania TCP: 3-Way Handshake, flagi i potwierdzenia ACK](#sec-9-2)
+  - [Zakresy portów i zestawienie portów znanych usług \[Wykład\]](#sec-9-3)
+  - [Fragmentacja pakietów IP (IPv4 a IPv6)](#sec-9-4)
+- [Warstwa aplikacji, system nazw domenowych (DNS) i protokół HTTP](#sec-10)
+  - [System nazw domenowych DNS (Domain Name System)](#sec-10-1)
+  - [Przebieg połączenia HTTP/HTTPS krok po kroku \[Wykład\]](#sec-10-2)
+- [Bezpieczeństwo sieciowe, NAT, Firewalle oraz praktyka inżynierska (NOC)](#sec-11)
+  - [Translacja adresów sieciowych NAT / PAT \[Tablica / notatki\]](#sec-11-1)
+  - [Zapory sieciowe (Firewalle) i listy kontroli dostępu (ACL)](#sec-11-2)
+  - [Bezpieczeństwo w warstwie 2: IEEE 802.1X oraz MACsec (802.1AE) \[Wykład\]](#sec-11-3)
+  - [Praktyka eksploatacji sieci produkcyjnych: Okna serwisowe i NOC \[Wykład\]](#sec-11-4)
+- [Diagnostyka warstwowa sieci (metodyka L1 → L7) \[Wykład\]](#sec-12)
+  - [Metodyka diagnostyki od L1 do L7](#sec-12-1)
+  - [Pytanie z wykładu: adresacja IP jest poprawna, ale ping nie działa — co sprawdzić?](#sec-12-2)
+  - [Laboratorium sieciowe w Linuxie: plan pracy i testy usług](#sec-12-3)
+- [Słownik najważniejszych pojęć, skrótów i protokołów](#sec-13)
+  - [ACL](#term-access-control-list)
+  - [ARP](#term-arp)
+  - [AS](#term-as)
+  - [ASN](#term-asn)
+  - [BGP](#term-bgp)
+  - [BPDU](#term-bpdu)
+  - [CAM](#term-cam)
+  - [FDB](#term-fdb)
+  - [CIDR](#term-cidr)
+  - [CRC](#term-crc)
+  - [FCS](#term-fcs)
+  - [CSMA/CD](#term-csmacd)
+  - [DHCP](#term-dhcp)
+  - [DNS](#term-dns)
+  - [EtherType](#term-ethertype)
+  - [FIB](#term-fib)
+  - [ICMP](#term-icmp)
+  - [IGMP](#term-igmp)
+  - [IPsec](#term-ipsec)
+  - [MAC](#term-mac)
+  - [MACsec](#term-macsec)
+  - [MPLS](#term-mpls)
+  - [MSS](#term-mss)
+  - [MTU](#term-mtu)
+  - [NAT](#term-nat)
+  - [PAT](#term-pat)
+  - [NDP](#term-ndp)
+  - [NGFW](#term-ngfw)
+  - [NOC](#term-noc)
+  - [OSPF](#term-ospf)
+  - [PDU](#term-pdu)
+  - [RFC](#term-rfc)
+  - [RSTP](#term-rstp)
+  - [SFD](#term-sfd)
+  - [STP](#term-stp)
+  - [VLAN](#term-vlan)
+  - [VPLS](#term-vpls)
+  - [VXLAN](#term-vxlan)
+  - [WAF](#term-waf)
+  - [Unicast](#term-unicast)
+  - [Broadcast](#term-broadcast)
+  - [Multicast](#term-multicast)
+- [Najważniejsze informacje i zagadnienia do powtórki](#sec-14)
   - [Samodzielne opracowanie zagadnień wskazanych na wykładach](#samodzielne-opracowanie-zagadnień-wskazanych-na-wykładach)
     - [Warstwa fizyczna, logiczne interfejsy i VLAN](#warstwa-fizyczna-logiczne-interfejsy-i-vlan)
     - [Jak router wybiera trasę: prefiks, metryka, AD i zbieżność](#jak-router-wybiera-trasę-prefiks-metryka-ad-i-zbieżność)
@@ -133,17 +133,17 @@ Wersja uzupełniona o materiały do 11 grudnia 2026 r.
     - [Tranzyt, peering, IXP i koszty połączenia](#tranzyt-peering-ixp-i-koszty-połączenia)
     - [Weryfikacja schematów ADD3: co da się wywnioskować](#weryfikacja-schematów-add3-co-da-się-wywnioskować)
     - [Uzupełnienie: IPv6, DNS i diagnostyka w praktyce](#uzupełnienie-ipv6-dns-i-diagnostyka-w-praktyce)
-- [15. Pytania powracające, przewidywanie kolejnych zajęć i temat dodatkowy](#15-pytania-powracające-przewidywanie-kolejnych-zajęć-i-temat-dodatkowy)
+- [Pytania powracające, przewidywanie kolejnych zajęć i temat dodatkowy](#sec-15)
   - [Pytania, do których prowadzący regularnie wraca](#pytania-do-których-prowadzący-regularnie-wraca)
   - [Co wynika z kontekstu kolejnych wykładów](#co-wynika-z-kontekstu-kolejnych-wykładów)
   - [Co może paść na początku kolejnego wykładu](#co-może-paść-na-początku-kolejnego-wykładu)
   - [Temat dodatkowy: od wymagań klienta do bezpiecznej sesji BGP](#temat-dodatkowy-od-wymagań-klienta-do-bezpiecznej-sesji-bgp)
-- [16. Korekty materiałów wejściowych](#16-korekty-materiałów-wejściowych)
-- [17. Źródła i literatura](#17-źródła-i-literatura)
+- [Korekty materiałów wejściowych](#sec-16)
+- [Źródła i literatura](#sec-17)
 
-## 1. Wprowadzenie do przedmiotu i architektury sieci komputerowych <a id="sec-1"></a>
+## Wprowadzenie do przedmiotu i architektury sieci komputerowych <a id="sec-1"></a>
 
-### 1.1. Zakres opracowania i hierarchia źródeł <a id="sec-1-1"></a>
+### Zakres opracowania i hierarchia źródeł <a id="sec-1-1"></a>
 
 Podręcznik opracowano w odniesieniu do karty przedmiotu **Technologie sieciowe B1-16** z roku akademickiego 2024/2025. Sylabus wskazuje 30 godzin wykładu i 30 godzin laboratorium; wymienia m.in. podstawy TCP/IP, topologie i media, ramki, adresację, ARP, ICMP/IGMP, DHCP, DNS, NAT, UDP, fragmentację IP oraz zarządzanie połączeniem TCP. Program laboratorium obejmuje Linux, adresację, DNS, filtrowanie pakietów, Apache2/Nginx, współdzielenie zasobów i szyfrowaną administrację zdalną. Tematy wykładu zmapowano w pliku `Technologie_sieciowe_B1-16_ZAKRES.md`; wybrane ćwiczenia laboratoryjne opisano w rozdziale 12, a szczegółowe konfiguracje zależą od środowiska zajęć.
 
@@ -153,7 +153,7 @@ Podręcznik opracowano w odniesieniu do karty przedmiotu **Technologie sieciowe 
 
 W części egzaminacyjnej oznaczam jako szczególnie podkreślane wyłącznie zagadnienia powtarzane w dostępnych transkrypcjach lub notatkach. To wskazówka do nauki, nie gwarancja zakresu egzaminu.
 
-### 1.2. Geneza internetu, ARPANET i dokumenty RFC <a id="sec-1-2"></a>
+### Geneza internetu, ARPANET i dokumenty RFC <a id="sec-1-2"></a>
 
 ARPANET, uruchomiony w 1969 r. przez ARPA, był wczesną siecią z komutacją pakietów i jednym z ważnych poprzedników Internetu. Nie należy utożsamiać go z pierwszą w historii siecią komputerową ani z całym Internetem.
 
@@ -166,7 +166,7 @@ ARPANET, uruchomiony w 1969 r. przez ARPA, był wczesną siecią z komutacją pa
 - **Zasada niezmienności RFC:** Opublikowanego tekstu RFC nie redaguje się w miejscu. Zmiany specyfikacji publikuje się w kolejnych RFC, które mogą dokument oznaczać jako *Updates* albo *Obsoletes*. Do istniejących RFC mogą być też publikowane erraty, dlatego przy pracy ze standardem sprawdza się jego aktualny status w RFC Editor.
 
 | **Protokół / Standard**                        | **Aktualny dokument RFC** | **Status / Uwagi techniczne**                                      |
-|------------------------------------------------|---------------------------|--------------------------------------------------------------------|
+| ---------------------------------------------- | ------------------------- | ------------------------------------------------------------------ |
 | **IPv4 (Internet Protocol v4)**                | RFC 791                   | Podstawowy protokół warstwy sieciowej (32-bitowy).                 |
 | **ICMPv4**                                     | RFC 792                   | Komunikaty diagnostyczne i błędów dla IPv4.                        |
 | **ARP (Address Resolution Protocol)**          | RFC 826                   | Odwzorowanie adresów IPv4 (L3) na adresy MAC (L2).                 |
@@ -180,7 +180,7 @@ ARPANET, uruchomiony w 1969 r. przez ARPA, był wczesną siecią z komutacją pa
 | **HTTP (Semantyka)**                           | RFC 9110                  | Ujednolicona specyfikacja semantyki HTTP/1.1, HTTP/2 i HTTP/3.     |
 | **TCP (Transmission Control Protocol)**        | RFC 9293                  | Skonsolidowana specyfikacja TCP; zastąpiła historyczny RFC 793.    |
 
-### 1.3. Organizacje zarządzające zasobami internetu <a id="sec-1-3"></a>
+### Organizacje zarządzające zasobami internetu <a id="sec-1-3"></a>
 
 Globalna koordynacja unikalnych identyfikatorów sieciowych (adresów IP, numerów systemów autonomicznych ASN, stref głównych DNS) opiera się na strukturze hierarchicznej:
 
@@ -191,8 +191,6 @@ Globalna koordynacja unikalnych identyfikatorów sieciowych (adresów IP, numer�
 - **LIR (Local Internet Registry):** Lokalny rejestr internetowy (zazwyczaj operator telekomunikacyjny, dostawca ISP, uczelnia lub duże przedsiębiorstwo), który jest członkiem RIR (np. RIPE NCC), otrzymuje od niego pule adresów IP oraz numery AS i przydziela je swoim klientom końcowym lub infrastrukturze.
 
 #### Hierarchia przydziału zasobów internetowych <a id="sec-1-3-1"></a>
-
-
 
 **Diagram 1.3-A — Hierarchia przydziału zasobów Internetu.** <a id="fig-diagram-1-3-a-hierarchia-przydzia-u-zasob-w-internetu"></a>
 
@@ -209,12 +207,13 @@ Schemat pokazuje poziomy koordynacji i przydziału, a nie trasę, którą przech
 
 **Schemat źródłowy S1 — Hierarchia IANA, RIR, LIR i organizacji.** <a id="fig-schemat-r-d-owy-s1-hierarchia-iana-rir-lir-i-organizacji"></a> Rysunek pokazuje dwa możliwe poziomy dojścia od RIR: przez LIR do organizacji końcowej albo bezpośrednio do organizacji. Strzałki przedstawiają hierarchię administracyjną przydziału zasobów, nie połączenia sieciowe. Oznaczenie „EU” należy czytać jako przykładową organizację/użytkownika końcowego, a nie formalny szczebel rejestru. W praktyce ścieżka przydziału zależy od polityki danego RIR i statusu organizacji.
 
-![Schemat źródłowy S1: hierarchia IANA, RIR, LIR i organizacji końcowej](assets/schemes/ADD3_1.svg)
 
-### 1.4. Klasyfikacja sieci ze względu na zasięg geograficzny <a id="sec-1-4"></a>
+<p align="center"><img alt="Schemat źródłowy S1: hierarchia IANA, RIR, LIR i organizacji końcowej" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTIwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjUyMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlMSBkZXNjMSI+CiAgPHRpdGxlIGlkPSJ0aXRsZTEiPkhpZXJhcmNoaWEgSUFOQSwgUklSLCBMSVIsIEVVPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYzEiPlNjaGVtYXQgeiB0YWJsaWN5IHByemVkc3Rhd2lhasSFY3kgcG/FgsSFY3plbmlhIG9kIElBTkEgZG8gZHfDs2NoIGdhxYLEmXppOiBSSVIgLSBMSVIgLSBFVSBvcmF6IFJJUiAtIEVVLjwvZGVzYz4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmJnIHsgZmlsbDogI2ZmZmZmZjsgfQogICAgICAuYm94IHsgZmlsbDogI2U4ZjJmYzsgc3Ryb2tlOiAjMGI2M2NlOyBzdHJva2Utd2lkdGg6IDIuMjsgcng6IDg7IH0KICAgICAgLmxibCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAyMnB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjMWQ0ZWQ4OyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAubGluZSB7IHN0cm9rZTogIzMzNDE1NTsgc3Ryb2tlLXdpZHRoOiAyLjI7IGZpbGw6IG5vbmU7IH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJiZyIgeD0iMCIgeT0iMCIgd2lkdGg9IjY0MCIgaGVpZ2h0PSI1MjAiIC8+CgogIAogIDxsaW5lIGNsYXNzPSJsaW5lIiB4MT0iMjc1IiB5MT0iMTAwIiB4Mj0iMTk1IiB5Mj0iMTY1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5lIiB4MT0iMzY1IiB5MT0iMTAwIiB4Mj0iNDQ1IiB5Mj0iMTg1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5lIiB4MT0iMTk1IiB5MT0iMjM1IiB4Mj0iMTk1IiB5Mj0iMjg1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5lIiB4MT0iMTk1IiB5MT0iMzU1IiB4Mj0iMTk1IiB5Mj0iNDA1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5lIiB4MT0iNDQ1IiB5MT0iMjU1IiB4Mj0iNDQ1IiB5Mj0iMzE1IiAvPgoKICAKICA8cmVjdCBjbGFzcz0iYm94IiB4PSIyMzUiIHk9IjMyIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjY4IiAvPgogIDx0ZXh0IGNsYXNzPSJsYmwiIHg9IjMyMCIgeT0iNjYiPklBTkE8L3RleHQ+CgogIAogIDxyZWN0IGNsYXNzPSJib3giIHg9IjE0MCIgeT0iMTY1IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjcwIiAvPgogIDx0ZXh0IGNsYXNzPSJsYmwiIHg9IjE5NSIgeT0iMjAwIj5SSVI8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJib3giIHg9IjE0MCIgeT0iMjg1IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjcwIiAvPgogIDx0ZXh0IGNsYXNzPSJsYmwiIHg9IjE5NSIgeT0iMzIwIj5MSVI8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJib3giIHg9IjE0MCIgeT0iNDA1IiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjcwIiAvPgogIDx0ZXh0IGNsYXNzPSJsYmwiIHg9IjE5NSIgeT0iNDQwIj5FVTwvdGV4dD4KCiAgCiAgPHJlY3QgY2xhc3M9ImJveCIgeD0iMzkwIiB5PSIxODUiIHdpZHRoPSIxMTAiIGhlaWdodD0iNzAiIC8+CiAgPHRleHQgY2xhc3M9ImxibCIgeD0iNDQ1IiB5PSIyMjAiPlJJUjwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImJveCIgeD0iMzkwIiB5PSIzMTUiIHdpZHRoPSIxMTAiIGhlaWdodD0iNzAiIC8+CiAgPHRleHQgY2xhc3M9ImxibCIgeD0iNDQ1IiB5PSIzNTAiPkVVPC90ZXh0Pgo8L3N2Zz4=" /></p>
+
+### Klasyfikacja sieci ze względu na zasięg geograficzny <a id="sec-1-4"></a>
 
 | **Skrót i pełna nazwa**             | **Zasięg przestrzenny**                | **Charakterystyka i przykładowe technologie**                                                                                                                             |
-|-------------------------------------|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **PAN (Personal Area Network)**     | Do kilku metrów (1–10 m)               | Sieć osobista łącząca urządzenia wokół jednego użytkownika (smartfon, słuchawki, zegarek). Standardy: IEEE 802.15 (Bluetooth, ZigBee), NFC, USB, IrDA.                    |
 | **LAN (Local Area Network)**        | Pomieszczenie, budynek (do kilkuset m) | Sieć lokalna zarządzana przez jedną organizację, charakteryzująca się dużą przepustowością i niskimi opóźnieniami. Standardy: Ethernet (IEEE 802.3), Wi-Fi (IEEE 802.11). |
 | **WLAN (Wireless LAN)**             | Budynek, biuro (dziesiątki metrów)     | Bezprzewodowa odmiana sieci lokalnej oparta na falach radiowych w standardzie IEEE 802.11 (Wi-Fi 4/5/6/7).                                                                |
@@ -238,9 +237,9 @@ Odpowiedź: IETF jest społecznością standaryzacyjną rozwijającą protokoły
 
 Odpowiedź: IANA koordynuje globalną przestrzeń numerów, a RIPE NCC jako regionalny rejestr internetowy przydziela zasoby w swoim regionie bezpośrednio lub przez LIR.
 
-## 2. Warstwa fizyczna, topologie i media transmisyjne <a id="sec-2"></a>
+## Warstwa fizyczna, topologie i media transmisyjne <a id="sec-2"></a>
 
-### 2.1. Topologia fizyczna a topologia logiczna <a id="sec-2-1"></a>
+### Topologia fizyczna a topologia logiczna <a id="sec-2-1"></a>
 
 Topologia sieci określa strukturę połączeń pomiędzy węzłami sieciowymi. W inżynierii sieciowej rozróżnia się dwa jej wymiary:
 
@@ -249,7 +248,7 @@ Topologia sieci określa strukturę połączeń pomiędzy węzłami sieciowymi. 
 - **Topologia logiczna:** sposób, w jaki sygnały i ramki danych przemieszczają się pomiędzy urządzeniami w sieci, niezależnie od fizycznego ułożenia kabli. Klasycznym przykładem rozbieżności jest sieć oparta na koncentratorze (hubie): fizycznie ma ona postać gwiazdy, lecz logicznie działa jak magistrala (wspólne medium współdzielone przez wszystkie stacje).
 
 | **Topologia**                     | **Budowa i zasada działania**                                                                                                                     | **Zalety i wady**                                                                                                                                                   |
-|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Magistrala (Bus)**              | Wszystkie węzły podłączone do jednego wspólnego kabla koncentrycznego (10BASE2/10BASE5). Wymaga terminatorów na obu końcach.                      | Wady: awaria kabla głównego paraliżuje całą sieć; liczne kolizje (CSMA/CD). Rozwiązanie historyczne.                                                                |
 | **Gwiazda (Star)**                | Każde urządzenie końcowe połączone dedykowanym kablem z urządzeniem centralnym (przełącznikiem lub hubem). Dominuje w sieciach LAN.               | Zalety: uszkodzenie jednego kabla odcina tylko jeden host; łatwa diagnostyka. Wady: awaria węzła centralnego unieruchamia cały segment.                             |
 | **Drzewo (Tree / Hierarchiczna)** | Połączenie wielu topologii gwiazdy w strukturę hierarchiczną (przełącznik agregacyjny/rdzeniowy na szczycie oraz przełączniki dostępowe poniżej). | Zalety: wysoka skalowalność, ograniczenie ruchu rozgłoszeniowego i zalewania (flooding) do poszczególnych gałęzi. Standard w sieciach LAN \[Wykład\].               |
@@ -259,7 +258,7 @@ Topologia sieci określa strukturę połączeń pomiędzy węzłami sieciowymi. 
 
 **Rola terminatora w topologii magistrali:** Terminator to rezystor dopasowujący (o impedancji 50 Ω w historycznym Ethernecie 10BASE2 i 10BASE5 na kablu koncentrycznym), montowany na obu fizycznych końcach magistrali. Jego zadaniem jest pochłanianie energii sygnału elektrycznego docierającego do końca przewodu. Brak terminatora powoduje odbicie sygnału od końca kabla, nakładanie się fal i zakłócenie transmisji (ciągłe kolizje w całej sieci).
 
-### 2.2. Media transmisyjne i złącza kablowe <a id="sec-2-2"></a>
+### Media transmisyjne i złącza kablowe <a id="sec-2-2"></a>
 
 Medium transmisyjne to fizyczna droga, po której propaguje się sygnał niosący bity (impulsy elektryczne, fale świetlne lub fale elektromagnetyczne).
 
@@ -334,7 +333,7 @@ Przewodzą sygnał w postaci impulsów światła (podczerwieni) wewnątrz szklan
 
 - **Najpopularniejsze złącza światłowodowe:** LC (Lucent Connector – małe złącze zatrzaskowe, obecny standard w modułach SFP/SFP+/QSFP), SC (Subscriber Connector – kwadratowe złącze wciskane push-pull), ST (Straight Tip – okrągłe złącze bagnetowe, starsze instalacje), FC (gwintowane, odporne na wibracje), MPO/MTP (wielowłóknowe, stosowane w sieciach 40G/100G/400G). Ponadto rozróżnia się szlif czoła ferruli: UPC (niebieska obudowa, szlif płaski) oraz APC (zielona obudowa, szlif pod kątem 8° minimalizujący odbicia wsteczne).
 
-### 2.3. Jednostki przepustowości i obliczenia czasu transmisji <a id="sec-2-3"></a>
+### Jednostki przepustowości i obliczenia czasu transmisji <a id="sec-2-3"></a>
 
 W telekomunikacji i sieciach komputerowych do określania przepustowości (bitrate) stosuje się zawsze przedrostki dziesiętne układu SI (potęgi liczby 10), a nie binarne (potęgi 2):
 
@@ -360,27 +359,27 @@ Odpowiedź: Nie. Fizyczne połączenia mogą tworzyć gwiazdę, a protokół lub
 
 Odpowiedź: W idealnym uproszczeniu 100 MB to 800 Mb, więc 800 Mb ÷ 100 Mb/s = 8 s. Rzeczywisty czas jest dłuższy z powodu narzutów protokołów, zmienności łącza i innych ograniczeń.
 
-## 3. Modele referencyjne ISO/OSI i TCP/IP oraz klasyfikacja urządzeń <a id="sec-3"></a>
+## Modele referencyjne ISO/OSI i TCP/IP oraz klasyfikacja urządzeń <a id="sec-3"></a>
 
-### 3.1. Model odniesienia ISO/OSI (7 warstw) <a id="sec-3-1"></a>
+### Model odniesienia ISO/OSI (7 warstw) <a id="sec-3-1"></a>
 
 Model ISO/OSI (Open Systems Interconnection, norma ISO/IEC 7498-1) jest teoretycznym modelem referencyjnym dzielącym komunikację sieciową na 7 hierarchicznych warstw. Każda warstwa świadczy usługi warstwie znajdującej się bezpośrednio nad nią i korzysta z usług warstwy leżącej poniżej. \[Wykład\] Znajomość wszystkich 7 warstw wraz z ich jednostkami danych (PDU) i protokołami jest absolutną podstawą egzaminacyjną oraz fundamentem diagnostyki sieciowej.
 
-| Warstwa OSI | Główna rola | PDU i przykłady |
-|---|---|---|
-| 7. Aplikacji | Usługi sieciowe dostępne dla programów użytkownika | Dane; HTTP, DNS, SMTP |
-| 6. Prezentacji | Reprezentacja, formatowanie, kodowanie i kompresja danych | Dane; funkcje tej warstwy często realizują biblioteki aplikacji |
-| 5. Sesji | Nawiązywanie, utrzymywanie i kończenie dialogu między aplikacjami | Dane; funkcje sesji często są częścią aplikacji |
-| 4. Transportowa | Komunikacja proces–proces, porty, segmentacja i — w TCP — kontrola dostawy | Segment TCP albo datagram UDP |
-| 3. Sieciowa | Adresacja logiczna i przekazywanie pakietów między sieciami | Pakiet IP; IPv4, IPv6, ICMP |
-| 2. Łącza danych | Dostarczenie ramek w lokalnym łączu, adresy MAC i wykrywanie błędów | Ramka; Ethernet, 802.1Q, Wi-Fi |
-| 1. Fizyczna | Przesyłanie sygnałów przez medium i określenie parametrów fizycznych łącza | Bity lub symbole; przewód, włókno, radio |
+| Warstwa OSI     | Główna rola                                                                | PDU i przykłady                                                 |
+| --------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| 7. Aplikacji    | Usługi sieciowe dostępne dla programów użytkownika                         | Dane; HTTP, DNS, SMTP                                           |
+| 6. Prezentacji  | Reprezentacja, formatowanie, kodowanie i kompresja danych                  | Dane; funkcje tej warstwy często realizują biblioteki aplikacji |
+| 5. Sesji        | Nawiązywanie, utrzymywanie i kończenie dialogu między aplikacjami          | Dane; funkcje sesji często są częścią aplikacji                 |
+| 4. Transportowa | Komunikacja proces–proces, porty, segmentacja i — w TCP — kontrola dostawy | Segment TCP albo datagram UDP                                   |
+| 3. Sieciowa     | Adresacja logiczna i przekazywanie pakietów między sieciami                | Pakiet IP; IPv4, IPv6, ICMP                                     |
+| 2. Łącza danych | Dostarczenie ramek w lokalnym łączu, adresy MAC i wykrywanie błędów        | Ramka; Ethernet, 802.1Q, Wi-Fi                                  |
+| 1. Fizyczna     | Przesyłanie sygnałów przez medium i określenie parametrów fizycznych łącza | Bity lub symbole; przewód, włókno, radio                        |
 
 Podział protokołów na warstwy jest modelem dydaktycznym: współczesne implementacje mogą łączyć funkcje kilku warstw.
 
 **Pozycja protokołu ARP:** \*Uwaga klasyfikacyjna dotycząca protokołu ARP: Protokół ARP (Address Resolution Protocol) operuje bezpośrednio wewnątrz ramek Ethernet (EtherType 0x0806), bez nagłówka IP, ale jego zadaniem jest odwzorowanie adresu warstwy 3 (IPv4) na adres warstwy 2 (MAC). Z tego względu klasyfikuje się go w warstwie 2 lub na styku warstw 2 i 3 (tzw. warstwa 2,5).
 
-### 3.2. Model TCP/IP (DoD) a model ISO/OSI <a id="sec-3-2"></a>
+### Model TCP/IP (DoD) a model ISO/OSI <a id="sec-3-2"></a>
 
 Praktyczny model internetu TCP/IP (opracowany dla Departamentu Obrony USA – DoD, opisany m.in. w RFC 1122) składa się z 4 warstw (w literaturze dydaktycznej spotyka się także wariant 5-warstwowy, rozdzielający warstwę dostępu do sieci na fizyczną i łącza danych):
 
@@ -392,23 +391,21 @@ Praktyczny model internetu TCP/IP (opracowany dla Departamentu Obrony USA – Do
 
 - **1. Warstwa dostępu do sieci (Network Access / Link):** łączy funkcje warstw 1 i 2 modelu ISO/OSI (Ethernet, Wi-Fi, ARP, sterowniki kart sieciowych).
 
-### 3.3. Enkapsulacja i dekapsulacja danych <a id="sec-3-3"></a>
+### Enkapsulacja i dekapsulacja danych <a id="sec-3-3"></a>
 
 Enkapsulacja to proces obudowywania danych pochodzących z wyższej warstwy nagłówkami (oraz ewentualnie stopką/sumą kontrolną) kolejnych niższych warstw podczas wysyłania informacji przez nadawcę. Odbiorca wykonuje proces odwrotny – dekapsulację (zdejmowanie nagłówków od L1 do L7).
 
-| Etap nadawania | Co dodaje warstwa do danych | Powstała jednostka |
-|---|---|---|
-| L7–L5: aplikacja, prezentacja, sesja | Dane aplikacji, np. żądanie HTTP GET | Dane |
-| L4: transport | Nagłówek TCP/UDP; np. TCP ma co najmniej 20 B bez opcji | Segment TCP albo datagram UDP |
-| L3: sieć | Nagłówek IPv4/IPv6; IPv4 ma co najmniej 20 B, podstawowy IPv6 ma 40 B | Pakiet IP |
-| L2: łącze danych | Nagłówek Ethernet z adresami MAC i Type/Length/EtherType, opcjonalny tag VLAN oraz FCS; bez tagu nagłówek ma zwykle 14 B, FCS 4 B | Ramka Ethernet |
-| L1: fizyczna | Kodowanie ramki do sygnału; w Ethernet preambuła i SFD poprzedzają ramkę | Strumień bitów/symboli |
+| Etap nadawania                       | Co dodaje warstwa do danych                                                                                                       | Powstała jednostka            |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| L7–L5: aplikacja, prezentacja, sesja | Dane aplikacji, np. żądanie HTTP GET                                                                                              | Dane                          |
+| L4: transport                        | Nagłówek TCP/UDP; np. TCP ma co najmniej 20 B bez opcji                                                                           | Segment TCP albo datagram UDP |
+| L3: sieć                             | Nagłówek IPv4/IPv6; IPv4 ma co najmniej 20 B, podstawowy IPv6 ma 40 B                                                             | Pakiet IP                     |
+| L2: łącze danych                     | Nagłówek Ethernet z adresami MAC i Type/Length/EtherType, opcjonalny tag VLAN oraz FCS; bez tagu nagłówek ma zwykle 14 B, FCS 4 B | Ramka Ethernet                |
+| L1: fizyczna                         | Kodowanie ramki do sygnału; w Ethernet preambuła i SFD poprzedzają ramkę                                                          | Strumień bitów/symboli        |
 
 Wartości w tabeli opisują typowe nagłówki bez opcji. Enkapsulacja dodaje informacje podczas wysyłania, a odbiorca wykonuje dekapsulację w kolejności od warstwy fizycznej ku aplikacji.
 
 **Praktyczny przykład narzutu i MSS:** Przykład obliczenia narzutu (overhead) przy standardowym MTU = 1500 B: Przy MTU 1500 B, nagłówku IPv4 bez opcji (20 B) i nagłówku TCP bez opcji (20 B) typowa wartość MSS wynosi 1460 B. Dla podstawowego nagłówka IPv6 (40 B) i TCP (20 B) wynosi 1440 B. Każda strona ogłasza w opcji MSS wysyłanej w segmencie SYN maksymalny rozmiar danych TCP, jaki może odebrać; nadawca uwzględnia wartość ogłoszoną przez drugą stronę, więc limit może być inny w każdym kierunku. MSS nie obejmuje nagłówków IP ani TCP; opcje i nagłówki rozszerzeń mogą zmniejszyć ilość danych w pakiecie.
-
-
 
 **Diagram 3.3-A — Enkapsulacja danych między warstwami modelu.** <a id="fig-diagram-3-3-a-enkapsulacja-danych-mi-dzy-warstwami-modelu"></a>
 
@@ -430,12 +427,12 @@ flowchart TB
   B -.->|"dekapsulacja L4"| A
 ```
 
-### 3.4. Klasyfikacja urządzeń sieciowych według warstw \[Wykład\] <a id="sec-3-4"></a>
+### Klasyfikacja urządzeń sieciowych według warstw \[Wykład\] <a id="sec-3-4"></a>
 
 Urządzenia sieciowe klasyfikuje się według najwyższej warstwy modelu OSI, której nagłówki potrafią analizować i na podstawie której podejmują decyzje o przekazywaniu ruchu (nie jest to część samego modelu OSI, lecz praktyczna klasyfikacja inżynierska):
 
 | **Warstwa**                  | **Urządzenia sieciowe**                                                       | **Kryterium podejmowania decyzji i funkcja**                                                                                                               |
-|------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------------------- | ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Warstwa 1 (Fizyczna)**     | Koncentrator (Hub), Wzmacniak (Repeater), Media konwerter                     | Regenerują i powielają sygnał elektryczny/optyczny na wszystkie pozostałe porty bez analizy zawartości ramki czy adresów MAC.                              |
 | **Warstwa 2 (Łącza danych)** | Przełącznik (Switch L2), Most (Bridge), Punkt dostępowy (Access Point)        | Analizują nagłówek Ethernet (adresy MAC, tagi VLAN 802.1Q) i przekazują ramki wyłącznie na port docelowy na podstawie tablicy adresów MAC.                 |
 | **Warstwa 3 (Sieciowa)**     | Router, Przełącznik warstwy 3 (Switch L3 / Multilayer Switch)                 | Analizują nagłówek IP (adresy źródłowe i docelowe IP) i wyznaczają trasę pakietu między różnymi sieciami/VLAN-ami w oparciu o tablicę routingu.            |
@@ -458,13 +455,13 @@ Odpowiedź: Dane aplikacji otrzymują nagłówek TCP lub UDP, następnie IP, a n
 
 Odpowiedź: Pozwala rozdzielić problemy fizycznego łącza, Ethernetu, adresacji i routingu, transportu oraz aplikacji. Dzięki temu można testować warstwy od dołu i nie wyciągać wniosku o działaniu aplikacji tylko z tego, że odpowiada ping.
 
-## 4. Warstwa łącza danych: Ethernet, adresacja MAC i protokół ARP <a id="sec-4"></a>
+## Warstwa łącza danych: Ethernet, adresacja MAC i protokół ARP <a id="sec-4"></a>
 
-### 4.1. Budowa ramki Ethernet II oraz ramki tagowanej IEEE 802.1Q <a id="sec-4-1"></a>
+### Budowa ramki Ethernet II oraz ramki tagowanej IEEE 802.1Q <a id="sec-4-1"></a>
 
 Współczesne sieci lokalne wykorzystują format ramki Ethernet II (DIX) oraz jej rozszerzenie z tagowaniem VLAN zgodnie ze standardem IEEE 802.1Q. Schemat ramki był szczegółowo rysowany i omawiany na tablicy podczas wykładu \[Wykład / Tablica\].
 
-#### 4.1.1. Ramka Ethernet II bez znacznika VLAN <a id="sec-4-1-1"></a>
+#### Ramka Ethernet II bez znacznika VLAN <a id="sec-4-1-1"></a>
 
 Diagram [Rysunek 4.1-A](#fig-rysunek-4-1-a-pola-nieotagowanej-ramki-ethernet-ii) pokazuje kolejność pól. Preambuła i SFD synchronizują odbiornik, ale rozmiar ramki Ethernet liczy się od docelowego adresu MAC do FCS. Szerokości pól na rysunku są poglądowe, a nie proporcjonalne do liczby bajtów.
 
@@ -491,9 +488,9 @@ Diagram [Rysunek 4.1-A](#fig-rysunek-4-1-a-pola-nieotagowanej-ramki-ethernet-ii)
 </svg>
 </div>
 
-#### 4.1.2. Ramka z opcjonalnym tagiem VLAN 802.1Q <a id="sec-4-1-2"></a>
+#### Ramka z opcjonalnym tagiem VLAN 802.1Q <a id="sec-4-1-2"></a>
 
-Na [Rysunku 4.1-B](#fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet) widać, że w ramce tagowanej czterobajtowy tag pojawia się **po źródłowym MAC, przed EtherType**. W tagu znajdują się TPID (zwykle `0x8100`) i TCI, które przenosi m.in. priorytet PCP, bit DEI oraz identyfikator VID. Więcej o konfiguracji VLAN i portach access/trunk opisano w [sekcji VLAN](#54-sieci-wirtualne-vlan-ieee-8021q-wykład-tablica); pola ramki widać na [Rysunku 4.1-B](#fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet).
+Na [Rysunku 4.1-B](#fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet) widać, że w ramce tagowanej czterobajtowy tag pojawia się **po źródłowym MAC, przed EtherType**. W tagu znajdują się TPID (zwykle `0x8100`) i TCI, które przenosi m.in. priorytet PCP, bit DEI oraz identyfikator VID. Więcej o konfiguracji VLAN i portach access/trunk opisano w [sekcji VLAN](#sec-5-4); pola ramki widać na [Rysunku 4.1-B](#fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet).
 
 **Rysunek 4.1-B — Położenie tagu 802.1Q w ramce Ethernet.** <a id="fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet"></a>
 
@@ -521,45 +518,45 @@ Na [Rysunku 4.1-B](#fig-rysunek-4-1-b-po-o-enie-tagu-802-1q-w-ramce-ethernet) wi
 </svg>
 </div>
 
-| **Pole ramki**                           | **Rozmiar**         | **Opis i funkcja techniczna**                                                                                                                                                               |
-|------------------------------------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Preambuła (Preamble)**                 | 7 bajtów            | Siedem bajtów o transmitowanym wzorcu bitowym 10101010; każdy odpowiada oktetowi 0x55 przy transmisji najmłodszego bitu jako pierwszego. Służy do synchronizacji odbiornika.                                                              |
-| **SFD (Start Frame Delimiter)**          | 1 bajt              | Wzorzec bitowy 10101011; w zapisie oktetu przy transmisji najmłodszego bitu jako pierwszego odpowiada 0xD5. Sygnalizuje koniec preambuły i początek właściwej ramki.                                                          |
-| **Docelowy adres MAC (Destination MAC)** | 6 bajtów (48 bitów) | Adres fizyczny odbiorcy (unicast, multicast lub broadcast FF:FF:FF:FF:FF:FF). Umieszczony na początku, aby karta sieciowa mogła natychmiast ocenić, czy ramka jest adresowana do niej.      |
-| **Źródłowy adres MAC (Source MAC)**      | 6 bajtów (48 bitów) | Adres fizyczny nadawcy ramki (zawsze adres unicast). Na jego podstawie przełączniki uczą się lokalizacji hostów.                                                                            |
-| **Tag IEEE 802.1Q (opcjonalny)**         | 4 bajty (32 bity)   | Występuje tylko w ramkach tagowanych (VLAN). Składa się z TPID = 0x8100 (2 B) oraz TCI (2 B: 3 bity priorytetu PCP, 1 bit DEI, 12 bitów identyfikatora VLAN ID).                            |
-| **EtherType (Typ protokołu)**            | 2 bajty             | Identyfikuje protokół warstwy wyższej zamknięty w polu danych. Wartości \>= 0x0600 (1536) oznaczają EtherType (Ethernet II); wartości \<= 1500 oznaczają długość danych w ramce IEEE 802.3. |
-| **Dane (Payload)**                       | 46 – 1500 bajtów    | Pakiet warstwy wyższej (np. pakiet IPv4, IPv6, komunikat ARP). Jeśli dane są krótsze od minimalnego pola danych Ethernet, dołączane jest dopełnienie. Komunikat ARP Ethernet/IPv4 ma 28 B, więc typowo dopełnienie ma 18 B. Rozmiary ramek liczymy od adresu docelowego MAC do FCS, bez preambuły i SFD.                    |
-| **FCS (Frame Check Sequence)**           | 4 bajty (32 bity)   | Suma kontrolna CRC-32 obliczana dla pól od Docelowego MAC do pola Dane. Odbiorca przelicza CRC; niezgodność powoduje natychmiastowe odrzucenie ramki bez retransmisji w L2.                 |
+| **Pole ramki**                           | **Rozmiar**         | **Opis i funkcja techniczna**                                                                                                                                                                                                                                                                            |
+| ---------------------------------------- | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Preambuła (Preamble)**                 | 7 bajtów            | Siedem bajtów o transmitowanym wzorcu bitowym 10101010; każdy odpowiada oktetowi 0x55 przy transmisji najmłodszego bitu jako pierwszego. Służy do synchronizacji odbiornika.                                                                                                                             |
+| **SFD (Start Frame Delimiter)**          | 1 bajt              | Wzorzec bitowy 10101011; w zapisie oktetu przy transmisji najmłodszego bitu jako pierwszego odpowiada 0xD5. Sygnalizuje koniec preambuły i początek właściwej ramki.                                                                                                                                     |
+| **Docelowy adres MAC (Destination MAC)** | 6 bajtów (48 bitów) | Adres fizyczny odbiorcy (unicast, multicast lub broadcast FF:FF:FF:FF:FF:FF). Umieszczony na początku, aby karta sieciowa mogła natychmiast ocenić, czy ramka jest adresowana do niej.                                                                                                                   |
+| **Źródłowy adres MAC (Source MAC)**      | 6 bajtów (48 bitów) | Adres fizyczny nadawcy ramki (zawsze adres unicast). Na jego podstawie przełączniki uczą się lokalizacji hostów.                                                                                                                                                                                         |
+| **Tag IEEE 802.1Q (opcjonalny)**         | 4 bajty (32 bity)   | Występuje tylko w ramkach tagowanych (VLAN). Składa się z TPID = 0x8100 (2 B) oraz TCI (2 B: 3 bity priorytetu PCP, 1 bit DEI, 12 bitów identyfikatora VLAN ID).                                                                                                                                         |
+| **EtherType (Typ protokołu)**            | 2 bajty             | Identyfikuje protokół warstwy wyższej zamknięty w polu danych. Wartości \>= 0x0600 (1536) oznaczają EtherType (Ethernet II); wartości \<= 1500 oznaczają długość danych w ramce IEEE 802.3.                                                                                                              |
+| **Dane (Payload)**                       | 46 – 1500 bajtów    | Pakiet warstwy wyższej (np. pakiet IPv4, IPv6, komunikat ARP). Jeśli dane są krótsze od minimalnego pola danych Ethernet, dołączane jest dopełnienie. Komunikat ARP Ethernet/IPv4 ma 28 B, więc typowo dopełnienie ma 18 B. Rozmiary ramek liczymy od adresu docelowego MAC do FCS, bez preambuły i SFD. |
+| **FCS (Frame Check Sequence)**           | 4 bajty (32 bity)   | Suma kontrolna CRC-32 obliczana dla pól od Docelowego MAC do pola Dane. Odbiorca przelicza CRC; niezgodność powoduje natychmiastowe odrzucenie ramki bez retransmisji w L2.                                                                                                                              |
 
-#### 4.1.3. EtherType i TPID <a id="sec-4-1-3"></a>
+#### EtherType i TPID <a id="sec-4-1-3"></a>
 
-Hasła: [EtherType](#1315-ethertype), [FCS](#1311-fcs), [CRC](#1310-crc).
+Hasła: [EtherType](#term-ethertype), [FCS](#term-fcs), [CRC](#term-crc).
 
-| Pole / wartość | Znaczenie |
-|---|---|
-| EtherType `0x0800` | IPv4 |
-| EtherType `0x0806` | ARP |
-| EtherType `0x86DD` | IPv6; poprawna wartość to `0x86DD`, nie `0x08DD` |
-| TPID `0x8100` | Typowy tag IEEE 802.1Q; to identyfikator tagu VLAN, a nie EtherType przenoszonego wewnątrz niego protokołu |
-| TPID `0x88A8` | Provider Bridging / QinQ — zewnętrzny tag usługi w typowej konfiguracji |
-| EtherType `0x8847` | MPLS unicast |
+| Pole / wartość     | Znaczenie                                                                                                  |
+| ------------------ | ---------------------------------------------------------------------------------------------------------- |
+| EtherType `0x0800` | IPv4                                                                                                       |
+| EtherType `0x0806` | ARP                                                                                                        |
+| EtherType `0x86DD` | IPv6; poprawna wartość to `0x86DD`, nie `0x08DD`                                                           |
+| TPID `0x8100`      | Typowy tag IEEE 802.1Q; to identyfikator tagu VLAN, a nie EtherType przenoszonego wewnątrz niego protokołu |
+| TPID `0x88A8`      | Provider Bridging / QinQ — zewnętrzny tag usługi w typowej konfiguracji                                    |
+| EtherType `0x8847` | MPLS unicast                                                                                               |
 
-#### 4.1.4. Rozmiary ramek Ethernet <a id="sec-4-1-4"></a>
+#### Rozmiary ramek Ethernet <a id="sec-4-1-4"></a>
 
 Poniższe wartości liczą ramkę od docelowego MAC do FCS; nie obejmują preambuły, SFD ani przerwy międzyramkowej.
 
-| Ramka | Minimum | Maksimum | Składniki rozmiaru |
-|---|---:|---:|---|
-| Nietagowana | 64 B | 1518 B | 6 B MAC docelowy + 6 B MAC źródłowy + 2 B Type/Length + 46–1500 B danych + 4 B FCS |
-| Z jednym tagiem 802.1Q | 68 B | 1522 B | Jak wyżej, plus 4 B tagu |
+| Ramka                  | Minimum | Maksimum | Składniki rozmiaru                                                                 |
+| ---------------------- | -------:| --------:| ---------------------------------------------------------------------------------- |
+| Nietagowana            | 64 B    | 1518 B   | 6 B MAC docelowy + 6 B MAC źródłowy + 2 B Type/Length + 46–1500 B danych + 4 B FCS |
+| Z jednym tagiem 802.1Q | 68 B    | 1522 B   | Jak wyżej, plus 4 B tagu                                                           |
 
 Błąd FCS/CRC oznacza, że kontrola integralności ramki nie zgadza się z jej zawartością; przyczynę diagnozuje się m.in. w kablu, transceiverze, porcie lub innym elemencie łącza.
 
 > [!IMPORTANT]
-> **MATERIAŁ DO SAMODZIELNEGO PRZYGOTOWANIA** — prowadzący prosił o zapamiętanie wartości EtherType oraz portów znanych usług. Tabela wyjaśnia, co identyfikują te wartości; [porty usług](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład) znajdują się w rozdziale 9. Enkapsulację ramki opisuje [sekcja 3.3](#33-enkapsulacja-i-dekapsulacja-danych), a porty access/trunk i znaczenie VLAN — [sekcja 5.4](#54-sieci-wirtualne-vlan-ieee-8021q-wykład-tablica).
+> **MATERIAŁ DO SAMODZIELNEGO PRZYGOTOWANIA** — prowadzący prosił o zapamiętanie wartości EtherType oraz portów znanych usług. Tabela wyjaśnia, co identyfikują te wartości; [porty usług](#sec-9-3) znajdują się w rozdziale 9. Enkapsulację ramki opisuje [sekcja 3.3](#sec-3-3), a porty access/trunk i znaczenie VLAN — [sekcja 5.4](#sec-5-4).
 
-### 4.2. MTU i ramki Jumbo (Jumbo Frames) <a id="sec-4-2"></a>
+### MTU i ramki Jumbo (Jumbo Frames) <a id="sec-4-2"></a>
 
 MTU (Maximum Transmission Unit) to maksymalny rozmiar jednostki danych warstwy sieciowej (pakietu IP – czyli pola Payload ramki Ethernet), jaki dany interfejs może przesłać w pojedynczej ramce bez konieczności fragmentacji. Standardowe MTU w sieciach Ethernet wynosi 1500 bajtów. Dodanie 4-bajtowego tagu 802.1Q zwiększa całkowity rozmiar ramki do 1522 B, ale NIE zmienia wartości MTU (nadal mieści się 1500 B danych IP).
 
@@ -567,7 +564,7 @@ Ramka Jumbo to ramka Ethernet z ładunkiem większym niż standardowe 1500 B; cz
 
 **Konfiguracja w Linux:** Polecenie konfiguracji MTU w systemie Linux: ip link set dev eth0 mtu 9000
 
-### 4.3. Adres fizyczny MAC (Media Access Control) <a id="sec-4-3"></a>
+### Adres fizyczny MAC (Media Access Control) <a id="sec-4-3"></a>
 
 Adres MAC (standardy IEEE 802) to 48-bitowy (6-bajtowy) identyfikator interfejsu sieciowego, zapisywany w postaci 12 cyfr szesnastkowych (np. 08:00:27:3A:BC:10 lub 08-00-27-3A-BC-10). Adresy globalnie administrowane są przydzielane z bloków IEEE, ale adres lokalnie administrowany, wirtualny lub losowy nie musi być unikalny w skali świata.
 
@@ -620,7 +617,7 @@ IPv6: BRAK (zastąpiony przez multicast ff02::1)</td>
 </tbody>
 </table>
 
-### 4.4. Protokół ARP (Address Resolution Protocol) oraz NDP <a id="sec-4-4"></a>
+### Protokół ARP (Address Resolution Protocol) oraz NDP <a id="sec-4-4"></a>
 
 Protokół ARP (RFC 826) służy do dynamicznego odnajdywania adresu fizycznego MAC odpowiadającego znanemu adresowi IPv4 w obrębie tej samej sieci lokalnej (domeny rozgłoszeniowej). Komunikaty ARP przenoszone są bezpośrednio w ramkach Ethernet z polem EtherType = 0x0806 (bez nagłówka IP; rozmiar komunikatu ARP dla Ethernet/IPv4 wynosi 28 bajtów, więc ramka jest uzupełniana zerami o 18 B do minimalnych 64 B).
 
@@ -652,11 +649,11 @@ Odpowiedź: Router usuwa ramkę wejściową i tworzy nową ramkę dla interfejsu
 
 Odpowiedź: Gdy adres serwera leży poza lokalną podsiecią, host przekazuje pakiet do bramy. W ramce Ethernet celem jest MAC bramy, natomiast docelowy adres IP nadal wskazuje serwer.
 
-## 5. Przełączanie (Switching), sieci VLAN i kontrola pętli (STP) <a id="sec-5"></a>
+## Przełączanie (Switching), sieci VLAN i kontrola pętli (STP) <a id="sec-5"></a>
 
-### 5.1. Zasada działania przełącznika (Switcha) i tablica adresów MAC <a id="sec-5-1"></a>
+### Zasada działania przełącznika (Switcha) i tablica adresów MAC <a id="sec-5-1"></a>
 
-Hasła: [CAM](#137-cam), [FDB](#138-fdb), [MAC](#1320-mac).
+Hasła: [CAM](#term-cam), [FDB](#term-fdb), [MAC](#term-mac).
 
 Switching (przełączanie) to proces przekazywania ramek w warstwie 2 modelu OSI w oparciu o docelowe adresy MAC. Przełącznik buduje i utrzymuje w pamięci CAM (Content Addressable Memory) tablicę adresów MAC – nazywaną także tablicą CAM lub FDB (Forwarding Database) \[Wykład\].
 
@@ -677,16 +674,16 @@ Switching (przełączanie) to proces przekazywania ramek w warstwie 2 modelu OSI
 
 - **Kiedy przełącznik zaczyna zachowywać się jak hub? \[Wykład\]:** Gdy przełącznik nie ma wpisu dla docelowego MAC, zalewa ramkę typu *unknown unicast* w obrębie danego VLAN-u. Przy wyczerpaniu tablicy FDB nowe wpisy mogą nie zostać zapamiętane, przez co taki flooding może się nasilić. Nie oznacza to dosłownie, że urządzenie staje się hubem: ruch nadal nie opuszcza portu wejściowego ani innych VLAN-ów, a w pełnym dupleksie nie powstają kolizje CSMA/CD.
 
-### 5.2. Domeny kolizyjne i domeny rozgłoszeniowe <a id="sec-5-2"></a>
+### Domeny kolizyjne i domeny rozgłoszeniowe <a id="sec-5-2"></a>
 
 | **Parametr / Urządzenie**     | **Domena kolizyjna (Collision Domain)**                                                                                                                                          | **Domena rozgłoszeniowa (Broadcast Domain)**                                                                                                        |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Definicja pojęcia**         | Obszar sieci, w którym ramki wysłane jednocześnie przez dwa urządzenia mogą ulec fizycznej kolizji (zderzeniu sygnałów). Wymaga mechanizmu CSMA/CD i pracy w trybie Half-Duplex. | Obszar sieci, do którego dociera ramka rozgłoszeniowa (FF:FF:FF:FF:FF:FF) lub komunikat ARP Request wygenerowany przez dowolny host w tym obszarze. |
 | **Koncentrator (Hub – L1)**   | NIE DZIELI – wszystkie porty tworzą jedną wspólną domenę kolizyjną.                                                                                                              | NIE DZIELI – wszystkie porty tworzą jedną domenę rozgłoszeniową.                                                                                    |
 | **Przełącznik (Switch – L2)** | DZIELI – każdy pojedynczy port przełącznika stanowi osobną domenę kolizyjną (praca w trybie Full-Duplex bez kolizji).                                                            | NIE DZIELI domyślnie – wszystkie porty tworzą jedną domenę rozgłoszeniową (chyba że skonfigurujemy sieci VLAN).                                     |
 | **Router (L3)**               | DZIELI – każdy interfejs routera to osobna domena kolizyjna.                                                                                                                     | DZIELI – routery nie przekazują dalej ruchu broadcast z warstwy 2; każdy interfejs (lub subinterfejs VLAN) to osobna domena rozgłoszeniowa.         |
 
-### 5.3. Architektura łączenia przełączników w sieci L2 \[Wykład / Tablica\] <a id="sec-5-3"></a>
+### Architektura łączenia przełączników w sieci L2 \[Wykład / Tablica\] <a id="sec-5-3"></a>
 
 Podczas wykładu szczegółowo przeanalizowano problem łączenia przełączników w łańcuch (szeregowo: SW1 — SW2 — SW3 — ... — SW50) w porównaniu z architekturą hierarchiczną (gwiazdy / drzewa, gdzie centralny przełącznik agregacyjny/rdzeniowy SW1 łączy się bezpośrednio z przełącznikami dostępowymi SW2, SW3).
 
@@ -718,17 +715,15 @@ Diagram przedstawia wzorzec logiczny, nie obowiązkowy układ każdego kampusu. 
 
 Zmiana infrastruktury produkcyjnej wymaga planu, okna serwisowego, testów po zmianie i procedury cofnięcia — szczegóły procedury opisano w [rozdziale o operacjach NOC](#sec-11-4).
 
-#### 5.3.1. Agregacja łączy (LAG i LACP) <a id="sec-5-3-1"></a>
+#### Agregacja łączy (LAG i LACP) <a id="sec-5-3-1"></a>
 
 **LAG** (*Link Aggregation Group*) łączy kilka fizycznych łączy Ethernet w jedno logiczne łącze. IEEE 802.1AX opisuje tę funkcję; **LACP** (*Link Aggregation Control Protocol*) pozwala sąsiadującym urządzeniom uzgadniać członkostwo łączy w grupie. Typowe cele to zwiększenie łącznej przepustowości dla wielu przepływów i zachowanie łączności po awarii jednego członka. Oba końce muszą mieć zgodną konfigurację, a dokładne wymagania zależą od sprzętu.
 
-| Co daje LAG | Jak działa | Ograniczenie, o którym warto pamiętać |
-|---|---|---|
-| Większa łączna przepustowość | Ruch wielu przepływów jest rozdzielany między aktywne łącza, zwykle na podstawie skrótu z pól pakietu. | Pojedynczy przepływ zazwyczaj pozostaje na jednym łączu; nie uzyskuje automatycznie sumy przepustowości całej grupy. |
-| Odporność na awarię łącza | Po wykryciu awarii ruch może być przeniesiony na pozostałe aktywne łącza grupy. | Przepustowość grupy maleje; LAG nie chroni przed awarią wspólnego przełącznika ani wszystkich wspólnych elementów trasy. |
-| Jedno logiczne połączenie | Urządzenia widzą grupę jako jeden interfejs logiczny, np. na łączu przełącznik–przełącznik. | Prędkości, tryb, VLAN-y i pozostałe parametry członków muszą być zgodne z wymaganiami urządzeń po obu stronach. |
-
-
+| Co daje LAG                  | Jak działa                                                                                             | Ograniczenie, o którym warto pamiętać                                                                                    |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Większa łączna przepustowość | Ruch wielu przepływów jest rozdzielany między aktywne łącza, zwykle na podstawie skrótu z pól pakietu. | Pojedynczy przepływ zazwyczaj pozostaje na jednym łączu; nie uzyskuje automatycznie sumy przepustowości całej grupy.     |
+| Odporność na awarię łącza    | Po wykryciu awarii ruch może być przeniesiony na pozostałe aktywne łącza grupy.                        | Przepustowość grupy maleje; LAG nie chroni przed awarią wspólnego przełącznika ani wszystkich wspólnych elementów trasy. |
+| Jedno logiczne połączenie    | Urządzenia widzą grupę jako jeden interfejs logiczny, np. na łączu przełącznik–przełącznik.            | Prędkości, tryb, VLAN-y i pozostałe parametry członków muszą być zgodne z wymaganiami urządzeń po obu stronach.          |
 
 **Diagram 5.3-A — Agregacja łączy i rozkład przepustowości.** <a id="fig-diagram-5-3-a-agregacja-czy-i-rozk-ad-przepustowo-ci"></a>
 
@@ -741,14 +736,14 @@ flowchart LR
 
 Przykład z wykładu: uplink agregacyjny może składać się z dwóch łączy po 400 Gb/s, ale komputer podłączony przez port 100 Mb/s nadal ogranicza własną komunikację do możliwości tego portu. LAG zwiększa pojemność wspólnego uplinku dla wielu urządzeń i przepływów; nie przyspiesza wolniejszego portu końcowego ani pojedynczego przepływu ponad możliwości jego ścieżki.
 
-### 5.4. Sieci wirtualne VLAN (IEEE 802.1Q) \[Wykład / Tablica\] <a id="sec-5-4"></a>
+### Sieci wirtualne VLAN (IEEE 802.1Q) \[Wykład / Tablica\] <a id="sec-5-4"></a>
 
-Hasło: [VLAN](#1336-vlan); kolejność pola VLAN w ramce pokazuje [diagram 802.1Q](#412-ramka-z-opcjonalnym-tagiem-vlan-8021q).
+Hasło: [VLAN](#term-vlan); kolejność pola VLAN w ramce pokazuje [diagram 802.1Q](#sec-4-1-2).
 
 VLAN (Virtual Local Area Network, standard IEEE 802.1Q) to mechanizm logicznego podziału fizycznej infrastruktury warstwy 2 (jednego lub wielu przełączników) na odizolowane od siebie sieci wirtualne. Każdy VLAN stanowi odrębną domenę rozgłoszeniową. Hosty podpięte do tego samego przełącznika fizycznego, ale przypisane do różnych VLAN-ów, nie widzą się w warstwie 2 i nie mogą się bezpośrednio komunikować bez udziału urządzenia warstwy 3 (routera lub switcha L3).
 
 | **Tryb pracy portu**         | **Przenoszone VLAN-y**                                                     | **Format ramek na kablu**                                                                          | **Typowe zastosowanie**                                                                                                                                        |
-|------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ---------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Access (Port dostępowy)**  | Dokładnie jeden przypisany VLAN (np. VLAN 100).                            | Ramki NIETAGOWANE (standardowy Ethernet II, 64–1518 B).                                            | Podłączanie urządzeń końcowych (komputery PC, drukarki, kamery IP, serwery bez wirtualizacji).                                                                 |
 | **Trunk (Łącze agregujące)** | Wiele sieci VLAN jednocześnie (lista dopuszczonych VLAN-ów, np. 100, 101). | Ramki TAGOWANE nagłówkiem IEEE 802.1Q (68–1522 B, EtherType 0x8100), z wyjątkiem VLAN-u natywnego. | Połączenia między przełącznikami (Switch–Switch), między przełącznikiem a routerem (Router-on-a-Stick) oraz do serwerów z hiperwizorem (VMware ESXi, Proxmox). |
 | **Hybrid (Hybrydowy)**       | Jeden lub wiele VLAN-ów (konfigurowane per VLAN jako tagged lub untagged). | Mieszane (część VLAN-ów z tagiem 802.1Q, część bez tagu).                                          | Tryb specyficzny dla wybranych producentów (np. Huawei, HP/Aruba); w standardowej praktyce zastępowany przez jawne porty Access i Trunk \[Wykład\].            |
@@ -761,19 +756,13 @@ VLAN (Virtual Local Area Network, standard IEEE 802.1Q) to mechanizm logicznego 
 
 - **Tagowanie 802.1Q na komputerach PC i serwerach \[Wykład\]:** Jeżeli host końcowy zostanie podłączony do portu Trunk, jego karta sieciowa (NIC) musi mieć skonfigurowaną obsługę standardu 802.1Q (utworzony subinterfejs VLAN), w przeciwnym razie odrzuci ramki z polem EtherType 0x8100. W systemie Linux realizuje się to poleceniem: ip link add link eth0 name eth0.100 type vlan id 100, natomiast w systemach Windows/Windows Server wymaga to wsparcia sterownika karty sieciowej lub konfiguracji przełącznika wirtualnego Hyper-V.
 
-
-
-
-
-### 5.5. Pętle w warstwie 2 i protokoły z rodziny STP (Spanning Tree Protocol) <a id="sec-5-5"></a>
+### Pętle w warstwie 2 i protokoły z rodziny STP (Spanning Tree Protocol) <a id="sec-5-5"></a>
 
 Nadmiarowe łącza L2 bez mechanizmu kontroli pętli mogą utworzyć pętlę. Ramka Ethernet nie ma pola TTL, więc broadcasty, nieznane unicasty i część ruchu multicast mogą krążyć i być powielane, wywołując burzę rozgłoszeniową oraz niestabilność tablic MAC.
 
 - **Możliwe skutki pętli w warstwie 2:** (1) burza rozgłoszeniowa zużywająca znaczną część przepustowości i zasobów urządzeń; (2) niestabilność tablic MAC (*MAC flapping*), gdy ten sam adres źródłowy pojawia się na różnych portach; (3) utrata łączności w dotkniętej domenie. Skala i tempo awarii zależą od topologii oraz ruchu.
 
 Rozwiązaniem tego problemu są protokoły drzewa rozpinającego (Spanning Tree), które logicznie blokują nadmiarowe ścieżki (port pozostaje fizycznie aktywny w L1, ale nie przekazuje ramek użytkowników w L2), tworząc topologię drzewa bez pętli. Po awarii aktywnej ścieżki protokół może ponownie przeliczyć topologię i odblokować łącze zapasowe.
-
-
 
 **Diagram 5.5-A — Usuwanie pętli przez drzewo rozpinające.** <a id="fig-diagram-5-5-a-usuwanie-p-tli-przez-drzewo-rozpinaj-ce"></a>
 
@@ -865,21 +854,21 @@ Odpowiedź: Zaleje ramkę na pozostałe porty należące do tego samego VLAN-u, 
 
 Odpowiedź: Trunk przenosi ruch wielu VLAN-ów przez jedno łącze między urządzeniami. Tag 802.1Q identyfikuje VLAN ramki; sposób obsługi ruchu natywnego i dozwolonych VLAN-ów trzeba ustawić zgodnie z konfiguracją urządzeń.
 
-## 6. Warstwa sieciowa: adresowanie IPv4, podsieci (CIDR/VLSM) i IPv6 <a id="sec-6"></a>
+## Warstwa sieciowa: adresowanie IPv4, podsieci (CIDR/VLSM) i IPv6 <a id="sec-6"></a>
 
-### 6.1. Budowa adresu IPv4 i klasy historyczne <a id="sec-6-1"></a>
+### Budowa adresu IPv4 i klasy historyczne <a id="sec-6-1"></a>
 
 Adres IPv4 ma długość 32 bitów (4 bajty) i zapisywany jest w notacji dziesiętnej z kropkami (dotted-decimal), jako cztery oktety z zakresu 0–255 (np. 192.168.10.25). Składa się z dwóch części rozdzielonych maską podsieci: części sieciowej (identyfikującej sieć) oraz części hosta (identyfikującej konkretny interfejs w tej sieci).
 
 | **Klasa**   | **Zakres 1. oktetu** | **Wiodące bity** | **Domyślna maska**  | **Przeznaczenie i status**                                                                                                                                        |
-|-------------|----------------------|------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------- | -------------------- | ---------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Klasa A** | 1 – 126              | 0xxxxxxx         | 255.0.0.0 (/8)      | Bardzo duże sieci (16 777 214 hostów). Oktet 0 (sieć bieżąca) i 127 (loopback) zarezerwowane. Podział klasowy jest historyczny (zastąpiony przez CIDR w 1993 r.). |
 | **Klasa B** | 128 – 191            | 10xxxxxx         | 255.255.0.0 (/16)   | Średnie i duże sieci (65 534 hostów). Status: historyczny.                                                                                                        |
 | **Klasa C** | 192 – 223            | 110xxxxx         | 255.255.255.0 (/24) | Małe sieci lokalne (254 hostów). Status: historyczny.                                                                                                             |
 | **Klasa D** | 224 – 239            | 1110xxxx         | Brak (nie dotyczy)  | Adresacja grupowa Multicast (224.0.0.0/4) – aktualnie używana.                                                                                                    |
 | **Klasa E** | 240 – 255            | 1111xxxx         | Brak (nie dotyczy)  | Zarezerwowana do celów badawczych i eksperymentalnych (240.0.0.0/4).                                                                                              |
 
-### 6.2. Specjalne i zarezerwowane zakresy adresów IPv4 <a id="sec-6-2"></a>
+### Specjalne i zarezerwowane zakresy adresów IPv4 <a id="sec-6-2"></a>
 
 <table>
 <colgroup>
@@ -930,28 +919,28 @@ Adres IPv4 ma długość 32 bitów (4 bajty) i zapisywany jest w notacji dziesi�
 </tbody>
 </table>
 
-Adresacja IP ma także różne **typy transmisji**. Zasoby adresowe przydziela się hierarchicznie: globalną pulą koordynuje IANA, a adresy w regionie przydziela RIR — w Europie RIPE NCC — często za pośrednictwem LIR. Zobacz [organizacje i podział ról](#13-organizacje-zarządzające-zasobami-internetu).
+Adresacja IP ma także różne **typy transmisji**. Zasoby adresowe przydziela się hierarchicznie: globalną pulą koordynuje IANA, a adresy w regionie przydziela RIR — w Europie RIPE NCC — często za pośrednictwem LIR. Zobacz [organizacje i podział ról](#sec-1-3).
 
-#### 6.2.1. Unicast IPv4 <a id="sec-6-2-1"></a>
+#### Unicast IPv4 <a id="sec-6-2-1"></a>
 
 **Unicast** oznacza komunikację od jednego nadawcy do jednego odbiorcy. Większość zwykłych połączeń IP jest unicastowa; adres może być prywatny albo publiczny, a jego osiągalność zależy od konfiguracji routingu i filtrów.
 
-#### 6.2.2. Broadcast IPv4 <a id="sec-6-2-2"></a>
+#### Broadcast IPv4 <a id="sec-6-2-2"></a>
 
 **Broadcast** oznacza wysłanie pakietu do wszystkich hostów w danej domenie rozgłoszeniowej. IPv4 ma m.in. ograniczony adres rozgłoszeniowy `255.255.255.255`, którego routery nie przekazują dalej; broadcast skierowany do konkretnej podsieci zależy od jej adresacji i nie jest równoważny multicastowi.
 
-#### 6.2.3. Multicast IP <a id="sec-6-2-3"></a>
+#### Multicast IP <a id="sec-6-2-3"></a>
 
-**Multicast** dostarcza ruch do hostów, które dołączyły do grupy. IPv4 używa zakresu `224.0.0.0/4`, a członkostwo hostów sygnalizuje m.in. IGMP; IPv6 używa adresów zaczynających się od `ff00::/8` i mechanizmu MLD opartego na ICMPv6. Multicast nie oznacza rozsyłania do wszystkich hostów, a IPv6 nie ma broadcastu. Zobacz [IGMP](#72-protokół-igmp-internet-group-management-protocol) i [NDP/Neighbor Discovery](#44-protokół-arp-address-resolution-protocol-oraz-ndp).
+**Multicast** dostarcza ruch do hostów, które dołączyły do grupy. IPv4 używa zakresu `224.0.0.0/4`, a członkostwo hostów sygnalizuje m.in. IGMP; IPv6 używa adresów zaczynających się od `ff00::/8` i mechanizmu MLD opartego na ICMPv6. Multicast nie oznacza rozsyłania do wszystkich hostów, a IPv6 nie ma broadcastu. Zobacz [IGMP](#sec-7-2) i [NDP/Neighbor Discovery](#sec-4-4).
 
-### 6.3. CIDR, formaty zapisu maski podsieci oraz obliczanie adresów <a id="sec-6-3"></a>
+### CIDR, formaty zapisu maski podsieci oraz obliczanie adresów <a id="sec-6-3"></a>
 
-Hasło: [CIDR](#139-cidr).
+Hasło: [CIDR](#term-cidr).
 
 Wprowadzony w 1993 roku (RFC 1519, obecnie RFC 4632) mechanizm CIDR (Classless Inter-Domain Routing) zniósł sztywny podział na klasy A, B i C, wprowadzając prefiks sieciowy o dowolnej długości /n (od /0 do /32). Maska podsieci musi być zawsze ciągłym blokiem jedynek (część sieciowa) zakończonym ciągłym blokiem zer (część hosta).
 
 | **Format zapisu**             | **Przykład dla sieci /24**          | **Przykład dla sieci /27**          | **Zastosowanie praktyczne**                                                                                                                                   |
-|-------------------------------|-------------------------------------|-------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ----------------------------- | ----------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Prefiksowy (CIDR)**         | /24 (np. 192.168.1.0/24)            | /27 (np. 10.10.10.64/27)            | Standardowy zapis w routingu, dokumentacji, poleceniach Linux (ip a).                                                                                         |
 | **Dziesiętny kropkowy**       | 255.255.255.0                       | 255.255.255.224                     | Konfiguracja interfejsów w systemach Windows, Cisco IOS, plikach konfiguracyjnych.                                                                            |
 | **Binarny**                   | 11111111.11111111.11111111.00000000 | 11111111.11111111.11111111.11100000 | Analiza operacji logicznej AND (Adres IP AND Maska = Adres sieci).                                                                                            |
@@ -959,15 +948,15 @@ Wprowadzony w 1993 roku (RFC 1519, obecnie RFC 4632) mechanizm CIDR (Classless I
 
 **Klasyczne granice a CIDR.** Historyczne klasy używały domyślnych granic `/8`, `/16` i `/24`. CIDR pozwala wybrać granicę prefiksu niezależnie od pierwszego oktetu, dzięki czemu można dopasować rozmiar podsieci do potrzeb i agregować sąsiednie bloki. Współczesny routing opiera się na prefiksach CIDR, a podział klasowy jest pojęciem historycznym.
 
-| Podejście | Przykładowa granica | Skutek projektowy |
-|---|---|---|
-| Klasowe, historyczne | adresy klasy A `/8`, B `/16`, C `/24` | Duże, sztywne pule; trudne dopasowanie rozmiaru do liczby hostów |
-| CIDR, bezklasowe | np. `10.10.10.64/27` | Dowolna długość prefiksu; bloki można dzielić i agregować przy zachowaniu granic binarnych |
+| Podejście            | Przykładowa granica                   | Skutek projektowy                                                                          |
+| -------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Klasowe, historyczne | adresy klasy A `/8`, B `/16`, C `/24` | Duże, sztywne pule; trudne dopasowanie rozmiaru do liczby hostów                           |
+| CIDR, bezklasowe     | np. `10.10.10.64/27`                  | Dowolna długość prefiksu; bloki można dzielić i agregować przy zachowaniu granic binarnych |
 
 **Wzory obliczeniowe:** Jeżeli maska ma długość /n, to liczba bitów przeznaczonych na adresację hostów wynosi h = 32 − n. Całkowita liczba adresów w podsieci wynosi 2^h, natomiast liczba użytecznych adresów dla hostów wynosi 2^h − 2 (odejmujemy dwa adresy zarezerwowane: pierwszy adres w bloku – wszystkie bity hosta równe 0 – to Adres Sieci, a ostatni adres w bloku – wszystkie bity hosta równe 1 – to Adres Rozgłoszeniowy / Broadcast). Wyjątki: maska /31 (RFC 3021 – 2 adresy użyteczne na łączach punkt–punkt między routerami) oraz /32 (pojedynczy adres hosta).
 
 | **Prefiks CIDR** | **Maska dziesiętna** | **Maska Wildcard** | **Bity hosta (h)** | **Wszystkie adresy (2^h)** | **Użyteczne hosty (2^h − 2)** |
-|------------------|----------------------|--------------------|--------------------|----------------------------|-------------------------------|
+| ---------------- | -------------------- | ------------------ | ------------------ | -------------------------- | ----------------------------- |
 | **/24**          | 255.255.255.0        | 0.0.0.255          | 8                  | 256                        | 254                           |
 | **/25**          | 255.255.255.128      | 0.0.0.127          | 7                  | 128                        | 126                           |
 | **/26**          | 255.255.255.192      | 0.0.0.63           | 6                  | 64                         | 62                            |
@@ -989,25 +978,23 @@ Dla maski z niepełnym oktetem znajdź oktet maski o wartości od 1 do 254. Rozm
 
 **Przykład: adres `10.10.10.77/27`**
 
-| Krok | Obliczenie | Wynik |
-|---|---|---|
-| Maska | `/27 = 255.255.255.224` | Niepełny jest czwarty oktet |
-| Rozmiar bloku | `256 − 224` | `32` |
-| Początek zakresu | Największa wielokrotność 32 nie większa niż 77 | `64` |
-| Sieć | Zachowaj pierwsze trzy oktety, czwarty ustaw na 64 | `10.10.10.64/27` |
-| Broadcast | `64 + 32 − 1` | `10.10.10.95` |
-| Hosty | `10.10.10.65` do `10.10.10.94` | 30 adresów użytecznych |
+| Krok             | Obliczenie                                         | Wynik                       |
+| ---------------- | -------------------------------------------------- | --------------------------- |
+| Maska            | `/27 = 255.255.255.224`                            | Niepełny jest czwarty oktet |
+| Rozmiar bloku    | `256 − 224`                                        | `32`                        |
+| Początek zakresu | Największa wielokrotność 32 nie większa niż 77     | `64`                        |
+| Sieć             | Zachowaj pierwsze trzy oktety, czwarty ustaw na 64 | `10.10.10.64/27`            |
+| Broadcast        | `64 + 32 − 1`                                      | `10.10.10.95`               |
+| Hosty            | `10.10.10.65` do `10.10.10.94`                     | 30 adresów użytecznych      |
 
 **Obliczenie bitowe tego samego przykładu.** `/27` oznacza, że 27 pierwszych bitów jest prefiksem sieci, a 5 ostatnich — częścią hosta. W ostatnim oktecie `77` zapisuje się jako `01001101`, a maskę `224` jako `11100000`. Operacja AND zachowuje tylko bity sieci: `01001101 AND 11100000 = 01000000`, czyli `64`. Stąd identyfikatorem sieci jest `10.10.10.64/27`. Pięć bitów hosta daje `2⁵ = 32` adresy: sieć `.64`, hosty `.65–.94`, broadcast `.95`.
 
-| Adres/prefiks | Ostatni oktet (binarnie) | Wynik / znaczenie |
-|---|---|---|
-| IP `10.10.10.77` | `01001101` | Adres wejściowy |
-| Maska `/27` | `11100000` (`224`) | 3 bity sieci w tym oktecie, 5 hosta |
-| IP AND maska | `01000000` (`64`) | Początek bloku, adres sieci |
-| Broadcast | `01011111` (`95`) | Ostatni adres w 32-adresowym bloku |
-
-
+| Adres/prefiks    | Ostatni oktet (binarnie) | Wynik / znaczenie                   |
+| ---------------- | ------------------------ | ----------------------------------- |
+| IP `10.10.10.77` | `01001101`               | Adres wejściowy                     |
+| Maska `/27`      | `11100000` (`224`)       | 3 bity sieci w tym oktecie, 5 hosta |
+| IP AND maska     | `01000000` (`64`)        | Początek bloku, adres sieci         |
+| Broadcast        | `01011111` (`95`)        | Ostatni adres w 32-adresowym bloku  |
 
 **Diagram 6.3-A — Podział puli `/24` na coraz mniejsze prefiksy CIDR.** <a id="fig-diagram-6-3-a-podzia-puli-24-na-coraz-mniejsze-prefiksy-cidr"></a>
 
@@ -1025,19 +1012,19 @@ flowchart LR
 
 **CIDR w routingu (agregacja).** Mechanizm działa też w drugą stronę: kilka sąsiadujących bloków można przedstawić krótszym, wspólnym prefiksem, jeśli ich zakresy są wyrównane i polityka ogłaszania na to pozwala. Na przykład `192.0.2.0/25` i `192.0.2.128/25` dokładnie pokrywają `192.0.2.0/24`. Nie wolno agregować dowolnych sieci tylko dlatego, że mają podobne początki — agregat musi obejmować właściwy zakres i nie może kierować ruchu do nieosiągalnych adresów.
 
-| Podział adresu `10.10.10.77` | Prefix/maska | Rozmiar bloku | Zakres bloku | Czy obejmuje `.77`? |
-|---|---:|---:|---|---|
-| `/24` | `255.255.255.0` | 256 | `.0–.255` | Tak |
-| `/25` | `255.255.255.128` | 128 | `.0–.127` | Tak |
-| `/26` | `255.255.255.192` | 64 | `.64–.127` | Tak |
-| `/27` | `255.255.255.224` | 32 | `.64–.95` | Tak |
-| `/28` | `255.255.255.240` | 16 | `.64–.79` | Tak |
-| `/29` | `255.255.255.248` | 8 | `.72–.79` | Tak |
-| `/30` | `255.255.255.252` | 4 | `.76–.79` | Tak |
+| Podział adresu `10.10.10.77` | Prefix/maska      | Rozmiar bloku | Zakres bloku | Czy obejmuje `.77`? |
+| ---------------------------- | -----------------:| -------------:| ------------ | ------------------- |
+| `/24`                        | `255.255.255.0`   | 256           | `.0–.255`    | Tak                 |
+| `/25`                        | `255.255.255.128` | 128           | `.0–.127`    | Tak                 |
+| `/26`                        | `255.255.255.192` | 64            | `.64–.127`   | Tak                 |
+| `/27`                        | `255.255.255.224` | 32            | `.64–.95`    | Tak                 |
+| `/28`                        | `255.255.255.240` | 16            | `.64–.79`    | Tak                 |
+| `/29`                        | `255.255.255.248` | 8             | `.72–.79`    | Tak                 |
+| `/30`                        | `255.255.255.252` | 4             | `.76–.79`    | Tak                 |
 
 Ta sama liczba IP może więc należeć do wielu nakładających się bloków. W konfiguracji hosta i tablicy tras liczy się konkretny prefiks; do routingu wybiera się najdokładniejszy pasujący blok.
 
-### 6.4. Podział na podsieci o zmiennej długości maski (VLSM) <a id="sec-6-4"></a>
+### Podział na podsieci o zmiennej długości maski (VLSM) <a id="sec-6-4"></a>
 
 VLSM (Variable Length Subnet Mask) to technika podziału sieci głównej na podsieci o różnej wielkości, dopasowane do rzeczywistego zapotrzebowania na adresy hostów (co zapobiega marnowaniu adresów IP). Złota zasada projektowania VLSM: podział zawsze rozpoczynamy od podsieci wymagającej największej liczby adresów, przydzielając kolejne bloki od początku puli.
 
@@ -1050,8 +1037,6 @@ VLSM (Variable Length Subnet Mask) to technika podziału sieci głównej na pods
 - **3. Dział C (20 hostów):** Najmniejsza potęga dwójki \>= 20 + 2 to 32 (2^5 -\> h=5 -\> maska /27). Sieć: 192.168.10.192/27 (hosty .193 – .222, broadcast .223).
 
 - **4. Łącze P2P (2 hosty):** Najmniejsza potęga dwójki \>= 2 + 2 to 4 (2^2 -\> h=2 -\> maska /30). Sieć: 192.168.10.224/30 (hosty .225 – .226, broadcast .227). Pozostały zakres .228 – .255 pozostaje jako rezerwa.
-
-
 
 **Diagram 6.4-A — Przydział podsieci VLSM od największego bloku.** <a id="fig-diagram-6-4-a-przydzia-podsieci-vlsm-od-najwi-kszego-bloku"></a>
 
@@ -1069,46 +1054,43 @@ flowchart TD
 
 **Interpretacja Diagramu 6.4-A — przydział VLSM od największego bloku do najmniejszego.** <a id="fig-rysunek-6-4-a-przydzia-vlsm-od-najwi-kszego-bloku-do-najmniejszego"></a> Najpierw przydziela się `/25` dla 100 hostów, następnie w pozostałej przestrzeni `/26`, `/27` i `/30`. Każdy blok zaczyna się na granicy wyrównanej do swojego rozmiaru: 128, 64, 32 i 4 adresów. W ten sposób bloki się nie nakładają, a końcowa pula `.228–.255` zostaje wolna na rozwój.
 
-### 6.5. Protokół IPv6 (Internet Protocol version 6) <a id="sec-6-5"></a>
+### Protokół IPv6 (Internet Protocol version 6) <a id="sec-6-5"></a>
 
 IPv6 (RFC 8200) zapewnia większą przestrzeń adresową i zmieniony format nagłówka IP. Nie jest zgodny bitowo z IPv4; do komunikacji między rodzinami adresów potrzebne są mechanizmy przejściowe, np. dual stack albo DNS64/NAT64. IPv6 nie oznacza, że każdy adres hosta jest publicznie routowalny: obok GUA używa się m.in. adresów link-local i ULA. Adres IPv6 ma długość 128 bitów i zapisywany jest jako 8 grup po 4 cyfry szesnastkowe oddzielone dwukropkami (np. 2001:0db8:0000:0000:0000:0000:0000:0001). Zasady skracania zapisu: (1) w każdej grupie można pominąć wiodące zera (0db8 -\> db8); (2) jeden najdłuższy ciąg samych zerowych grup można zastąpić podwójnym dwukropkiem :: (tylko raz w jednym adresie!). Powyższy adres skraca się do postaci: 2001:db8::1.
 
 - **Kluczowe cechy architektoniczne IPv6:** Stały rozmiar podstawowego nagłówka (40 bajtów, bez sumy kontrolnej), brak fragmentacji przez routery pośrednie (fragmentować może host nadawczy, m.in. po Path MTU Discovery), brak broadcastu IPv6 i brak ARP (NDP korzysta m.in. z multicastu), a typowy prefiks podsieci LAN to `/64` (64 bity prefiksu i 64 bity identyfikatora interfejsu).
 
-| **Prefiks / Adres IPv6**            | **Typ adresu IPv6**          | **Odpowiednik w IPv4 (jeśli istnieje) i przeznaczenie \[Wykład\]**                                                                                                                                                            |
-|-------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **2000::/3**                        | Global Unicast Address (GUA) | Globalne adresy IPv6 unicast. Przydzielone adresy mogą być routowane w publicznym Internecie; sam prefiks nie gwarantuje, że konkretny adres został przydzielony ani jest osiągalny.                                                                                                      |
-| **fe80::/10**                       | Link-Local Address           | Adresy ważne tylko na lokalnym łączu i nieprzekazywane przez routery. Tworzone na interfejsach IPv6; używane m.in. przez NDP oraz jako adres źródłowy Router Advertisement. Nie są odpowiednikiem zakresu IPv4 `169.254.0.0/16`. |
-| **fc00::/7 (zwykle fd00::/8)**       | Unique Local Address (ULA)   | Adresacja do komunikacji lokalnej, nieprzeznaczona do routingu w publicznym Internecie. `fc00::/7` jest zarezerwowane dla ULA; lokalne przydziały używają `fd00::/8`. To funkcjonalna analogia do prywatnych IPv4, ale nie odpowiednik bit w bit. |
-| **::1/128**                         | Loopback                     | 127.0.0.1 – interfejs pętli zwrotnej hosta.                                                                                                                                                                                    |
-| **::/128**                          | Unspecified                  | 0.0.0.0 – adres nieokreślony (używany np. podczas autokonfiguracji przed uzyskaniem adresu).                                                                                                                                   |
-| **ff00::/8**                        | Multicast                    | 224.0.0.0/4. Np. ff02::1 (wszystkie węzły w łączu), ff02::2 (wszystkie routery w łączu).                                                                                                                                       |
-| **Adresacja Anycast**               | Anycast (z puli GUA)         | Ten sam adres IP przypisany jednocześnie do wielu rozproszonych geograficznie serwerów. Protokoły routingu (BGP) kierują pakiet klienta do najbliższego topologicznie węzła (np. serwery Root DNS, CDN).                       |
+| **Prefiks / Adres IPv6**       | **Typ adresu IPv6**          | **Odpowiednik w IPv4 (jeśli istnieje) i przeznaczenie \[Wykład\]**                                                                                                                                                                                |
+| ------------------------------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **2000::/3**                   | Global Unicast Address (GUA) | Globalne adresy IPv6 unicast. Przydzielone adresy mogą być routowane w publicznym Internecie; sam prefiks nie gwarantuje, że konkretny adres został przydzielony ani jest osiągalny.                                                              |
+| **fe80::/10**                  | Link-Local Address           | Adresy ważne tylko na lokalnym łączu i nieprzekazywane przez routery. Tworzone na interfejsach IPv6; używane m.in. przez NDP oraz jako adres źródłowy Router Advertisement. Nie są odpowiednikiem zakresu IPv4 `169.254.0.0/16`.                  |
+| **fc00::/7 (zwykle fd00::/8)** | Unique Local Address (ULA)   | Adresacja do komunikacji lokalnej, nieprzeznaczona do routingu w publicznym Internecie. `fc00::/7` jest zarezerwowane dla ULA; lokalne przydziały używają `fd00::/8`. To funkcjonalna analogia do prywatnych IPv4, ale nie odpowiednik bit w bit. |
+| **::1/128**                    | Loopback                     | 127.0.0.1 – interfejs pętli zwrotnej hosta.                                                                                                                                                                                                       |
+| **::/128**                     | Unspecified                  | 0.0.0.0 – adres nieokreślony (używany np. podczas autokonfiguracji przed uzyskaniem adresu).                                                                                                                                                      |
+| **ff00::/8**                   | Multicast                    | 224.0.0.0/4. Np. ff02::1 (wszystkie węzły w łączu), ff02::2 (wszystkie routery w łączu).                                                                                                                                                          |
+| **Adresacja Anycast**          | Anycast (z puli GUA)         | Ten sam adres IP przypisany jednocześnie do wielu rozproszonych geograficznie serwerów. Protokoły routingu (BGP) kierują pakiet klienta do najbliższego topologicznie węzła (np. serwery Root DNS, CDN).                                          |
 
-
-
-#### 6.5.1. Global Unicast Address (GUA) <a id="sec-6-5-1"></a>
+#### Global Unicast Address (GUA) <a id="sec-6-5-1"></a>
 
 **GUA** to globalny adres unicast IPv6. Prefiks `2000::/3` obejmuje globalną pulę unicast; rzeczywista osiągalność zależy od przydzielenia adresu i ogłaszania tras. GUA nie oznacza, że zapora hosta ma dopuścić wszystkie połączenia przychodzące.
 
-#### 6.5.2. Unique Local Address (ULA) <a id="sec-6-5-2"></a>
+#### Unique Local Address (ULA) <a id="sec-6-5-2"></a>
 
 **ULA** z `fc00::/7` służy do komunikacji lokalnej i nie jest przeznaczona do routingu w publicznym Internecie. W praktyce lokalne pule tworzy się z `fd00::/8`; to funkcjonalna analogia prywatnych adresów IPv4, ale nie ten sam mechanizm.
 
-#### 6.5.3. Link-local <a id="sec-6-5-3"></a>
+#### Link-local <a id="sec-6-5-3"></a>
 
 Adres **link-local** z `fe80::/10` działa wyłącznie w obrębie lokalnego łącza i nie jest przekazywany przez routery. Jest wykorzystywany m.in. przez Neighbor Discovery i komunikaty Router Advertisement.
 
-#### 6.5.4. Multicast IPv6 <a id="sec-6-5-4"></a>
+#### Multicast IPv6 <a id="sec-6-5-4"></a>
 
 Adresy multicast należą do `ff00::/8`. Pozwalają wysłać pakiet do wskazanej grupy odbiorców; IPv6 nie używa broadcastu. Przykładowo `ff02::1` oznacza wszystkie węzły w łączu.
 
-#### 6.5.5. Anycast IPv6 <a id="sec-6-5-5"></a>
+#### Anycast IPv6 <a id="sec-6-5-5"></a>
 
 Anycast przypisuje ten sam adres unicast wielu węzłom. Routing dostarcza pakiet do jednego z nich, zgodnie z trasami i polityką sieci; nie musi to być najbliższy geograficznie serwer. Przykładem są usługi DNS i CDN.
 
-Więcej o autokonfiguracji IPv6 przez SLAAC znajduje się w [sekcji 7.3](#73-protokół-dhcp-dynamic-host-configuration-protocol-i-slaac).
-
+Więcej o autokonfiguracji IPv6 przez SLAAC znajduje się w [sekcji 7.3](#sec-7-3).
 
 W prostej sieci bez relay klient i serwer wymieniają komunikaty bezpośrednio w tym samym segmencie. Odpowiedzi DHCP mogą być broadcast lub unicast zależnie od stanu klienta i flag protokołu.
 
@@ -1131,39 +1113,37 @@ Odpowiedź: Pozostają 3 bity hosta, więc jest 2³ = 8 adresów całkowitych. W
 
 Odpowiedź: Do komunikacji w obrębie lokalnego łącza, np. z sąsiadami i przy wykrywaniu routera. Adresy link-local z `fe80::/10` nie są routowane między łączami.
 
-## 7. Protokoły pomocnicze warstwy sieciowej i autokonfiguracja: ICMP, IGMP, DHCP <a id="sec-7"></a>
+## Protokoły pomocnicze warstwy sieciowej i autokonfiguracja: ICMP, IGMP, DHCP <a id="sec-7"></a>
 
 [Uzupełnienie materiałów] ICMP, IGMP i DHCP to protokoły sterujące lub konfiguracyjne używane obok IP; zostały tu dodane jako podstawowy kontekst techniczny.
 
-### 7.1. Protokół ICMP (Internet Control Message Protocol) <a id="sec-7-1"></a>
+### Protokół ICMP (Internet Control Message Protocol) <a id="sec-7-1"></a>
 
-Hasło: [ICMP](#1317-icmp); przykład diagnozy ping znajduje się w [sekcji 12.2](#122-pytanie-z-wykładu-adresacja-ip-jest-poprawna-ale-ping-nie-działa-co-sprawdzić).
+Hasło: [ICMP](#term-icmp); przykład diagnozy ping znajduje się w [sekcji 12.2](#sec-12-2).
 
 ICMPv4 (RFC 792, numer protokołu IP = 1) oraz ICMPv6 (RFC 4443, Next Header = 58) to protokoły sterujące i diagnostyczne warstwy 3, wykorzystywane przez urządzenia sieciowe do raportowania błędów transmisji oraz wymiany komunikatów kontrolnych. Mimo że komunikaty ICMP są przenoszone wewnątrz pakietów IP, klasyfikuje się je jako integralną część warstwy sieciowej.
 
-| **Typ / Kod ICMPv4**  | **Nazwa komunikatu**        | **Znaczenie i rola diagnostyczna**                                                                                                                                                                                                                                         |
-|-----------------------|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Typ 8 / Kod 0**     | Echo Request                | Żądanie echa wysyłane przez narzędzie ping w celu sprawdzenia osiągalności hosta.                                                                                                                                                                                          |
-| **Typ 0 / Kod 0**     | Echo Reply                  | Odpowiedź echa potwierdzająca osiągalność hosta i pozwalająca zmierzyć czas RTT (Round-Trip Time).                                                                                                                                                                         |
+| **Typ / Kod ICMPv4**  | **Nazwa komunikatu**        | **Znaczenie i rola diagnostyczna**                                                                                                                                                                                                                                                                                                              |
+| --------------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Typ 8 / Kod 0**     | Echo Request                | Żądanie echa wysyłane przez narzędzie ping w celu sprawdzenia osiągalności hosta.                                                                                                                                                                                                                                                               |
+| **Typ 0 / Kod 0**     | Echo Reply                  | Odpowiedź echa potwierdzająca osiągalność hosta i pozwalająca zmierzyć czas RTT (Round-Trip Time).                                                                                                                                                                                                                                              |
 | **Typ 3 / Kody 0–15** | Destination Unreachable     | Cel nieosiągalny. Najważniejsze kody: Kod 0 (Network Unreachable – brak trasy do sieci), Kod 1 (Host Unreachable – host nieosiągalny; przyczyną może być m.in. problem z warstwą łącza, trasa lub polityka filtracji), Kod 3 (Port Unreachable – port UDP zamknięty), Kod 4 (Fragmentation Needed and DF set – kluczowy dla mechanizmu PMTUD!). |
-| **Typ 11 / Kod 0**    | Time Exceeded (TTL Expired) | Czas życia pakietu (TTL) spadł do zera w tranzycie. Wykorzystywany przez narzędzie traceroute / tracert do odkrywania kolejnych routerów na trasie (wysyłanie pakietów z TTL = 1, 2, 3...).                                                                                |
-| **Typ 5 / Kody 0–3**  | Redirect                    | Informacja od routera dla hosta o istnieniu lepszej bramy dla danego celu w tej samej sieci lokalnej (często blokowany ze względów bezpieczeństwa).                                                                                                                        |
+| **Typ 11 / Kod 0**    | Time Exceeded (TTL Expired) | Czas życia pakietu (TTL) spadł do zera w tranzycie. Wykorzystywany przez narzędzie traceroute / tracert do odkrywania kolejnych routerów na trasie (wysyłanie pakietów z TTL = 1, 2, 3...).                                                                                                                                                     |
+| **Typ 5 / Kody 0–3**  | Redirect                    | Informacja od routera dla hosta o istnieniu lepszej bramy dla danego celu w tej samej sieci lokalnej (często blokowany ze względów bezpieczeństwa).                                                                                                                                                                                             |
 
-### 7.2. Protokół IGMP (Internet Group Management Protocol) <a id="sec-7-2"></a>
+### Protokół IGMP (Internet Group Management Protocol) <a id="sec-7-2"></a>
 
 IGMP (RFC 3376 – IGMPv3, numer protokołu IP = 2) działa w sieciach IPv4 pomiędzy hostami a lokalnym routerem multicastowym. Służy do dynamicznego zgłaszania przez hosty chęci dołączenia do konkretnej grupy multicastowej (np. transmisja IPTV, wideokonferencja) lub jej opuszczenia.
 
 - **IGMP Snooping na przełącznikach L2:** Bez odpowiedniej informacji o odbiorcach część przełączników może zalewać nieznany multicast; zachowanie zależy od implementacji i konfiguracji. Funkcja IGMP Snooping pozwala przełącznikowi „podsłuchiwać” komunikaty IGMP Membership Report/Leave między hostami a routerem i kierować strumień multicastowy wyłącznie na te porty, do których podłączeni są subskrybenci danej grupy. W sieciach IPv6 rolę IGMP pełni protokół MLD (Multicast Listener Discovery, część ICMPv6).
 
-### 7.3. Protokół DHCP (Dynamic Host Configuration Protocol) i SLAAC <a id="sec-7-3"></a>
+### Protokół DHCP (Dynamic Host Configuration Protocol) i SLAAC <a id="sec-7-3"></a>
 
-Hasło: [DHCP](#1313-dhcp); porównaj z [autokonfiguracją IPv6](#651-global-unicast-address-gua).
+Hasło: [DHCP](#term-dhcp); porównaj z [autokonfiguracją IPv6](#sec-6-5-1).
 
 DHCP (RFC 2131) to protokół warstwy aplikacji wykorzystujący warstwę transportową UDP (port serwera: UDP 67, port klienta: UDP 68). Umożliwia automatyczne przydzielanie hostom w sieci parametrów konfiguracyjnych IPv4 na określony czas dzierżawy (Lease Time): adresu IP, maski podsieci, bramy domyślnej (Default Gateway) oraz adresów serwerów DNS.
 
 **Wymiana komunikatów DORA:** Proces uzyskiwania adresu DHCP składa się z czterech kroków (akronim DORA):
-
-
 
 **Diagram 7.3-A — Wymiana DORA podczas uzyskiwania konfiguracji DHCP.** <a id="fig-diagram-7-3-a-wymiana-dora-podczas-uzyskiwania-konfiguracji-dhcp"></a>
 
@@ -1206,9 +1186,9 @@ Odpowiedź: Klient wysyła Discover, serwer odpowiada Offer, klient prosi o wybr
 
 Odpowiedź: Nie. Ping bada odpowiedź ICMP do adresu IP. Usługa może nie działać mimo odpowiedzi ping, np. przez zamknięty port, błąd konfiguracji aplikacji albo niesprawne rozwiązywanie nazwy.
 
-## 8. Routing statyczny, dynamiczny oraz komunikacja między VLAN-ami <a id="sec-8"></a>
+## Routing statyczny, dynamiczny oraz komunikacja między VLAN-ami <a id="sec-8"></a>
 
-### 8.1. Komunikacja między VLAN-ami (Inter-VLAN Routing) \[Wykład / Tablica\] <a id="sec-8-1"></a>
+### Komunikacja między VLAN-ami (Inter-VLAN Routing) \[Wykład / Tablica\] <a id="sec-8-1"></a>
 
 Ponieważ każdy VLAN jest odizolowaną domeną rozgłoszeniową w warstwie 2, wymiana danych pomiędzy hostami należącymi do różnych VLAN-ów wymaga użycia urządzenia warstwy 3 (routera lub przełącznika warstwy 3). Na wykładach i tablicy omówiono dwa główne warianty realizacji tego połączenia:
 
@@ -1224,14 +1204,12 @@ Każdy VLAN jest osobną domeną rozgłoszeniową L2. Routing między nimi wymag
 
 W przykładzie są dwa hosty i jedna brama w każdym VLAN-ie, czyli trzy adresy hostów. Najmniejsza typowa podsieć IPv4, która mieści je z adresem sieci i broadcastem, to `/29`.
 
-| VLAN | Podsieć | Brama | Hosty | Broadcast |
-|---|---|---|---|---|
-| 101 | `192.168.0.0/29` | `192.168.0.1` | `192.168.0.2`, `192.168.0.3` | `192.168.0.7` |
-| 100 | `192.168.0.8/29` | `192.168.0.9` | `192.168.0.10`, `192.168.0.11` | `192.168.0.15` |
+| VLAN | Podsieć          | Brama         | Hosty                          | Broadcast      |
+| ---- | ---------------- | ------------- | ------------------------------ | -------------- |
+| 101  | `192.168.0.0/29` | `192.168.0.1` | `192.168.0.2`, `192.168.0.3`   | `192.168.0.7`  |
+| 100  | `192.168.0.8/29` | `192.168.0.9` | `192.168.0.10`, `192.168.0.11` | `192.168.0.15` |
 
 Prefiks `/29` ma 8 adresów łącznie i zwykle 6 adresów hostów po odjęciu adresu sieci oraz broadcastu. Pierwszy użyteczny adres często wybiera się na bramę, ale to konwencja administracyjna, a nie wymaganie protokołu.
-
-
 
 **Diagram 8.1-A — Ruch pomiędzy VLAN-ami przez bramę warstwy trzeciej.** <a id="fig-diagram-8-1-a-ruch-pomi-dzy-vlan-ami-przez-bram-warstwy-trzeciej"></a>
 
@@ -1244,11 +1222,9 @@ flowchart LR
   SW ---|"trunk 802.1Q · VLAN 100 i 101"| R["Router L3<br/>brama VLAN 101: 192.168.0.1<br/>brama VLAN 100: 192.168.0.9"]
 ```
 
-### 8.1.1. Topologia H1–H6, RT1–RT5 i przełącznik rdzeniowy <a id="sec-8-1-1"></a>
+### Topologia H1–H6, RT1–RT5 i przełącznik rdzeniowy <a id="sec-8-1-1"></a>
 
 Dane z dwóch kolejnych ujęć tablicy zebrano w [Diagramie 8.1.1-A](#sec-8-1-1), który pokazuje rozbudowę tej samej topologii: najpierw lewą część z hostami H1–H4 i rdzeniem, a następnie dodatkowe połączenie w górnej części oraz gałęzie z RT3, RT4 i RT5. Diagram zachowuje czytelne elementy z obu ujęć. Nie dopisuje adresów, których nie da się pewnie odczytać.
-
-
 
 **Diagram 8.1.1-A — Topologia z hostami, routerami i przełącznikiem rdzeniowym.** <a id="fig-diagram-8-1-1-a-topologia-z-hostami-routerami-i-prze-cznikiem-rdzeniowym"></a>
 
@@ -1292,22 +1268,20 @@ flowchart LR
 
 Hosty H1 i H4 mają adresy z tej samej podsieci `192.168.100.0/24`, mimo że znajdują się w różnych gałęziach routowanych. To nie jest poprawny, typowy projekt adresacji i może uniemożliwić ich komunikację: host uznaje drugi adres za lokalny i wysyła zapytanie ARP w swoim segmencie zamiast przekazać pakiet bramie. Poprawnym rozwiązaniem projektowym są różne, niepokrywające się podsieci dla odrębnych segmentów L3. Trasy hostowe `/32` z dalszej części materiału ilustrują ćwiczenie ze schematu, ale same nie zmieniają decyzji hosta o wysłaniu ARP.
 
-| Element schematu | Odczyt i znaczenie |
-|---|---|
-| H1–H4 | Adresy IPv4 i prefiksy widoczne przy hostach; H1/H4 powielają prefiks `/24`. |
-| SW1, SW2 | Przenoszą oznaczone na tablicy VLAN-y 200 i 300. Szkic nie pozwala ustalić trybu wszystkich połączeń ani tego, czy identyczne numery VLAN tworzą wspólną domenę L2. |
-| RT1, RT2 | Łączą segmenty dostępowe z dalszą częścią sieci. Adresy bram są czytelne w materiałach tekstowych dla RT1; dla interfejsu RT2 w VLAN 300 opracowania AI podają zarówno `172.16.0.1/25`, jak i `172.16.0.11/25`, a materiały źródłowe nie rozstrzygają tej różnicy. |
-| SW CORE | Element rdzeniowy pośredniczący pomiędzy gałęziami. Adresy `172.16.1.1/30` i `172.16.1.2/30` zapisano przy RT1 i RT2, ale oznaczenia `V2` i `V3` są różne. |
-| RT3–RT5 | Dodatkowe routery i odgałęzienia z hostami H5/H6; brak czytelnej adresacji, masek i konfiguracji routingu. |
+| Element schematu | Odczyt i znaczenie                                                                                                                                                                                                                                                 |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| H1–H4            | Adresy IPv4 i prefiksy widoczne przy hostach; H1/H4 powielają prefiks `/24`.                                                                                                                                                                                       |
+| SW1, SW2         | Przenoszą oznaczone na tablicy VLAN-y 200 i 300. Szkic nie pozwala ustalić trybu wszystkich połączeń ani tego, czy identyczne numery VLAN tworzą wspólną domenę L2.                                                                                                |
+| RT1, RT2         | Łączą segmenty dostępowe z dalszą częścią sieci. Adresy bram są czytelne w materiałach tekstowych dla RT1; dla interfejsu RT2 w VLAN 300 opracowania AI podają zarówno `172.16.0.1/25`, jak i `172.16.0.11/25`, a materiały źródłowe nie rozstrzygają tej różnicy. |
+| SW CORE          | Element rdzeniowy pośredniczący pomiędzy gałęziami. Adresy `172.16.1.1/30` i `172.16.1.2/30` zapisano przy RT1 i RT2, ale oznaczenia `V2` i `V3` są różne.                                                                                                         |
+| RT3–RT5          | Dodatkowe routery i odgałęzienia z hostami H5/H6; brak czytelnej adresacji, masek i konfiguracji routingu.                                                                                                                                                         |
 
 > [!WARNING]
 > Jeśli `V2` i `V3` oznaczają dwa różne VLAN-y L2, interfejsy RT1 i RT2 nie mogą bez dodatkowego mechanizmu wymieniać ramek jako członkowie jednej podsieci `172.16.1.0/30`. Wymagałoby to wspólnego segmentu L2 albo routingu na przełączniku warstwy 3. Zapis tablicy nie pokazuje konfiguracji SW CORE, więc nie da się potwierdzić, które rozwiązanie zastosowano.
 
-#### 8.1.2. Połączony schemat routingu statycznego i NAT z tablicy <a id="sec-8-1-2"></a>
+#### Połączony schemat routingu statycznego i NAT z tablicy <a id="sec-8-1-2"></a>
 
 [Diagram 8.1.2-A](#fig-diagram-8-1-2-a-routing-statyczny-i-nat-w-topologii-z-wyk-adu) łączy etapy z notatek `kompleksowy_schemat_sieciowy.md` i wariantu PlantUML z `ADD2/schematy/schemat_topologii_sieciowej_routing_statyczny_i_nat.md`: urządzenia dostępowe, przypisania VLAN, routery RT1/RT2, SW CORE, dodatkowe łącze RT1–RT3, odgałęzienia RT3–RT5, trasy statyczne oraz punkt, w którym notatka umieszcza regułę MASQUERADE. Przy połączeniach, których trybu nie potwierdzają materiały źródłowe, zaznaczono niepewność.
-
-
 
 **Diagram 8.1.2-A — Routing statyczny i NAT w topologii z wykładu.** <a id="fig-diagram-8-1-2-a-routing-statyczny-i-nat-w-topologii-z-wyk-adu"></a>
 
@@ -1338,7 +1312,7 @@ flowchart LR
 
 1. H1–H4 wysyłają ramki do przełączników dostępowych. Porty użytkowników są oznaczone VLAN 200 lub 300; przełącznik przypisuje nietagowane ramki hosta do właściwego VLAN-u.
 2. Dla ruchu poza swoją podsieć host wysyła pakiet do bramy. RT1 i RT2 wykonują routing L3 między podsieciami przypisanymi do ich interfejsów/VLAN-ów.
-3. W ćwiczeniu RT1 ma trasę do `172.16.0.0/25` przez `172.16.1.2`, a RT2 — trasę do `10.0.0.8/30` przez `172.16.1.1`. Trasy hostowe `/32` do H1/H4 pokazano jako osobne obejście ćwiczeniowe. Właściwe polecenia Linux i założenia są w [studium tras statycznych](#82-tablica-routingu-trasy-connected-statyczne-i-dynamiczne-oraz-ad).
+3. W ćwiczeniu RT1 ma trasę do `172.16.0.0/25` przez `172.16.1.2`, a RT2 — trasę do `10.0.0.8/30` przez `172.16.1.1`. Trasy hostowe `/32` do H1/H4 pokazano jako osobne obejście ćwiczeniowe. Właściwe polecenia Linux i założenia są w [studium tras statycznych](#sec-8-2).
 4. SW CORE może jedynie przełączać ramki albo może routować — dostępny zapis tablicy tego nie rozstrzyga. Jeżeli V2 i V3 są różnymi VLAN-ami L2, adresy `.1/30` i `.2/30` nie utworzą wspólnej podsieci na zwykłym przełączniku L2. Musi istnieć wspólny VLAN tranzytowy albo routing na urządzeniu L3.
 5. Na tablicy pokazano regułę NAT jako skrót, a dalszy ruch opisywano jako ruch wychodzący przez `eth0`. Prawidłowa translacja MASQUERADE dla źródła jest wykonywana w `nat/POSTROUTING`; wymaga także włączonego routingu IPv4 oraz odrębnych reguł zezwalających w łańcuchu filtrowania. Diagram traktuje NAT jako dodatkową funkcję na RT1, a nie rozwiązanie problemu H1–H4.
 
@@ -1352,9 +1326,9 @@ flowchart LR
 
 **MASQUERADE nie naprawia nakładającej się adresacji.** Reguła NAT zmienia wskazane pola pakietu w określonym kierunku. Nie powoduje, że H1 zacznie wysyłać zapytanie do bramy zamiast ARP dla H4. Do rozwiązania problemu stosuje się plan adresacji bez nakładających się prefiksów albo świadomie zaprojektowaną translację/Proxy ARP — po stronie hostów, tras i filtrów — a nie samą regułę SNAT.
 
-### 8.2. Tablica routingu: trasy Connected, statyczne i dynamiczne oraz AD <a id="sec-8-2"></a>
+### Tablica routingu: trasy Connected, statyczne i dynamiczne oraz AD <a id="sec-8-2"></a>
 
-Hasło: [FIB](#1316-fib). Wzajemne działanie tras, metryki i AD omawia ta sekcja; [BGP](#835-bgp-systemy-autonomiczne-sąsiedzi-i-asn) i [OSPF](#831-ospf-lsdb-lsa-i-obliczanie-tras) są opisane dalej.
+Hasło: [FIB](#term-fib). Wzajemne działanie tras, metryki i AD omawia ta sekcja; [BGP](#sec-8-3-5) i [OSPF](#sec-8-3-1) są opisane dalej.
 
 RIB (Routing Information Base) przechowuje trasy znane routerowi. Wybrane trasy są przekazywane do FIB (Forwarding Information Base) lub równoważnej struktury używanej przy przekazywaniu pakietów; sposób i sprzętowa realizacja zależą od platformy.
 
@@ -1363,8 +1337,6 @@ RIB (Routing Information Base) przechowuje trasy znane routerowi. Wybrane trasy 
 - **Dystans administracyjny (Administrative Distance – AD):** lokalna, zależna od producenta miara zaufania do źródła trasy; nie jest polem protokołu routingu ani wartością używaną globalnie. W Cisco IOS niższa AD wybiera źródło trasy, gdy kilka źródeł zgłasza ten sam prefiks. Po instalacji tras w RIB, przekazywanie pakietu wybiera najdłuższe dopasowanie prefiksu w tablicy FIB. AD nie zastępuje reguły LPM.
 
 **Dwa osobne pytania routingu.** Kolejność ilustruje [Diagram 8.2-A](#fig-diagram-8-2-a-od-kandydat-w-routingu-do-przekazania-pakietu); przykład kilku nakładających się tras pokazuje [Diagram 8.2-B](#fig-diagram-8-2-b-lpm-wybiera-najbardziej-szczeg-ow-pasuj-c-tras). Najpierw router ustala, jaką trasę do danego prefiksu wstawić do RIB: protokół może porównać własną metrykę, a urządzenie może porównać zaufanie do różnych źródeł (np. AD w Cisco). Potem, przy obsłudze konkretnego pakietu, router wyszukuje w FIB najdłuższy prefiks obejmujący adres docelowy. Metryka i AD nie zastępują LPM, bo odpowiadają na inne pytania.
-
-
 
 **Diagram 8.2-A — Od kandydatów routingu do przekazania pakietu.** <a id="fig-diagram-8-2-a-od-kandydat-w-routingu-do-przekazania-pakietu"></a>
 
@@ -1384,14 +1356,12 @@ flowchart TD
 
 Przykład: tablica zawiera trasę domyślną, trasę do `10.20.0.0/16`, dokładniejszą `10.20.8.0/21` i jeszcze dokładniejszą `10.20.8.64/26`. Pakiet do `10.20.8.70` pasuje do wszystkich czterech, ale kierowany jest według `/26`, bo to najdłuższy prefiks. Pakiet do `10.20.8.200` nie należy do zakresu `/26`, więc użyje `/21`; pakiet do `10.20.20.1` użyje `/16`, a cel spoza tych zakresów — trasy domyślnej.
 
-| Trasa | Zakres adresów | Pasuje do `10.20.8.70`? | Wynik |
-|---|---|---|---|
-| `0.0.0.0/0` | Wszystkie adresy IPv4 | Tak | Najmniej szczegółowa — przegrywa |
-| `10.20.0.0/16` | `10.20.0.0–10.20.255.255` | Tak | Przegrywa z dłuższymi prefiksami |
-| `10.20.8.0/21` | `10.20.8.0–10.20.15.255` | Tak | Przegrywa z `/26` |
-| `10.20.8.64/26` | `10.20.8.64–10.20.8.127` | Tak | Zostaje wybrana przez LPM |
-
-
+| Trasa           | Zakres adresów            | Pasuje do `10.20.8.70`? | Wynik                            |
+| --------------- | ------------------------- | ----------------------- | -------------------------------- |
+| `0.0.0.0/0`     | Wszystkie adresy IPv4     | Tak                     | Najmniej szczegółowa — przegrywa |
+| `10.20.0.0/16`  | `10.20.0.0–10.20.255.255` | Tak                     | Przegrywa z dłuższymi prefiksami |
+| `10.20.8.0/21`  | `10.20.8.0–10.20.15.255`  | Tak                     | Przegrywa z `/26`                |
+| `10.20.8.64/26` | `10.20.8.64–10.20.8.127`  | Tak                     | Zostaje wybrana przez LPM        |
 
 **Diagram 8.2-B — LPM wybiera najbardziej szczegółową pasującą trasę.** <a id="fig-diagram-8-2-b-lpm-wybiera-najbardziej-szczeg-ow-pasuj-c-tras"></a>
 
@@ -1405,18 +1375,18 @@ flowchart LR
 
 **Interpretacja Diagramu 8.2-B — wybór najdokładniejszej trasy.** <a id="fig-rysunek-8-2-b-wyb-r-najdok-adniejszej-trasy"></a> Wstawione trasy muszą być poprawne i aktywne; rysunek ilustruje samą regułę LPM, nie mechanizm ustalania AD.
 
-| **Przykładowe źródło trasy / Cisco IOS**                   | **Dystans Administracyjny (AD)** | **Typ / Charakterystyka**                                                                |
-|--------------------------------------------------------|----------------------------------|------------------------------------------------------------------------------------------|
-| **Trasa bezpośrednio podłączona (Connected / Direct)** | 0                                | Sieć skonfigurowana bezpośrednio na aktywnym interfejsie routera.                        |
-| **Trasa statyczna (Static Route)**                     | 1                                | Trasa wpisana ręcznie przez administratora (np. ip route add ...).                       |
-| **eBGP (External BGP)**                                | 20                               | Zewnętrzny protokół routingu między systemami autonomicznymi; AD 20 to domyślna wartość Cisco IOS, a nie parametr BGP.               |
-| **EIGRP (wewnętrzny)**                                 | 90                               | Protokół wektora odległości; RFC 7868 opisuje EIGRP informacyjnie. Wartości AD podane obok są domyślne dla Cisco IOS. |
-| **IGRP**                                               | 100                              | Historyczny, przestarzały protokół Cisco (zastąpiony przez EIGRP) \[Wykład\].            |
-| **OSPF (Open Shortest Path First)**                    | 110                              | Najpopularniejszy wewnętrzny protokół routingu stanu łącza (link-state).                 |
+| **Przykładowe źródło trasy / Cisco IOS**               | **Dystans Administracyjny (AD)** | **Typ / Charakterystyka**                                                                                                                            |
+| ------------------------------------------------------ | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Trasa bezpośrednio podłączona (Connected / Direct)** | 0                                | Sieć skonfigurowana bezpośrednio na aktywnym interfejsie routera.                                                                                    |
+| **Trasa statyczna (Static Route)**                     | 1                                | Trasa wpisana ręcznie przez administratora (np. ip route add ...).                                                                                   |
+| **eBGP (External BGP)**                                | 20                               | Zewnętrzny protokół routingu między systemami autonomicznymi; AD 20 to domyślna wartość Cisco IOS, a nie parametr BGP.                               |
+| **EIGRP (wewnętrzny)**                                 | 90                               | Protokół wektora odległości; RFC 7868 opisuje EIGRP informacyjnie. Wartości AD podane obok są domyślne dla Cisco IOS.                                |
+| **IGRP**                                               | 100                              | Historyczny, przestarzały protokół Cisco (zastąpiony przez EIGRP) \[Wykład\].                                                                        |
+| **OSPF (Open Shortest Path First)**                    | 110                              | Najpopularniejszy wewnętrzny protokół routingu stanu łącza (link-state).                                                                             |
 | **IS-IS (Intermediate System to Intermediate System)** | 115                              | Przykładowa domyślna AD w Cisco IOS; nie jest parametrem protokołu. Protokół stanu łącza stosowany głównie w sieciach operatorskich i szkieletowych. |
-| **RIP v1 / v2**                                        | 120                              | Prosty protokół wektora odległości (metryka: liczba przeskoków, limit 15 hopów).         |
-| **EIGRP zewnętrzny (External)**                        | 170                              | Trasy redystrybuowane do domeny EIGRP z zewnątrz.                                        |
-| **iBGP (Internal BGP)**                                | 200                              | Wewnętrzny BGP używany wewnątrz jednego systemu autonomicznego (AS).                     |
+| **RIP v1 / v2**                                        | 120                              | Prosty protokół wektora odległości (metryka: liczba przeskoków, limit 15 hopów).                                                                     |
+| **EIGRP zewnętrzny (External)**                        | 170                              | Trasy redystrybuowane do domeny EIGRP z zewnątrz.                                                                                                    |
+| **iBGP (Internal BGP)**                                | 200                              | Wewnętrzny BGP używany wewnątrz jednego systemu autonomicznego (AS).                                                                                 |
 
 **Studium przypadku z tablicy (27.11.2026) – routing statyczny i trasy hostowe:** zapis z tablicy, odtworzony w Diagramie 8.2-C, podaje H1 `192.168.100.10/24` i H4 `192.168.100.11/24` w odrębnych segmentach VLAN 200, H2 `10.0.0.10/30` w VLAN 300 za RT1 oraz H3 `172.16.0.10/25` w VLAN 300 za RT2. RT1 i RT2 łączy sieć tranzytowa `172.16.1.0/30` (odpowiednio `.1` i `.2`). Część ręcznie zapisanych adresów interfejsów routerów jest nieczytelna; poniższe polecenia statycznych tras są natomiast czytelne.
 
@@ -1432,8 +1402,6 @@ ip route add 192.168.100.10/32 via 172.16.1.1
 
 Trasa `/32` jest bardziej szczegółowa niż trasa do `192.168.100.0/24`, więc podczas wyszukiwania trasy przez router wygrywa dzięki *Longest Prefix Match*. To przykład dydaktyczny z powielonym prefiksem po dwóch stronach. Host H1 i H4, każdy z maską `/24`, uznaje drugi adres za lokalny i najpierw wysyła ARP w swoim VLAN-ie. Same statyczne trasy na routerach nie zmieniają tej decyzji hosta. Dlatego nie należy wnioskować, że ten przykład zapewnia bezpośrednią łączność H1↔H4; do takiej łączności potrzebna byłaby dodatkowa konfiguracja hostów albo poprawny, niepokrywający się plan adresacji. Hosty z innych podsieci mogą natomiast dotrzeć do wskazanych adresów przez bramy i trasy `/32`.
 
-
-
 **Diagram 8.2-C — Topologia przykładu tras statycznych RT1–RT2.** <a id="fig-diagram-8-2-c-topologia-przyk-adu-tras-statycznych-rt1-rt2"></a>
 
 ```mermaid
@@ -1448,9 +1416,7 @@ flowchart LR
   SW2 --> H4["H4 192.168.100.11/24<br/>VLAN 200"]
 ```
 
-
-
-### 8.3. Protokoły routingu dynamicznego: OSPF, BGP i IS-IS <a id="sec-8-3"></a>
+### Protokoły routingu dynamicznego: OSPF, BGP i IS-IS <a id="sec-8-3"></a>
 
 Protokoły dynamiczne wymieniają informacje o osiągalnych sieciach i aktualizują trasy po zmianie topologii. Nie zastępują planu adresacji ani polityki bezpieczeństwa: administrator nadal decyduje, jakie prefiksy wolno ogłaszać i przyjmować.
 
@@ -1458,23 +1424,23 @@ Protokoły dynamiczne wymieniają informacje o osiągalnych sieciach i aktualizu
 - **BGP (Border Gateway Protocol)** jest protokołem wektora ścieżki używanym do wymiany tras pomiędzy systemami autonomicznymi oraz do polityk routingu wewnątrz AS. BGP-4 opisuje RFC 4271; sesja BGP działa przez TCP, zwykle na porcie 179.
 - **IS-IS (Intermediate System to Intermediate System)** jest wewnętrznym protokołem stanu łącza standaryzowanym w ISO/IEC 10589. Przenosi informacje routingu bezpośrednio w ramkach warstwy łącza, a nie w datagramach IP.
 
-#### 8.3.1. OSPF: LSDB, LSA i obliczanie tras <a id="sec-8-3-1"></a>
+#### OSPF: LSDB, LSA i obliczanie tras <a id="sec-8-3-1"></a>
 
 Router OSPF opisuje lokalne łącza za pomocą **LSA** (*Link-State Advertisement* — ogłoszeń stanu łącza). Routery w tym samym obszarze synchronizują **LSDB** (*Link-State Database* — bazę stanu łączy). Każdy router oblicza z tej bazy drzewo najkrótszych ścieżek algorytmem SPF (*Shortest Path First*, algorytm Dijkstry) i instaluje wybrane trasy. W odrębnych obszarach LSDB nie musi być identyczna; routery graniczne przekazują pomiędzy obszarami informacje o prefiksach.
 
 OSPF nie używa TCP ani UDP: w IPv4 jest przenoszony bezpośrednio przez IP jako numer protokołu 89. W OSPFv2 grupy multicast to `224.0.0.5` (wszystkie routery OSPF w segmencie) i `224.0.0.6` (routery DR i BDR). Hello wysyłane do grupy multicast pomaga odkrywać i utrzymywać sąsiadów na wspólnym łączu.
 
-| Typ pakietu OSPF | Nazwa | Funkcja w wymianie |
-|---:|---|---|
-| 1 | Hello | Odkrywa i utrzymuje sąsiadów; przenosi m.in. parametry obszaru i interfejsu. |
-| 2 | Database Description (DBD) | Zawiera nagłówki LSA używane do porównania baz podczas synchronizacji. |
-| 3 | Link State Request (LSR) | Prosi sąsiada o brakujące lub nowsze LSA. |
-| 4 | Link State Update (LSU) | Przenosi pełne aktualizacje LSA. |
-| 5 | Link State Acknowledgment (LSAck) | Potwierdza odebrane aktualizacje LSA. |
+| Typ pakietu OSPF | Nazwa                             | Funkcja w wymianie                                                           |
+| ----------------:| --------------------------------- | ---------------------------------------------------------------------------- |
+| 1                | Hello                             | Odkrywa i utrzymuje sąsiadów; przenosi m.in. parametry obszaru i interfejsu. |
+| 2                | Database Description (DBD)        | Zawiera nagłówki LSA używane do porównania baz podczas synchronizacji.       |
+| 3                | Link State Request (LSR)          | Prosi sąsiada o brakujące lub nowsze LSA.                                    |
+| 4                | Link State Update (LSU)           | Przenosi pełne aktualizacje LSA.                                             |
+| 5                | Link State Acknowledgment (LSAck) | Potwierdza odebrane aktualizacje LSA.                                        |
 
 Warto rozróżnić **sąsiada** (*neighbor*) od **pełnej przyległości** (*adjacency*). Router może widzieć inny router przez Hello, ale nie zawsze synchronizuje z nim bezpośrednio całą bazę. Na łączu punkt–punkt sąsiednie routery zwykle tworzą przyległość. W sieci wielodostępowej typu broadcast wybiera się DR i BDR, a routery tworzą pełne przyległości przede wszystkim z nimi, co ogranicza liczbę relacji i powielonych aktualizacji.
 
-#### 8.3.2. Sąsiedztwo i etapy zestawiania OSPF <a id="sec-8-3-2"></a>
+#### Sąsiedztwo i etapy zestawiania OSPF <a id="sec-8-3-2"></a>
 
 Przed zestawieniem przyległości parametry interfejsów muszą być zgodne w zakresie wymaganym przez dany typ sieci: m.in. obszar, typ uwierzytelniania, interwały Hello/Dead i cechy stub. Interfejsy muszą mieć łączność IP. Router ID musi jednoznacznie identyfikować router w domenie OSPF. Dokładne wymagania zależą także od typu łącza i implementacji. Diagram poniżej pokazuje uproszczoną wymianę między routerami, które mają synchronizować LSDB; w sieci broadcast pełne przyległości tworzą przede wszystkim routery z DR/BDR.
 
@@ -1499,35 +1465,35 @@ note over A,B: Każdy router lokalnie uruchamia SPF i wylicza trasy
 
 W standardowej sekwencji stany obejmują m.in. **Down**, **Init**, **2-Way**, **ExStart**, **Exchange**, **Loading** i **Full**. Nie każda para sąsiadów przechodzi do `Full` — na sieci broadcast routery niebędące DR/BDR mogą pozostać w stanie `2-Way` względem siebie. Wybór ścieżki odbywa się według sumy kosztów łączy. Koszt konfiguruje się albo wylicza według reguł konkretnej platformy; często zależy od przepustowości interfejsu, ale nie jest uniwersalnym pomiarem czasu ani opóźnienia.
 
-#### 8.3.3. Obszary OSPF oraz role DR, BDR i ABR <a id="sec-8-3-3"></a>
+#### Obszary OSPF oraz role DR, BDR i ABR <a id="sec-8-3-3"></a>
 
 Obszary OSPF ograniczają zakres informacji o stanie łączy, które router musi przechowywać i przetwarzać. Role routerów opisują ich położenie w strukturze obszarów albo funkcję na danym łączu; role te mogą się nakładać.
 
-##### 8.3.3.1. Area 0 — obszar szkieletowy <a id="sec-8-3-3-1"></a>
+##### Area 0 — obszar szkieletowy <a id="sec-8-3-3-1"></a>
 
 Area 0 stanowi szkielet OSPF. W typowej topologii pozostałe obszary łączą się z nim przez routery ABR. Wirtualne łącza są szczególnym mechanizmem naprawy topologii i nie powinny zastępować poprawnego projektu szkieletu.
 
-##### 8.3.3.2. Backbone Router (BR) <a id="sec-8-3-3-2"></a>
+##### Backbone Router (BR) <a id="sec-8-3-3-2"></a>
 
 **BR** to router mający co najmniej jeden interfejs w Area 0. Może być jednocześnie ABR, jeśli łączy Area 0 z innym obszarem.
 
-##### 8.3.3.3. Area Border Router (ABR) <a id="sec-8-3-3-3"></a>
+##### Area Border Router (ABR) <a id="sec-8-3-3-3"></a>
 
 **ABR** łączy Area 0 z co najmniej jednym innym obszarem OSPF i utrzymuje informacje o obszarach, do których należy. Nie należy mylić skrótu ABR z BR.
 
-##### 8.3.3.4. Designated Router (DR) <a id="sec-8-3-3-4"></a>
+##### Designated Router (DR) <a id="sec-8-3-3-4"></a>
 
 **DR** jest wybierany na danej sieci wielodostępowej, aby ograniczyć liczbę relacji wymiany informacji o tej sieci. Wybór zależy od priorytetu interfejsu i Router ID; priorytet 0 wyłącza interfejs z wyborów.
 
-##### 8.3.3.5. Backup Designated Router (BDR) <a id="sec-8-3-3-5"></a>
+##### Backup Designated Router (BDR) <a id="sec-8-3-3-5"></a>
 
 **BDR** jest routerem zapasowym wybieranym razem z DR. Utrzymuje relacje potrzebne do przejęcia roli DR po awarii. DR i BDR wybiera się osobno dla odpowiednich sieci wielodostępowych; na łączach punkt–punkt tych ról się nie wybiera.
 
-##### 8.3.3.6. Autonomous System Boundary Router (ASBR) <a id="sec-8-3-3-6"></a>
+##### Autonomous System Boundary Router (ASBR) <a id="sec-8-3-3-6"></a>
 
 **ASBR** wprowadza do domeny OSPF trasy pochodzące spoza niej, na przykład trasy statyczne lub z innego protokołu routingu.
 
-#### 8.3.4. OSPF a MTU oraz przykład RT1–RT3–RT5 <a id="sec-8-3-4"></a>
+#### OSPF a MTU oraz przykład RT1–RT3–RT5 <a id="sec-8-3-4"></a>
 
 Pakiet DBD w OSPFv2 zawiera pole **Interface MTU**. Odbiorca odrzuca DBD, jeżeli deklarowana w nim maksymalna wielkość datagramu przekracza to, co może przyjąć na danym interfejsie bez fragmentacji. Niezgodne MTU często zatrzymuje uzgadnianie w stanie `ExStart` albo `Exchange`; taki objaw może mieć też inne przyczyny. Najpierw należy sprawdzić i uzgodnić rzeczywiste MTU na całej ścieżce.
 
@@ -1535,15 +1501,13 @@ Niektóre platformy, np. Cisco IOS, udostępniają opcję `ip ospf mtu-ignore`. 
 
 Schemat RT1–RT3–RT5 z Diagramu 8.1.1-A przedstawia ścieżkę przez routery RT1, RT3 i RT5, a notatka pyta o „bezpośrednią sesję” OSPF między RT1 i RT5. To pytanie dotyczy topologii z rozdziału 8.1.1. Odpowiedź zależy od tego, czy chodzi o przyległość, czy o trasę:
 
-| Pytanie | Odpowiedź |
-|---|---|
+| Pytanie                                                                                        | Odpowiedź                                                                                                                                                                                                                                                     |
+| ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Czy RT1 może utworzyć zwykłą bezpośrednią przyległość OSPF z RT5, gdy między nimi routuje RT3? | Nie przez zwykłe przekazywanie IP przez RT3. Pakiety Hello OSPF są lokalne dla łącza i router pośredni ich nie przekazuje. Potrzebne byłoby wspólne łącze L2/pseudowire, tunel lub szczególna konfiguracja wirtualnego łącza spełniająca wymagania protokołu. |
-| Czy RT1 może poznać trasę do sieci za RT5? | Tak. Jeśli RT1 ma przyległość z RT3, a RT3 z RT5, routery poprawnie ogłaszają prefiksy i obszary są zaprojektowane prawidłowo, RT1 może poznać trasę wieloskokową przez RT3. Nie jest to bezpośrednia sesja RT1–RT5. |
-| Czy samo MPLS oznacza wspólną domenę L2 dla RT1 i RT5? | Nie. MPLS może transportować ruch L3 albo usługę L2. Dopiero usługa typu VPLS może emulować wspólny segment Ethernet; wtedy nadal trzeba zapewnić zgodny adres IP, MTU i pozostałe parametry OSPF. |
+| Czy RT1 może poznać trasę do sieci za RT5?                                                     | Tak. Jeśli RT1 ma przyległość z RT3, a RT3 z RT5, routery poprawnie ogłaszają prefiksy i obszary są zaprojektowane prawidłowo, RT1 może poznać trasę wieloskokową przez RT3. Nie jest to bezpośrednia sesja RT1–RT5.                                          |
+| Czy samo MPLS oznacza wspólną domenę L2 dla RT1 i RT5?                                         | Nie. MPLS może transportować ruch L3 albo usługę L2. Dopiero usługa typu VPLS może emulować wspólny segment Ethernet; wtedy nadal trzeba zapewnić zgodny adres IP, MTU i pozostałe parametry OSPF.                                                            |
 
 Schemat pokazuje różnicę między zwykłą trasą przez router pośredni a wspólnym segmentem Ethernet emulowanym przez VPLS:
-
-
 
 **Diagram 8.3.4-A — Zwykła trasa L3 a wspólny segment emulowany przez VPLS.** <a id="fig-diagram-8-3-4-a-zwyk-a-trasa-l3-a-wsp-lny-segment-emulowany-przez-vpls"></a>
 
@@ -1564,97 +1528,97 @@ flowchart TB
 
 Wariant VPLS może umożliwić bezpośrednią przyległość RT1–RT5 tylko wtedy, gdy routery są w tej samej podsieci i obszarze OSPF, a usługa przenosi wymagany ruch multicast OSPF (w tym Hello). Muszą też zgadzać się typ sieci OSPF, timery Hello/Dead, uwierzytelnianie, MTU i pozostałe parametry. Samo zestawienie VPLS nie konfiguruje sąsiedztwa.
 
-#### 8.3.5. BGP: systemy autonomiczne, sąsiedzi i ASN <a id="sec-8-3-5"></a>
+#### BGP: systemy autonomiczne, sąsiedzi i ASN <a id="sec-8-3-5"></a>
 
-##### 8.3.5.1. System autonomiczny (AS) <a id="sec-8-3-5-1"></a>
+##### System autonomiczny (AS) <a id="sec-8-3-5-1"></a>
 
 **AS** (*Autonomous System*) to sieć lub zbiór sieci zarządzanych według wspólnej polityki routingu. Wymiana tras między AS opiera się współcześnie głównie na BGP.
 
-##### 8.3.5.2. Numer systemu autonomicznego (ASN) <a id="sec-8-3-5-2"></a>
+##### Numer systemu autonomicznego (ASN) <a id="sec-8-3-5-2"></a>
 
 **ASN** (*Autonomous System Number*) identyfikuje AS w BGP. Współczesny BGP obsługuje ASN 4-bajtowe; spotyka się też starszy zapis 2-bajtowy. IANA koordynuje przestrzeń numerów, a przydziałów dokonują właściwe rejestry internetowe.
 
-##### 8.3.5.3. Publiczny ASN <a id="sec-8-3-5-3"></a>
+##### Publiczny ASN <a id="sec-8-3-5-3"></a>
 
 Publiczny ASN to numer przydzielony do użycia w globalnym routingu. Sam fakt, że liczba nie należy do zakresu prywatnego, nie oznacza jeszcze, że została przydzielona ani że można jej użyć. Przydział i ogłaszanie numeru należy uzgodnić z właściwym rejestrem i operatorem.
 
-##### 8.3.5.4. Prywatne ASN <a id="sec-8-3-5-4"></a>
+##### Prywatne ASN <a id="sec-8-3-5-4"></a>
 
 Prywatne ASN służą m.in. laboratoriom i sieciom lokalnym. Nie należy ogłaszać ich jako publicznych ASN w globalnym Internecie; przed ogłoszeniem tras operator może wymagać ich usunięcia albo zastąpienia.
 
-| Rodzaj prywatnego ASN | Zakres | Zastosowanie |
-|---|---:|---|
-| 2-bajtowy | `64512–65534` | Użycie lokalne i laboratoria. |
-| 4-bajtowy | `4200000000–4294967294` | Użycie lokalne w przestrzeni 4-bajtowej. |
+| Rodzaj prywatnego ASN | Zakres                  | Zastosowanie                             |
+| --------------------- | -----------------------:| ---------------------------------------- |
+| 2-bajtowy             | `64512–65534`           | Użycie lokalne i laboratoria.            |
+| 4-bajtowy             | `4200000000–4294967294` | Użycie lokalne w przestrzeni 4-bajtowej. |
 
-##### 8.3.5.5. EGP a eBGP <a id="sec-8-3-5-5"></a>
+##### EGP a eBGP <a id="sec-8-3-5-5"></a>
 
 *Exterior gateway protocol* bywa ogólną nazwą kategorii protokołów routingu między AS. **EGP** oznacza też historyczny protokół o tej nazwie, opisany w [RFC 904](https://www.rfc-editor.org/rfc/rfc904.html). **eBGP** jest natomiast sesją współczesnego BGP między różnymi AS — nie jest dawnym protokołem EGP. BGP-4 opisuje [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html).
 
-##### 8.3.5.6. eBGP <a id="sec-8-3-5-6"></a>
+##### eBGP <a id="sec-8-3-5-6"></a>
 
 **eBGP** (*external BGP*) wymienia trasy między routerami należącymi do różnych AS. Zwykle są to bezpośrednio osiągalni sąsiedzi; konfiguracje wieloskokowe wymagają poprawnej osiągalności oraz odpowiedniego ustawienia TTL.
 
-##### 8.3.5.7. iBGP <a id="sec-8-3-5-7"></a>
+##### iBGP <a id="sec-8-3-5-7"></a>
 
 **iBGP** (*internal BGP*) wymienia trasy między routerami tego samego AS. Domyślna reguła split-horizon zabrania przekazywania trasy otrzymanej od jednego sąsiada iBGP do kolejnego; większe sieci stosują m.in. route reflectory lub konfederacje.
 
-##### 8.3.5.8. Sąsiad BGP (neighbor / peer) <a id="sec-8-3-5-8"></a>
+##### Sąsiad BGP (neighbor / peer) <a id="sec-8-3-5-8"></a>
 
 Sąsiada BGP konfiguruje się jawnie: wskazuje się adres IP, oczekiwany ASN drugiej strony i politykę przyjmowania oraz ogłaszania tras. Sesja BGP korzysta z TCP/179.
 
-#### 8.3.6. Atrybuty BGP i polityka wyboru tras <a id="sec-8-3-6"></a>
+#### Atrybuty BGP i polityka wyboru tras <a id="sec-8-3-6"></a>
 
 BGP jest protokołem polityki routingu. Żaden pojedynczy atrybut nie daje uniwersalnej kolejności wyboru na wszystkich platformach; administratorzy ustawiają własną politykę, a implementacje mają dodatkowe reguły rozstrzygania remisów.
 
-##### 8.3.6.1. LOCAL_PREF (Local Preference) <a id="sec-8-3-6-1"></a>
+##### LOCAL_PREF (Local Preference) <a id="sec-8-3-6-1"></a>
 
 Wskazuje preferencję trasy wewnątrz jednego AS; wyższa wartość jest preferowana. Rozsyła się ją w iBGP, a zwykły eBGP nie przekazuje tego atrybutu dalej. Służy np. do wyboru preferowanego operatora wyjściowego.
 
-##### 8.3.6.2. AS_PATH <a id="sec-8-3-6-2"></a>
+##### AS_PATH <a id="sec-8-3-6-2"></a>
 
 To lista numerów AS, przez które przeszło ogłoszenie. Przy ogłoszeniu przez eBGP własny ASN jest dopisywany do ścieżki, co pomaga wykrywać pętle. Krótsza ścieżka bywa preferowana, ale polityka może wybrać inną trasę.
 
-##### 8.3.6.3. MED (Multi-Exit Discriminator) <a id="sec-8-3-6-3"></a>
+##### MED (Multi-Exit Discriminator) <a id="sec-8-3-6-3"></a>
 
 MED jest wskazówką dla sąsiedniego AS dotyczącą preferowanego punktu wejścia; niższa wartość jest zwykle preferowana. Typowo porównuje się go dla tras otrzymanych od tego samego sąsiedniego AS, lecz szczegóły zależą od polityki i implementacji.
 
-##### 8.3.6.4. BGP Community <a id="sec-8-3-6-4"></a>
+##### BGP Community <a id="sec-8-3-6-4"></a>
 
 Community to etykieta przypisana do trasy, używana przez politykę operatora do grupowego filtrowania lub zmiany preferencji. Standardowa community ma 32 bity. Sama etykieta nie zmienia trasy, jeśli polityka nie zawiera reguły, która ją interpretuje.
 
-##### 8.3.6.5. Bogony <a id="sec-8-3-6-5"></a>
+##### Bogony <a id="sec-8-3-6-5"></a>
 
 *Bogon* to potoczne określenie nieprzydzielonego, zarezerwowanego albo nieprawidłowego prefiksu IP lub ASN. Filtry należy opierać na aktualnych rejestrach i aktualizować, bo przydziały zmieniają się.
 
-##### 8.3.6.6. ACL i filtry tras <a id="sec-8-3-6-6"></a>
+##### ACL i filtry tras <a id="sec-8-3-6-6"></a>
 
-**ACL** (*Access Control List*) filtruje ruch lub — zależnie od producenta — uczestniczy w polityce routingu. W BGP używa się także prefix-list, filtrów AS_PATH i polityk community. Reguły powinny jawnie określać, jakie prefiksy są przyjmowane od sąsiada i ogłaszane dalej. Zagadnienie filtrowania ruchu szerzej omawia [sekcja o zaporach](#112-zapory-sieciowe-firewalle-i-listy-kontroli-dostępu-acl).
+**ACL** (*Access Control List*) filtruje ruch lub — zależnie od producenta — uczestniczy w polityce routingu. W BGP używa się także prefix-list, filtrów AS_PATH i polityk community. Reguły powinny jawnie określać, jakie prefiksy są przyjmowane od sąsiada i ogłaszane dalej. Zagadnienie filtrowania ruchu szerzej omawia [sekcja o zaporach](#sec-11-2).
 
-##### 8.3.6.7. RPKI i walidacja pochodzenia prefiksu <a id="sec-8-3-6-7"></a>
+##### RPKI i walidacja pochodzenia prefiksu <a id="sec-8-3-6-7"></a>
 
 **RPKI** (*Resource Public Key Infrastructure*) wspiera walidację pochodzenia prefiksu BGP: porównuje ASN nadawcy i długość prefiksu z ROA. Wynik może być `Valid`, `Invalid` albo `NotFound`. RPKI Origin Validation nie weryfikuje całej ścieżki AS_PATH; decyzja o postępowaniu z trasą `Invalid` należy do polityki operatora.
 
-##### 8.3.6.8. ASPA <a id="sec-8-3-6-8"></a>
+##### ASPA <a id="sec-8-3-6-8"></a>
 
 **ASPA** (*Autonomous System Provider Authorization*) jest mechanizmem RPKI, w którym posiadacz ASN wskazuje uprawnionych dostawców tranzytu. Może pomagać w wykrywaniu błędnych relacji w AS_PATH i wycieków tras. Według stanu na 5 grudnia 2026 r. profil ASPA i procedury walidacji opisują wersje 32 dokumentów Internet-Draft IETF, a nie opublikowane RFC; ich status może się zmienić.
 
-#### 8.3.7. Materiał do samodzielnego przygotowania <a id="sec-8-3-7"></a>
+#### Materiał do samodzielnego przygotowania <a id="sec-8-3-7"></a>
 
 > [!IMPORTANT]
 > **MATERIAŁ DO SAMODZIELNEGO PRZYGOTOWANIA** — prowadzący prosił o przeczytanie o obszarach OSPF, a następnie o przygotowanie pojęć związanych z BGP: eBGP i iBGP, ASN publiczne i prywatne, Local Preference, AS_PATH, MED, bogony, ACL, community, sąsiad BGP, RPKI i ASPA. Poniższe wyjaśnienia rozwijają każde z tych haseł; ASPA opisano zgodnie z bieżącym statusem dokumentów IETF.
 
-| Pytanie do powtórki | Krótka odpowiedź | Gdzie szukać wyjaśnienia |
-|---|---|---|
-| Co robi MPLS VPLS? | VPLS przenosi usługę Ethernet L2 między lokalizacjami przez sieć operatora MPLS; emuluje wspólny segment L2. | [§8.4](#84-technologie-operatorskie-mpls-oraz-vpls) |
-| Jak odróżnić publiczne i lokalne adresy IPv6? | GUA z `2000::/3` są globalnymi adresami unicast; ULA z `fc00::/7` służą do lokalnej komunikacji i nie są przeznaczone do publicznego routingu. Link-local `fe80::/10` działa tylko na łączu. | [§6.5](#65-protokół-ipv6-internet-protocol-version-6) |
-| Czym różnią się publiczne i prywatne ASN? | Publiczny ASN jest przydzielony do globalnego routingu; zakresy prywatne są do użycia lokalnego i wymagają uzgodnienia przed ogłaszaniem przez operatora. | [§8.3.5.2–8.3.5.4](#8352-numer-systemu-autonomicznego-asn) |
-| Czym są BR, ABR, DR i BDR? | BR ma interfejs w Area 0; ABR łączy Area 0 z innym obszarem; DR koordynuje wymianę na sieci wielodostępowej, a BDR może go zastąpić. | [§8.3.3](#833-obszary-ospf-oraz-role-dr-bdr-i-abr) |
-| Czym różnią się EGP i eBGP? | EGP może oznaczać kategorię protokołów między AS albo historyczny protokół EGP; eBGP jest sesją współczesnego BGP między różnymi AS. | [§8.3.5.5](#8355-egp-a-ebgp) |
-| Czy RT1 może mieć bezpośrednią sesję OSPF z RT5 przez RT3? | Nie przez zwykły routing L3. Może poznać trasę przez RT3; VPLS może umożliwić wspólny L2 i bezpośrednią przyległość po spełnieniu wymagań OSPF. | [§8.3.4](#834-ospf-a-mtu-oraz-przykład-rt1rt3rt5) i [topologia z §8.1.1](#811-topologia-h1h6-rt1rt5-i-przełącznik-rdzeniowy) |
-| Co oznaczają LOCAL_PREF, AS_PATH, MED, bogony, ACL, community, neighbor, RPKI i ASPA? | Każdy z tych terminów ma własną podsekcję z definicją i znaczeniem w polityce BGP. | [§8.3.5–8.3.6](#836-atrybuty-bgp-i-polityka-wyboru-tras) |
+| Pytanie do powtórki                                                                   | Krótka odpowiedź                                                                                                                                                                             | Gdzie szukać wyjaśnienia                                                                                                     |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Co robi MPLS VPLS?                                                                    | VPLS przenosi usługę Ethernet L2 między lokalizacjami przez sieć operatora MPLS; emuluje wspólny segment L2.                                                                                 | [§8.4](#sec-8-4)                                                                          |
+| Jak odróżnić publiczne i lokalne adresy IPv6?                                         | GUA z `2000::/3` są globalnymi adresami unicast; ULA z `fc00::/7` służą do lokalnej komunikacji i nie są przeznaczone do publicznego routingu. Link-local `fe80::/10` działa tylko na łączu. | [§6.5](#sec-6-5)                                                                        |
+| Czym różnią się publiczne i prywatne ASN?                                             | Publiczny ASN jest przydzielony do globalnego routingu; zakresy prywatne są do użycia lokalnego i wymagają uzgodnienia przed ogłaszaniem przez operatora.                                    | [§8.3.5.2–8.3.5.4](#sec-8-3-5-2)                                                                   |
+| Czym są BR, ABR, DR i BDR?                                                            | BR ma interfejs w Area 0; ABR łączy Area 0 z innym obszarem; DR koordynuje wymianę na sieci wielodostępowej, a BDR może go zastąpić.                                                         | [§8.3.3](#sec-8-3-3)                                                                           |
+| Czym różnią się EGP i eBGP?                                                           | EGP może oznaczać kategorię protokołów między AS albo historyczny protokół EGP; eBGP jest sesją współczesnego BGP między różnymi AS.                                                         | [§8.3.5.5](#sec-8-3-5-5)                                                                                                 |
+| Czy RT1 może mieć bezpośrednią sesję OSPF z RT5 przez RT3?                            | Nie przez zwykły routing L3. Może poznać trasę przez RT3; VPLS może umożliwić wspólny L2 i bezpośrednią przyległość po spełnieniu wymagań OSPF.                                              | [§8.3.4](#sec-8-3-4) i [topologia z §8.1.1](#sec-8-1-1) |
+| Co oznaczają LOCAL_PREF, AS_PATH, MED, bogony, ACL, community, neighbor, RPKI i ASPA? | Każdy z tych terminów ma własną podsekcję z definicją i znaczeniem w polityce BGP.                                                                                                           | [§8.3.5–8.3.6](#sec-8-3-6)                                                                     |
 
-##### 8.3.7.1. BGP w praktyce operatorskiej: sesja, prefiksy i polityka <a id="sec-8-3-7-1"></a>
+##### BGP w praktyce operatorskiej: sesja, prefiksy i polityka <a id="sec-8-3-7-1"></a>
 
 Na wykładzie 5 prowadzący wrócił do BGP i zbudował przykład dwóch systemów autonomicznych połączonych bezpośrednio. Z rozmowy wynikały trzy główne cele: rozumieć, czym jest prefiks, zestawić sąsiedztwo eBGP oraz zdecydować, jakie trasy wolno przyjąć i rozgłaszać. Szczegóły poleceń zależą od producenta; przykład poniżej opisuje logikę, a nie gotową konfigurację konkretnego routera.
 
@@ -1663,8 +1627,6 @@ Na wykładzie 5 prowadzący wrócił do BGP i zbudował przykład dwóch system�
 ##### Logika zestawienia eBGP
 
 Do zestawienia sąsiedztwa potrzebne są: działająca łączność IP między routerami, poprawnie wskazany lokalny i zdalny ASN, adres sąsiada, identyfikator BGP oraz zgodne parametry sesji. Standardowa sesja BGP działa przez TCP na porcie 179. BGP nie wymaga, aby numery ASN były różne od adresów IP ani nie wyznacza adresacji łącza; to administrator planuje tę podsieć osobno. RFC opisuje protokół i wymianę tras, a szczegóły CLI zależą od systemu routera ([RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html), uzupełniony m.in. przez [RFC 6286](https://www.rfc-editor.org/rfc/rfc6286.html)).
-
-
 
 **Diagram 8.3.7-A — Zestawianie sesji eBGP przez TCP/179.** <a id="fig-diagram-8-3-7-a-zestawianie-sesji-ebgp-przez-tcp-179"></a>
 
@@ -1690,10 +1652,10 @@ Router ID jest 32-bitowym identyfikatorem BGP w postaci IPv4. Wybiera się go st
 
 Politykę należy projektować jako dwa jawne kierunki:
 
-| Kierunek | Pytanie kontrolne | Przykład bezpiecznej zasady |
-|---|---|---|
-| Import | Co przyjmujemy od sąsiada? | Przyjmij wyłącznie uzgodnione prefiksy, sprawdź długość, ASN pochodzenia i stan walidacji. |
-| Eksport | Co ogłaszamy sąsiadowi? | Ogłaszaj wyłącznie własne, zatwierdzone prefiksy oraz te, których dalsze ogłaszanie jest dozwolone umową. |
+| Kierunek | Pytanie kontrolne          | Przykład bezpiecznej zasady                                                                               |
+| -------- | -------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Import   | Co przyjmujemy od sąsiada? | Przyjmij wyłącznie uzgodnione prefiksy, sprawdź długość, ASN pochodzenia i stan walidacji.                |
+| Eksport  | Co ogłaszamy sąsiadowi?    | Ogłaszaj wyłącznie własne, zatwierdzone prefiksy oraz te, których dalsze ogłaszanie jest dozwolone umową. |
 
 Warto oprzeć się na zasadzie **deny by default**: najpierw odrzucać wszystko, a następnie dopuścić wymagane prefiksy. [RFC 8212](https://www.rfc-editor.org/rfc/rfc8212.html) określa zachowanie eBGP bez skonfigurowanej polityki eksportu i importu: brak polityki nie powinien oznaczać automatycznego przyjęcia lub rozgłaszania tras. Konkretne zachowanie urządzenia sprawdza się w dokumentacji i konfiguracji. Dlatego nie należy zakładać, że router „rozgłosi wszystko, co ma w tablicy”; zwykle wymagane są jawne reguły origination/redystrybucji oraz polityka sąsiada.
 
@@ -1712,11 +1674,11 @@ Jeśli AS ma połączenie z kilkoma operatorami, może otrzymać kilka dróg do 
 
 **Pełna tablica (full table/full feed)** to zbiór tras BGP otrzymywany od operatora, obejmujący dużą część publicznej tablicy routingu. Klient może kupować pełny feed, korzystać z trasy domyślnej albo przyjmować ograniczony zestaw tras. Wybór zależy od liczby łączy, pamięci i mocy routera, modelu umowy, potrzeb doboru ruchu oraz polityki. Sama liczba prefiksów stale się zmienia; nie należy utrwalać wartości z wypowiedzi wykładowej jako stałej. Umowy i stawki za przepustowość zależą od rynku i nie są parametrem protokołu BGP.
 
-| Model informacji od operatora | Co otrzymuje klient | Typowy skutek |
-|---|---|---|
-| Trasa domyślna | `0.0.0.0/0` i ewentualnie `::/0` | Prosty wybór wyjścia; ograniczona kontrola nad wyborem operatora dla poszczególnych prefiksów. |
-| Ograniczony zestaw | Wybrane trasy, np. własne prefiksy operatora i klientów | Mniejsza tablica; wybór tylko spośród dostarczonych dróg. |
-| Full feed | Szeroki zestaw tras globalnych | Większa kontrola nad wyborem, większe wymagania pamięciowe i operacyjne. |
+| Model informacji od operatora | Co otrzymuje klient                                     | Typowy skutek                                                                                  |
+| ----------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Trasa domyślna                | `0.0.0.0/0` i ewentualnie `::/0`                        | Prosty wybór wyjścia; ograniczona kontrola nad wyborem operatora dla poszczególnych prefiksów. |
+| Ograniczony zestaw            | Wybrane trasy, np. własne prefiksy operatora i klientów | Mniejsza tablica; wybór tylko spośród dostarczonych dróg.                                      |
+| Full feed                     | Szeroki zestaw tras globalnych                          | Większa kontrola nad wyborem, większe wymagania pamięciowe i operacyjne.                       |
 
 ##### RPKI, wycieki tras i granice zabezpieczeń
 
@@ -1738,31 +1700,33 @@ Doprecyzowania względem skrótów z automatycznej transkrypcji:
 
 Źródła do tego uzupełnienia: [RFC 4271 – BGP-4](https://www.rfc-editor.org/rfc/rfc4271.html), [RFC 8212 – domyślna polityka eBGP](https://www.rfc-editor.org/rfc/rfc8212.html), [RFC 6286 – unikalność BGP Identifier](https://www.rfc-editor.org/rfc/rfc6286.html), [RFC 6811 – walidacja pochodzenia prefiksu](https://www.rfc-editor.org/rfc/rfc6811.html), [rejestr IANA numerów AS](https://www.iana.org/assignments/as-numbers/as-numbers.xhtml).
 
-##### 8.3.7.2. Schematy topologii BGP z tablicy: kolejne etapy <a id="sec-8-3-7-2"></a>
+##### Schematy topologii BGP z tablicy: kolejne etapy <a id="sec-8-3-7-2"></a>
 
-Materiał BGP z wykładu przedstawiają cztery nazwane warianty źródłowe: **S2 — Szkielet domen AS**, **S3 — Parametry sesji BGP**, **S4 — Rozgałęzienia dostępowe** oraz **S5 — Końcowa topologia i polityki BGP**. Są to kolejne rozwinięcia jednego rysunku, a nie cztery niezależne, kompletne topologie. Schemat źródłowy S1 pokazuje hierarchię IANA–RIR–LIR i został objaśniony w [sekcji o przydziale zasobów](#hierarchia-przydziału-zasobów-internetowych).
+Materiał BGP z wykładu przedstawiają cztery nazwane warianty źródłowe: **S2 — Szkielet domen AS**, **S3 — Parametry sesji BGP**, **S4 — Rozgałęzienia dostępowe** oraz **S5 — Końcowa topologia i polityki BGP**. Są to kolejne rozwinięcia jednego rysunku, a nie cztery niezależne, kompletne topologie. Schemat źródłowy S1 pokazuje hierarchię IANA–RIR–LIR i został objaśniony w [sekcji o przydziale zasobów](#sec-1-3-1).
 
-Poniżej umieszczono również pięć schematów źródłowych S1–S5 z materiału `ADD3`, zachowanych jako pliki SVG w zasobach notatki. Każdy ma nazwę objaśniającą; tekst obok tłumaczy jego elementy, ograniczenia i etykiety wymagające ostrożności.
+Poniżej umieszczono również pięć schematów źródłowych S1–S5 z materiału `ADD3`, wbudowanych bezpośrednio w ten plik Markdown. Każdy ma nazwę objaśniającą; tekst obok tłumaczy jego elementy, ograniczenia i etykiety wymagające ostrożności.
 
 **Schemat źródłowy S2 — Szkielet domen AS i przełącznik warstwy drugiej.** <a id="fig-schemat-r-d-owy-s2-szkielet-domen-as-i-prze-cznik-warstwy-drugiej"></a> Rysunek wprowadza węzły AS12–AS18, przełącznik SW i przykładowe prefiksy. Poszczególne AS są odrębnymi domenami routingu; SW jest elementem warstwy 2 i sam nie jest routerem BGP. Połączenie routerów przez wspólny przełącznik nie dowodzi, że mają one wspólną podsieć IP ani że każda para zestawia sesję BGP. Potrzebne są osobne informacje o VLAN-ach, adresacji końców i konfiguracji sąsiadów. Prefiksy wpisane w obraz są tylko przykładami z tablicy, a nie dowodem ich przydziału lub własności.
 
-![Schemat źródłowy S2: szkielet AS12–AS18 i przełączanie L2](assets/schemes/ADD3_2.svg)
+
+<p align="center"><img alt="Schemat źródłowy S2: szkielet AS12–AS18 i przełączanie L2" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTIwIDY2MCIgd2lkdGg9IjExMjAiIGhlaWdodD0iNjYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUyIGRlc2MyIj4KICA8dGl0bGUgaWQ9InRpdGxlMiI+U3praWVsZXQgdG9wb2xvZ2lpIEFTMTLigJNBUzE4IGkgU1c8L3RpdGxlPgogIDxkZXNjIGlkPSJkZXNjMiI+QmF6b3d5IHVrxYJhZCB3xJl6xYLDs3cgQVMxMiwgQVMxMywgU1csIEFTMTUsIEFTMTYsIEFTMTQsIEFTMTcgaSBBUzE4IHogcHJlZmlrc2FtaSAxMi4wLjAuMC8yNCwgMTMuMC4wLjAvMjQgb3JheiAxOC4wLjAuMC8yNC48L2Rlc2M+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5iZyB7IGZpbGw6ICNmZmZmZmY7IH0KICAgICAgLmFzLWJveCB7IGZpbGw6ICNlOGYyZmM7IHN0cm9rZTogIzBiNjNjZTsgc3Ryb2tlLXdpZHRoOiAyLjM7IHJ4OiA4OyB9CiAgICAgIC5hcy10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDIxcHg7IGZvbnQtd2VpZ2h0OiA1MDA7IGZpbGw6ICMxZDRlZDg7IHRleHQtYW5jaG9yOiBtaWRkbGU7IGRvbWluYW50LWJhc2VsaW5lOiBjZW50cmFsOyB9CiAgICAgIC5zdy1ib3ggeyBmaWxsOiAjZmVmMWUxOyBzdHJva2U6ICNlYTU4MGM7IHN0cm9rZS13aWR0aDogMi4yOyByeDogNzsgfQogICAgICAuc3ctdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAyMHB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjYzI0MTBjOyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAubGluayB7IHN0cm9rZTogIzMzNDE1NTsgc3Ryb2tlLXdpZHRoOiAyLjI7IGZpbGw6IG5vbmU7IH0KICAgICAgLmlwLWxhYmVsIHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDE1cHg7IGZpbGw6ICMxZTI5M2I7IH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJiZyIgeD0iMCIgeT0iMCIgd2lkdGg9IjExMjAiIGhlaWdodD0iNjYwIiAvPgoKICAKICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjE3NSIgeTE9IjIwNSIgeDI9IjI5MCIgeTI9IjI5MCIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjE5NSIgeTE9IjQ0MCIgeDI9IjI5MCIgeTI9IjM0MCIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjM5MCIgeTE9IjI4NSIgeDI9IjUwMCIgeTI9IjE2NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjM5MCIgeTE9IjM0NSIgeDI9IjUyMCIgeTI9IjQ4MCIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjYyMCIgeTE9IjE0NSIgeDI9IjcxMCIgeTI9IjE0NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjY0MCIgeTE9IjUwNSIgeDI9Ijc0MCIgeTI9IjUwNSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjgzMCIgeTE9IjE3NSIgeDI9IjkyMCIgeTI9IjI5NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9Ijg2MCIgeTE9IjQ4NSIgeDI9IjkyMCIgeTI9IjM2NSIgLz4KCiAgCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iNzUiIHk9IjExMCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iMTM1IiB5PSIxNTciPkFTMTI8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9Ijc1IiB5PSI0MDAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjEzNSIgeT0iNDQ3Ij5BUzEzPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0ic3ctYm94IiB4PSIyOTAiIHk9IjI2NSIgd2lkdGg9IjEwMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0ic3ctdGV4dCIgeD0iMzQwIiB5PSIzMTIiPlNXPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI1MDAiIHk9Ijk4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSI1NjAiIHk9IjE0NSI+QVMxNTwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iNzEwIiB5PSI5OCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iNzcwIiB5PSIxNDUiPkFTMTY8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9IjUyMCIgeT0iNDU4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSI1ODAiIHk9IjUwNSI+QVMxNDwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iNzQwIiB5PSI0NTgiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjgwMCIgeT0iNTA1Ij5BUzE3PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI5MjAiIHk9IjI3NSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iOTgwIiB5PSIzMjIiPkFTMTg8L3RleHQ+CgogIAogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iMTM1IiB5PSI5MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTIuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIxMzUiIHk9IjUyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTMuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSI5ODAiIHk9IjM5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTguMC4wLjAvMjQ8L3RleHQ+Cjwvc3ZnPg==" /></p>
 
 **Schemat źródłowy S3 — Parametry sesji BGP i sąsiada.** <a id="fig-schemat-r-d-owy-s3-parametry-sesji-bgp-i-s-siada"></a> Na topologię nałożono pola Router ID, LOCAL AS, REMOTE AS, LOCAL IP i REMOTE IP oraz przykłady adresów łącza `/30`. Pola należy odczytywać z perspektywy konkretnego routera: jego lokalny adres i ASN są „LOCAL”, a wartości sąsiada — „REMOTE”; po drugiej stronie role te się odwracają. Router ID identyfikuje uczestnika protokołu, ale nie jest adresem peer-a, na który zestawia się TCP/179. Para `1.0.0.1/30`–`1.0.0.2/30` oraz para `2.0.0.1/30`–`2.0.0.2/30` są matematycznie spójne jako końce dwóch podsieci `/30`, lecz nie należy kopiować tych publicznych zakresów do własnego planu adresacji.
 
-![Schemat źródłowy S3: topologia i parametry sesji BGP](assets/schemes/ADD3_3.svg)
+
+<p align="center"><img alt="Schemat źródłowy S3: topologia i parametry sesji BGP" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMzIwIDc0MCIgd2lkdGg9IjEzMjAiIGhlaWdodD0iNzQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUzIGRlc2MzIj4KICA8dGl0bGUgaWQ9InRpdGxlMyI+VG9wb2xvZ2lhIEFTMTLigJNBUzE4IHogcGFyYW1ldHJhbWkgc2VzamkgQkdQPC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYzMiPlNjaGVtYXQgeiB0YWJsaWN5IHphd2llcmFqxIVjeSB3xJl6xYJ5IEFTMTLigJNBUzE4LCBTVywgVjEwMCwgYWRyZXN5IC8zMCBpIC8yNCBvcmF6IHJhbWtpIFJUIElEIC8gTE9DQUwgQVMgLyBSRU1PVEUgQVMgLyBMT0NBTCBJUCAvIFJFTU9URSBJUC48L2Rlc2M+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5iZyB7IGZpbGw6ICNmZmZmZmY7IH0KICAgICAgLmFzLWJveCB7IGZpbGw6ICNlOGYyZmM7IHN0cm9rZTogIzBiNjNjZTsgc3Ryb2tlLXdpZHRoOiAyLjM7IHJ4OiA4OyB9CiAgICAgIC5hcy10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDIxcHg7IGZvbnQtd2VpZ2h0OiA1MDA7IGZpbGw6ICMxZDRlZDg7IHRleHQtYW5jaG9yOiBtaWRkbGU7IGRvbWluYW50LWJhc2VsaW5lOiBjZW50cmFsOyB9CiAgICAgIC5zdy1ib3ggeyBmaWxsOiAjZmVmMWUxOyBzdHJva2U6ICNlYTU4MGM7IHN0cm9rZS13aWR0aDogMi4yOyByeDogNzsgfQogICAgICAuc3ctdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAyMHB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjYzI0MTBjOyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAuY2ZnLWJveCB7IGZpbGw6ICNmNGY2Zjk7IHN0cm9rZTogIzk0YTNiODsgc3Ryb2tlLXdpZHRoOiAxLjI7IHJ4OiA1OyB9CiAgICAgIC5jZmctdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBDb25zb2xhcywgbW9ub3NwYWNlOyBmb250LXNpemU6IDEzcHg7IGZpbGw6ICMxZTI5M2I7IH0KICAgICAgLmxpbmsgeyBzdHJva2U6ICMzMzQxNTU7IHN0cm9rZS13aWR0aDogMi4yOyBmaWxsOiBub25lOyB9CiAgICAgIC5pcC1sYWJlbCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxNC41cHg7IGZpbGw6ICMxZTI5M2I7IH0KICAgICAgLnZsYW4tbGFiZWwgeyBmb250LWZhbWlseTogIlNlZ29lIFVJIiwgQXJpYWwsIHNhbnMtc2VyaWY7IGZvbnQtc2l6ZTogMTMuNXB4OyBmaWxsOiAjMzM0MTU1OyB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cmVjdCBjbGFzcz0iYmciIHg9IjAiIHk9IjAiIHdpZHRoPSIxMzIwIiBoZWlnaHQ9Ijc0MCIgLz4KCiAgCiAgPHJlY3QgY2xhc3M9ImNmZy1ib3giIHg9IjI0IiB5PSIxODUiIHdpZHRoPSIxODUiIGhlaWdodD0iMTIyIiAvPgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjIwOCI+UlQgSUQ6IDEyLjAuMC4xPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjIyOCI+TE9DQUwgQVM6IDEyPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjI0OCI+UkVNT1RFIEFTOiAxMzwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjM0IiB5PSIyNjgiPkxPQ0FMIElQOiAxLjAuMC4xPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjI4OCI+UkVNT1RFIElQOiAxLjAuMC4yPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iMjQiIHk9IjQ1NSIgd2lkdGg9IjE4NSIgaGVpZ2h0PSIxMjIiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iNDc4Ij5SVCBJRDogMTMuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iNDk4Ij5MT0NBTCBBUzogMTM8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iNTE4Ij5SRU1PVEUgQVM6IDEyPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjUzOCI+TE9DQUwgSVA6IDEuMC4wLjI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iNTU4Ij5SRU1PVEUgSVA6IDEuMC4wLjE8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJjZmctYm94IiB4PSI1MjUiIHk9IjI4IiB3aWR0aD0iMTg1IiBoZWlnaHQ9IjEyMiIgLz4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjUzNSIgeT0iNTEiPlJUIElEOiAxNS4wLjAuMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjUzNSIgeT0iNzEiPkxPQ0FMIEFTOiAxNTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjUzNSIgeT0iOTEiPlJFTU9URSBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1MzUiIHk9IjExMSI+TE9DQUwgSVA6IDIuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1MzUiIHk9IjEzMSI+UkVNT1RFIElQOiAyLjAuMC4yPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iOTU1IiB5PSIyOCIgd2lkdGg9IjE4NSIgaGVpZ2h0PSIxMjIiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5NjUiIHk9IjUxIj5SVCBJRDogMTYuMC4wLjA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5NjUiIHk9IjcxIj5MT0NBTCBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5NjUiIHk9IjkxIj5SRU1PVEUgQVM6IDE1PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iOTY1IiB5PSIxMTEiPkxPQ0FMIElQOiAyLjAuMC4yPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iOTY1IiB5PSIxMzEiPlJFTU9URSBJUDogMi4wLjAuMTwvdGV4dD4KCiAgCiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIzMzUiIHkxPSIyODUiIHgyPSI0NjUiIHkyPSIzOTUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIzNTUiIHkxPSI1MTUiIHgyPSI0NjUiIHkyPSI0NDUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI1NjUiIHkxPSIzOTAiIHgyPSI2NzUiIHkyPSIyNTUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI1NjUiIHkxPSI0NTAiIHgyPSI2OTUiIHkyPSI1NzUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI3OTUiIHkxPSIyMjUiIHgyPSI5MDAiIHkyPSIyMjUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI4MTUiIHkxPSI1OTUiIHgyPSI5MjUiIHkyPSI1OTUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIxMDIwIiB5MT0iMjU1IiB4Mj0iMTExNSIgeTI9IjM5NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjEwNDUiIHkxPSI1NzUiIHgyPSIxMTE1IiB5Mj0iNDY1IiAvPgoKICAKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSIyMzUiIHk9IjE5MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iMjk1IiB5PSIyMzciPkFTMTI8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9IjIzNSIgeT0iNDY1IiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSIyOTUiIHk9IjUxMiI+QVMxMzwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9InN3LWJveCIgeD0iNDY1IiB5PSIzNzUiIHdpZHRoPSIxMDAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9InN3LXRleHQiIHg9IjUxNSIgeT0iNDIyIj5TVzwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iNjc1IiB5PSIxNzgiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjczNSIgeT0iMjI1Ij5BUzE1PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI5MDAiIHk9IjE3OCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iOTYwIiB5PSIyMjUiPkFTMTY8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9IjY5NSIgeT0iNTQ4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSI3NTUiIHk9IjU5NSI+QVMxNDwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iOTI1IiB5PSI1NDgiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9Ijk4NSIgeT0iNTk1Ij5BUzE3PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSIxMTE1IiB5PSIzODIiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjExNzUiIHk9IjQyOSI+QVMxODwvdGV4dD4KCiAgCiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIyOTUiIHk9IjE3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTIuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIzMjUiIHk9IjMzMiI+MS4wLjAuMS8zMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0idmxhbi1sYWJlbCIgeD0iNDI0IiB5PSI0MTUiPlYxMDA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIyOTUiIHk9IjQ0OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MS4wLjAuMi8zMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjI5NSIgeT0iNTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMy4wLjAuMC8yNDwvdGV4dD4KCiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSI3MzUiIHk9IjE2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTUuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSI3NTUiIHk9IjI5OCI+Mi4wLjAuMS8zMDwvdGV4dD4KCiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSI5NjAiIHk9IjE2MiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTYuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSI5MjAiIHk9IjI5OCI+Mi4wLjAuMi8zMDwvdGV4dD4KCiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIxMTc1IiB5PSI1MDIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE4LjAuMC4wLzI0PC90ZXh0Pgo8L3N2Zz4=" /></p>
 
 **Schemat źródłowy S4 — Rozgałęzienia dostępowe AS12 i AS18.** <a id="fig-schemat-r-d-owy-s4-rozga-zienia-dost-powe-as12-i-as18"></a> Rysunek dodaje przełączniki i segmenty za routerami, w tym gałęzie VLAN 129 i VLAN 130 przy AS18. Ilustruje relację router brzegowy → przełącznik dostępowy → sieć końcowa. Hosty z tych sieci używają bramy L3; nie zestawiają sesji BGP. Zapisane adresy `/29` trzeba jednak sprawdzić: `18.0.0.2/29` leży w `18.0.0.0/29`, a `18.0.0.129/29` w `18.0.0.128/29`, więc nie tworzą tej samej podsieci i drugi adres nie jest zwykłą bramą pierwszego. Zachowujemy więc sens topologii, ale nie traktujemy jej adresów jako gotowego planu.
 
-![Schemat źródłowy S4: przełączniki dostępowe i sieci końcowe AS12 oraz AS18](assets/schemes/ADD3_4.svg)
+
+<p align="center"><img alt="Schemat źródłowy S4: przełączniki dostępowe i sieci końcowe AS12 oraz AS18" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTIwIDgyMCIgd2lkdGg9IjE1MjAiIGhlaWdodD0iODIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGU0IGRlc2M0Ij4KICA8dGl0bGUgaWQ9InRpdGxlNCI+VG9wb2xvZ2lhIEFTMTLigJNBUzE4IHogb2RnYcWCxJl6aWVuaWFtaSBTVyBwcnp5IEFTMTIgaSBBUzE4PC90aXRsZT4KICA8ZGVzYyBpZD0iZGVzYzQiPlNjaGVtYXQgeiB0YWJsaWN5IG9iZWptdWrEhWN5IHfEmXrFgnkgQVMxMuKAk0FTMTgsIGfFgsOzd255IFNXIG9yYXogb2RnYcWCxJl6aWVuaWEgeiBkb2RhdGtvd3ltaSBTVyBwcnp5IEFTMTIgaSBBUzE4IHdyYXogeiBwb2RzaWVjaWFtaSAxOC4wLjAuMi8yOSwgMTguMC4wLjMvMjksIDE4LjAuMC4xMjkvMjkgaSB3xJl6xYJhbWkgMTMwLCAxMzEuPC9kZXNjPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuYmcgeyBmaWxsOiAjZmZmZmZmOyB9CiAgICAgIC5hcy1ib3ggeyBmaWxsOiAjZThmMmZjOyBzdHJva2U6ICMwYjYzY2U7IHN0cm9rZS13aWR0aDogMi4zOyByeDogODsgfQogICAgICAuYXMtdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAyMXB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjMWQ0ZWQ4OyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAuc3ctYm94IHsgZmlsbDogI2ZlZjFlMTsgc3Ryb2tlOiAjZWE1ODBjOyBzdHJva2Utd2lkdGg6IDIuMjsgcng6IDc7IH0KICAgICAgLnN3LXRleHQgeyBmb250LWZhbWlseTogIlNlZ29lIFVJIiwgQXJpYWwsIHNhbnMtc2VyaWY7IGZvbnQtc2l6ZTogMTZweDsgZm9udC13ZWlnaHQ6IDUwMDsgZmlsbDogI2MyNDEwYzsgdGV4dC1hbmNob3I6IG1pZGRsZTsgZG9taW5hbnQtYmFzZWxpbmU6IGNlbnRyYWw7IH0KICAgICAgLnN3LW1haW4tdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAyMHB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjYzI0MTBjOyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAuaG9zdC1ib3ggeyBmaWxsOiAjZjFmOGU5OyBzdHJva2U6ICMzZjYyMTI7IHN0cm9rZS13aWR0aDogMjsgcng6IDQ7IH0KICAgICAgLm5vZGUtcHVycGxlIHsgZmlsbDogI2YzZThmZjsgc3Ryb2tlOiAjN2UyMmNlOyBzdHJva2Utd2lkdGg6IDI7IHJ4OiA0OyB9CiAgICAgIC5ub2RlLXB1cnBsZS10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDE1cHg7IGZvbnQtd2VpZ2h0OiA1MDA7IGZpbGw6ICM2YjIxYTg7IHRleHQtYW5jaG9yOiBtaWRkbGU7IGRvbWluYW50LWJhc2VsaW5lOiBjZW50cmFsOyB9CiAgICAgIC5jZmctYm94IHsgZmlsbDogI2Y0ZjZmOTsgc3Ryb2tlOiAjOTRhM2I4OyBzdHJva2Utd2lkdGg6IDEuMjsgcng6IDU7IH0KICAgICAgLmNmZy10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIENvbnNvbGFzLCBtb25vc3BhY2U7IGZvbnQtc2l6ZTogMTNweDsgZmlsbDogIzFlMjkzYjsgfQogICAgICAubGluayB7IHN0cm9rZTogIzMzNDE1NTsgc3Ryb2tlLXdpZHRoOiAyLjI7IGZpbGw6IG5vbmU7IH0KICAgICAgLmlwLWxhYmVsIHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDE0LjVweDsgZmlsbDogIzFlMjkzYjsgfQogICAgICAudmxhbi1sYWJlbCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxMy41cHg7IGZpbGw6ICMzMzQxNTU7IH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJiZyIgeD0iMCIgeT0iMCIgd2lkdGg9IjE1MjAiIGhlaWdodD0iODIwIiAvPgoKICAKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iMjQiIHk9IjIxMCIgd2lkdGg9IjE4NSIgaGVpZ2h0PSIxMjIiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iMjMzIj5SVCBJRDogMTIuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iMjUzIj5MT0NBTCBBUzogMTI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iMjczIj5SRU1PVEUgQVM6IDEzPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMzQiIHk9IjI5MyI+TE9DQUwgSVA6IDEuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iMzEzIj5SRU1PVEUgSVA6IDEuMC4wLjI8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJjZmctYm94IiB4PSIyNCIgeT0iNTIwIiB3aWR0aD0iMTg1IiBoZWlnaHQ9IjEyMiIgLz4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjM0IiB5PSI1NDMiPlJUIElEOiAxMy4wLjAuMTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjM0IiB5PSI1NjMiPkxPQ0FMIEFTOiAxMzwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjM0IiB5PSI1ODMiPlJFTU9URSBBUzogMTI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIzNCIgeT0iNjAzIj5MT0NBTCBJUDogMS4wLjAuMjwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjM0IiB5PSI2MjMiPlJFTU9URSBJUDogMS4wLjAuMTwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImNmZy1ib3giIHg9IjU0NSIgeT0iNDIiIHdpZHRoPSIxODUiIGhlaWdodD0iMTIyIiAvPgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU1IiB5PSI2NSI+UlQgSUQ6IDE1LjAuMC4wPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU1IiB5PSI4NSI+TE9DQUwgQVM6IDE1PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU1IiB5PSIxMDUiPlJFTU9URSBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1NTUiIHk9IjEyNSI+TE9DQUwgSVA6IDIuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1NTUiIHk9IjE0NSI+UkVNT1RFIElQOiAyLjAuMC4yPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iOTg1IiB5PSI0MiIgd2lkdGg9IjE4NSIgaGVpZ2h0PSIxMjIiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5OTUiIHk9IjY1Ij5SVCBJRDogMTYuMC4wLjA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5OTUiIHk9Ijg1Ij5MT0NBTCBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5OTUiIHk9IjEwNSI+UkVNT1RFIEFTOiAxNTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9Ijk5NSIgeT0iMTI1Ij5MT0NBTCBJUDogMi4wLjAuMjwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9Ijk5NSIgeT0iMTQ1Ij5SRU1PVEUgSVA6IDIuMC4wLjE8L3RleHQ+CgogIAogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMzU1IiB5MT0iMjY1IiB4Mj0iNDM1IiB5Mj0iMjY1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iNTAzIiB5MT0iMjU0IiB4Mj0iNTQ4IiB5Mj0iMjIyIiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iNTAzIiB5MT0iMjY1IiB4Mj0iNTQ4IiB5Mj0iMjY1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iNTAzIiB5MT0iMjc2IiB4Mj0iNTQ4IiB5Mj0iMzA4IiAvPgoKICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjMzMCIgeTE9IjMxNSIgeDI9IjQ4NSIgeTI9IjQ0NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjM1NSIgeTE9IjU3NSIgeDI9IjQ4NSIgeTI9IjQ5NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjU4NSIgeTE9IjQzNSIgeDI9IjY5NSIgeTI9IjMwNSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjU4NSIgeTE9IjUwMCIgeDI9IjczMCIgeTI9IjYzNSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjgxNSIgeTE9IjI2NSIgeDI9IjkyNSIgeTI9IjI2NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9Ijg1MCIgeTE9IjY1NSIgeDI9Ijk3NSIgeTI9IjY1NSIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjEwNDUiIHkxPSIzMDUiIHgyPSIxMTU1IiB5Mj0iNDQ1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMTA5NSIgeTE9IjYzNSIgeDI9IjExNTUiIHkyPSI1MTUiIC8+CgogIAogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMTE5NSIgeTE9IjQyNSIgeDI9IjExNzUiIHkyPSIzNzUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIxMjA1IiB5MT0iMzM4IiB4Mj0iMTI2NSIgeTI9IjMxMiIgLz4KICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjEyMDUiIHkxPSIzNTgiIHgyPSIxMjY1IiB5Mj0iMzc4IiAvPgoKICA8bGluZSBjbGFzcz0ibGluayIgeDE9IjEyMTAiIHkxPSI1MjAiIHgyPSIxMTk1IiB5Mj0iNTk1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMTIyNSIgeTE9IjYxNSIgeDI9IjEyODUiIHkyPSI1OTgiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIxMjI1IiB5MT0iNjM1IiB4Mj0iMTI4NSIgeTI9IjY4MiIgLz4KCiAgCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iMjM1IiB5PSIyMTUiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjI5NSIgeT0iMjYyIj5BUzEyPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0ic3ctYm94IiB4PSI0MzUiIHk9IjIzOCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjU0IiAvPgogIDx0ZXh0IGNsYXNzPSJzdy10ZXh0IiB4PSI0NjkiIHk9IjI2NSI+U1c8L3RleHQ+CiAgPHJlY3QgY2xhc3M9Imhvc3QtYm94IiB4PSI1NDgiIHk9IjIwOCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI0IiAvPgogIDxyZWN0IGNsYXNzPSJob3N0LWJveCIgeD0iNTQ4IiB5PSIyNTMiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNCIgLz4KICA8cmVjdCBjbGFzcz0iaG9zdC1ib3giIHg9IjU0OCIgeT0iMjk4IiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIC8+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9IjIzNSIgeT0iNTMwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSIyOTUiIHk9IjU3NyI+QVMxMzwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9InN3LWJveCIgeD0iNDg1IiB5PSI0MjAiIHdpZHRoPSIxMDAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9InN3LW1haW4tdGV4dCIgeD0iNTM1IiB5PSI0NjciPlNXPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI2OTUiIHk9IjIxNSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iNzU1IiB5PSIyNjIiPkFTMTU8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJhcy1ib3giIHg9IjkyNSIgeT0iMjE1IiB3aWR0aD0iMTIwIiBoZWlnaHQ9Ijk1IiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSI5ODUiIHk9IjI2MiI+QVMxNjwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iNzMwIiB5PSI2MDgiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9Ijc5MCIgeT0iNjU1Ij5BUzE0PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI5NzUiIHk9IjYwOCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSI5NSIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iMTAzNSIgeT0iNjU1Ij5BUzE3PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSIxMTU1IiB5PSI0MjUiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTUiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjEyMTUiIHk9IjQ3MiI+QVMxODwvdGV4dD4KCiAgCiAgPHJlY3QgY2xhc3M9InN3LWJveCIgeD0iMTE0MSIgeT0iMzIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNTUiIC8+CiAgPHRleHQgY2xhc3M9InN3LXRleHQiIHg9IjExNzMiIHk9IjM0NyI+U1c8L3RleHQ+CiAgPHJlY3QgY2xhc3M9Imhvc3QtYm94IiB4PSIxMjY1IiB5PSIyOTgiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyNiIgLz4KICA8cmVjdCBjbGFzcz0iaG9zdC1ib3giIHg9IjEyNjUiIHk9IjM2NCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjI2IiAvPgoKICA8cmVjdCBjbGFzcz0ic3ctYm94IiB4PSIxMTYxIiB5PSI1OTUiIHdpZHRoPSI2NCIgaGVpZ2h0PSI1NSIgLz4KICA8dGV4dCBjbGFzcz0ic3ctdGV4dCIgeD0iMTE5MyIgeT0iNjIyIj5TVzwvdGV4dD4KICA8cmVjdCBjbGFzcz0ibm9kZS1wdXJwbGUiIHg9IjEyODUiIHk9IjU3OCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjM4IiAvPgogIDx0ZXh0IGNsYXNzPSJub2RlLXB1cnBsZS10ZXh0IiB4PSIxMzEyIiB5PSI1OTciPjEzMDwvdGV4dD4KICA8cmVjdCBjbGFzcz0ibm9kZS1wdXJwbGUiIHg9IjEyODUiIHk9IjY2NCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjM4IiAvPgogIDx0ZXh0IGNsYXNzPSJub2RlLXB1cnBsZS10ZXh0IiB4PSIxMzEyIiB5PSI2ODMiPjEzMTwvdGV4dD4KCiAgCiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIyOTUiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTIuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9InZsYW4tbGFiZWwiIHg9IjM5NSIgeT0iMjU0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5WMTAwPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iMzQ1IiB5PSIzNjUiPjEuMC4wLjEvMzA8L3RleHQ+CiAgPHRleHQgY2xhc3M9InZsYW4tbGFiZWwiIHg9IjQ0NCIgeT0iNDYwIj5WMTAwPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iMjk1IiB5PSI1MTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEuMC4wLjIvMzA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIyOTUiIHk9IjY1MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTMuMC4wLjAvMjQ8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iNzU1IiB5PSIxOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE1LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iNzgwIiB5PSIzMzUiPjIuMC4wLjEvMzA8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iOTg1IiB5PSIxOTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE2LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iOTQ1IiB5PSIzMzUiPjIuMC4wLjIvMzA8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJ2bGFuLWxhYmVsIiB4PSIxMjAyIiB5PSIzOTUiPlYxMjk8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIxMjAyIiB5PSI0MTMiPjE4LjAuMC4xMzQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIxMzAyIiB5PSIzMTYiPjE4LjAuMC4yLzI5PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iMTMwMiIgeT0iMzgyIj4xOC4wLjAuMy8yOTwvdGV4dD4KCiAgPHRleHQgY2xhc3M9InZsYW4tbGFiZWwiIHg9IjExMTgiIHk9IjU5NSI+VjEzMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjEyMjAiIHk9IjU0NiI+MTguMC4wLjEyOS8yOTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjEyMjAiIHk9IjU3MCI+MTguMC4wLjAvMjQ8L3RleHQ+Cjwvc3ZnPg==" /></p>
 
 **Schemat źródłowy S5 — Końcowa topologia i polityki BGP.** <a id="fig-schemat-r-d-owy-s5-ko-cowa-topologia-i-polityki-bgp"></a> To końcowa wersja rysunku: obok topologii pokazuje listy IMPORT/EXPORT, `LOCAL_PREF` i wydłużanie `AS_PATH` przez prepend. IMPORT filtruje trasy otrzymane od sąsiadów, a EXPORT wybiera trasy wysyłane konkretnemu sąsiadowi. `LOCAL_PREF` wpływa na wybór wyjścia wewnątrz AS; prepend może wpłynąć na ocenę ścieżki przez inne AS, ale nie gwarantuje zmiany ich decyzji. Prefiksy na liście są ćwiczeniowymi etykietami — rysunek nie poświadcza, że należą do danego AS ani że wolno je rozgłaszać.
 
-![Schemat źródłowy S5: topologia z filtrami IMPORT i EXPORT](assets/schemes/ADD3_5.svg)
+
+<p align="center"><img alt="Schemat źródłowy S5: topologia z filtrami IMPORT i EXPORT" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjQwIDkyMCIgd2lkdGg9IjE2NDAiIGhlaWdodD0iOTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGU1IGRlc2M1Ij4KICA8dGl0bGUgaWQ9InRpdGxlNSI+U2NoZW1hdCBrb8WEY293eSB6IHRhYmxpY3kgeiBwb2xpdHlrYW1pIElNUE9SVCBpIEVYUE9SVDwvdGl0bGU+CiAgPGRlc2MgaWQ9ImRlc2M1Ij5Lb8WEY293eSBzY2hlbWF0IHNpZWNpIHogdGFibGljeTogQVMxMuKAk0FTMTgsIGfFgsOzd255IFNXLCBtYcWCeSBTVyBwcnp5IEFTMTIsIHNpZWNpIDEyLjEyLjAuMC8yNCBpIDEzLjEzLjAuMC8yNCBvcmF6IHBvbGl0eWtpIElNUE9SVCBpIEVYUE9SVCBwbyBwcmF3ZWogc3Ryb25pZS48L2Rlc2M+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5iZyB7IGZpbGw6ICNmZmZmZmY7IH0KICAgICAgLmFzLWJveCB7IGZpbGw6ICNlOGYyZmM7IHN0cm9rZTogIzBiNjNjZTsgc3Ryb2tlLXdpZHRoOiAyLjQ7IHJ4OiA4OyB9CiAgICAgIC5hcy10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDIxcHg7IGZvbnQtd2VpZ2h0OiA1MDA7IGZpbGw6ICMxZDRlZDg7IHRleHQtYW5jaG9yOiBtaWRkbGU7IGRvbWluYW50LWJhc2VsaW5lOiBjZW50cmFsOyB9CiAgICAgIC5zdy1ib3ggeyBmaWxsOiAjZmVmMWUxOyBzdHJva2U6ICNlYTU4MGM7IHN0cm9rZS13aWR0aDogMi4yOyByeDogNzsgfQogICAgICAuc3ctdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxNnB4OyBmb250LXdlaWdodDogNTAwOyBmaWxsOiAjYzI0MTBjOyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBkb21pbmFudC1iYXNlbGluZTogY2VudHJhbDsgfQogICAgICAuc3ctbWFpbi10ZXh0IHsgZm9udC1mYW1pbHk6ICJTZWdvZSBVSSIsIEFyaWFsLCBzYW5zLXNlcmlmOyBmb250LXNpemU6IDIwcHg7IGZvbnQtd2VpZ2h0OiA1MDA7IGZpbGw6ICNjMjQxMGM7IHRleHQtYW5jaG9yOiBtaWRkbGU7IGRvbWluYW50LWJhc2VsaW5lOiBjZW50cmFsOyB9CiAgICAgIC5ob3N0LWJveCB7IGZpbGw6ICNmMWY4ZTk7IHN0cm9rZTogIzNmNjIxMjsgc3Ryb2tlLXdpZHRoOiAyOyByeDogNDsgfQogICAgICAuY2ZnLWJveCB7IGZpbGw6ICNmNGY2Zjk7IHN0cm9rZTogIzk0YTNiODsgc3Ryb2tlLXdpZHRoOiAxLjI7IHJ4OiA1OyB9CiAgICAgIC5jZmctdGV4dCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBDb25zb2xhcywgbW9ub3NwYWNlOyBmb250LXNpemU6IDEzLjVweDsgZmlsbDogIzFlMjkzYjsgfQogICAgICAubGluayB7IHN0cm9rZTogIzMzNDE1NTsgc3Ryb2tlLXdpZHRoOiAyLjM7IGZpbGw6IG5vbmU7IHN0cm9rZS1saW5lY2FwOiByb3VuZDsgfQogICAgICAuaXAtbGFiZWwgeyBmb250LWZhbWlseTogIlNlZ29lIFVJIiwgQXJpYWwsIHNhbnMtc2VyaWY7IGZvbnQtc2l6ZTogMTVweDsgZmlsbDogIzFlMjkzYjsgfQogICAgICAudmxhbi1sYWJlbCB7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxMy41cHg7IGZpbGw6ICMzMzQxNTU7IH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJiZyIgeD0iMCIgeT0iMCIgd2lkdGg9IjE2NDAiIGhlaWdodD0iOTIwIiAvPgoKICAKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iMjgiIHk9IjIxMCIgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxNjYiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iMjM0Ij5SVCBJRDogMTIuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iMjU1Ij5MT0NBTCBBUzogMTI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iMjc2Ij5SRU1PVEUgQVM6IDEzPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNDAiIHk9IjI5NyI+TE9DQUwgSVA6IDEuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iMzE4Ij5SRU1PVEUgSVA6IDEuMC4wLjI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iMzM5Ij5JTVBPUlQgRkk6IElNUE9SVDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjQwIiB5PSIzNjAiPkVYUE9SVCBGSTogQU5OT1VOQ0U8L3RleHQ+CgogIDxyZWN0IGNsYXNzPSJjZmctYm94IiB4PSIyOCIgeT0iNTQ1IiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjEyOCIgLz4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjQwIiB5PSI1NjkiPlJUIElEOiAxMy4wLjAuMTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjQwIiB5PSI1OTAiPkxPQ0FMIEFTOiAxMzwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjQwIiB5PSI2MTEiPlJFTU9URSBBUzogMTI8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI0MCIgeT0iNjMyIj5MT0NBTCBJUDogMS4wLjAuMjwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjQwIiB5PSI2NTMiPlJFTU9URSBJUDogMS4wLjAuMTwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImNmZy1ib3giIHg9IjU0NSIgeT0iNDIiIHdpZHRoPSIxOTIiIGhlaWdodD0iMTI4IiAvPgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU3IiB5PSI2NiI+UlQgSUQ6IDE1LjAuMC4wPC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU3IiB5PSI4NyI+TE9DQUwgQVM6IDE1PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iNTU3IiB5PSIxMDgiPlJFTU9URSBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1NTciIHk9IjEyOSI+TE9DQUwgSVA6IDIuMC4wLjE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI1NTciIHk9IjE1MCI+UkVNT1RFIElQOiAyLjAuMC4yPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iY2ZnLWJveCIgeD0iOTc1IiB5PSI0MiIgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxMjgiIC8+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5ODciIHk9IjY2Ij5SVCBJRDogMTYuMC4wLjA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5ODciIHk9Ijg3Ij5MT0NBTCBBUzogMTY8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSI5ODciIHk9IjEwOCI+UkVNT1RFIEFTOiAxNTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9Ijk4NyIgeT0iMTI5Ij5MT0NBTCBJUDogMi4wLjAuMjwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9Ijk4NyIgeT0iMTUwIj5SRU1PVEUgSVA6IDIuMC4wLjE8L3RleHQ+CgogIAogIDxyZWN0IGNsYXNzPSJjZmctYm94IiB4PSIxMjg1IiB5PSIxNjAiIHdpZHRoPSIzMjUiIGhlaWdodD0iMzM1IiAvPgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMTMwMCIgeT0iMTg2Ij5JTVBPUlQtSVB2NC1BUzEzLTE8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIxMzIwIiB5PSIyMTIiPjE2LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMTMyMCIgeT0iMjM0Ij4xOC4wLjAuMC8yNDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMjAiIHk9IjI1NiI+MTcuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIxMzIwIiB5PSIyNzgiPjE0LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJjZmctdGV4dCIgeD0iMTMyMCIgeT0iMzAwIj4xNS4wLjAuMC8yNDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMDAiIHk9IjMyOCI+TE9DIFBSRUYgMjAwMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMDAiIHk9IjM1MCI+QUNDRVBUIFJFSkVDVC9EUk9QIC4uLjwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMDAiIHk9IjM4OCI+RVhQT1JUIC0gLi4uIC0gQVMtMTMtMTwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMjAiIHk9IjQxNCI+MTIuMC4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImNmZy10ZXh0IiB4PSIxMzIwIiB5PSI0MzYiPjEyLjEyLjAuMC8yNDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iY2ZnLXRleHQiIHg9IjEzMDAiIHk9IjQ2NiI+UFJFUEVORCBBUzEyLCBBUzEyIFtBUzEyXTwvdGV4dD4KCiAgCiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIzNTUiIHkxPSIyNzUiIHgyPSI0MzUiIHkyPSIyNzUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI1MDMiIHkxPSIyNjQiIHgyPSI1NDgiIHkyPSIyMzIiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI1MDMiIHkxPSIyNzUiIHgyPSI1NDgiIHkyPSIyNzUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSI1MDMiIHkxPSIyODYiIHgyPSI1NDgiIHkyPSIzMTgiIC8+CgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMzMwIiB5MT0iMzI1IiB4Mj0iNDg1IiB5Mj0iNDY1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMzU1IiB5MT0iNTk1IiB4Mj0iNDg1IiB5Mj0iNTE1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iNTg1IiB5MT0iNDU1IiB4Mj0iNjk1IiB5Mj0iMzE1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iNTg1IiB5MT0iNTIwIiB4Mj0iNzMwIiB5Mj0iNjY1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iODIwIiB5MT0iMjc1IiB4Mj0iOTI1IiB5Mj0iMjc1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iODUwIiB5MT0iNjg1IiB4Mj0iOTc1IiB5Mj0iNjg1IiAvPgogIDxsaW5lIGNsYXNzPSJsaW5rIiB4MT0iMTA1MCIgeTE9IjMxNSIgeDI9IjExNDUiIHkyPSI0NTUiIC8+CiAgPGxpbmUgY2xhc3M9ImxpbmsiIHgxPSIxMDk1IiB5MT0iNjY1IiB4Mj0iMTE0NSIgeTI9IjUzNSIgLz4KCiAgCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iMjM1IiB5PSIyMjUiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAwIiAvPgogIDx0ZXh0IGNsYXNzPSJhcy10ZXh0IiB4PSIyOTUiIHk9IjI3NSI+QVMxMjwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9InN3LWJveCIgeD0iNDM1IiB5PSIyNDgiIHdpZHRoPSI2OCIgaGVpZ2h0PSI1NCIgLz4KICA8dGV4dCBjbGFzcz0ic3ctdGV4dCIgeD0iNDY5IiB5PSIyNzUiPlNXPC90ZXh0PgogIDxyZWN0IGNsYXNzPSJob3N0LWJveCIgeD0iNTQ4IiB5PSIyMTgiIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNCIgLz4KICA8cmVjdCBjbGFzcz0iaG9zdC1ib3giIHg9IjU0OCIgeT0iMjYzIiB3aWR0aD0iMjYiIGhlaWdodD0iMjQiIC8+CiAgPHJlY3QgY2xhc3M9Imhvc3QtYm94IiB4PSI1NDgiIHk9IjMwOCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI0IiAvPgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSIyMzUiIHk9IjU1NSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjI5NSIgeT0iNjA1Ij5BUzEzPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0ic3ctYm94IiB4PSI0ODUiIHk9IjQzOCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9InN3LW1haW4tdGV4dCIgeD0iNTM1IiB5PSI0ODgiPlNXPC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI2OTUiIHk9IjIyNSIgd2lkdGg9IjEyNSIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9Ijc1NyIgeT0iMjc1Ij5BUzE1PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI5MjUiIHk9IjIyNSIgd2lkdGg9IjEyNSIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9Ijk4NyIgeT0iMjc1Ij5BUzE2PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI3MzAiIHk9IjYzNSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9Ijc5MCIgeT0iNjg1Ij5BUzE0PC90ZXh0PgoKICA8cmVjdCBjbGFzcz0iYXMtYm94IiB4PSI5NzUiIHk9IjYzNSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMDAiIC8+CiAgPHRleHQgY2xhc3M9ImFzLXRleHQiIHg9IjEwMzUiIHk9IjY4NSI+QVMxNzwvdGV4dD4KCiAgPHJlY3QgY2xhc3M9ImFzLWJveCIgeD0iMTEzNSIgeT0iNDM4IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEwMCIgLz4KICA8dGV4dCBjbGFzcz0iYXMtdGV4dCIgeD0iMTE5NSIgeT0iNDg4Ij5BUzE4PC90ZXh0PgoKICAKICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjI5NSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMi4xMi4wLjAvMjQ8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIyOTUiIHk9IjIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTIuMC4wLjAvMjQ8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJ2bGFuLWxhYmVsIiB4PSIzOTYiIHk9IjI2NCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VjEwMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0idmxhbi1sYWJlbCIgeD0iNDQ2IiB5PSI0ODIiPlYxMDA8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImlwLWxhYmVsIiB4PSIzNDUiIHk9IjM4OCI+MS4wLjAuMS8zMDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjI5NSIgeT0iNTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xLjAuMC4yLzMwPC90ZXh0PgoKICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjI5NSIgeT0iNjgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMy4wLjAuMC8yNDwvdGV4dD4KICA8dGV4dCBjbGFzcz0iaXAtbGFiZWwiIHg9IjI5NSIgeT0iNzA2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xMy4xMy4wLjAvMjQ8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iNzU3IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE1LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iNzg1IiB5PSIzNTUiPjIuMC4wLjEvMzA8L3RleHQ+CgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iOTg3IiB5PSIyMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE2LjAuMC4wLzI0PC90ZXh0PgogIDx0ZXh0IGNsYXNzPSJpcC1sYWJlbCIgeD0iOTQ1IiB5PSIzNTUiPjIuMC4wLjIvMzA8L3RleHQ+Cjwvc3ZnPg==" /></p>
 
 **Schemat A — szkielet domen routingu.** Przełącznik SW jest węzłem warstwy 2. Nie jest systemem autonomicznym i sam nie zestawia sesji BGP. Na rysunku występują routery AS12, AS13, AS14, AS15, AS16, AS17 oraz **AS18**. Zdjęcie tablicy nie pozwalało wiarygodnie odczytać odręcznego numeru; wcześniejszy odczyt AS10 był błędny. Użytkownik potwierdził, że prowadzący zapisał AS18. Numer ASN i prefiks IPv4 `18.0.0.0` są odrębnymi informacjami, nawet jeśli ich zapis liczbowy się pokrywa. Linie przez SW oznaczają fizyczną infrastrukturę przełączaną; logiczna łączność IP i sąsiedztwo BGP wymagają osobnej podsieci/segmentu VLAN i konfiguracji po obu końcach.
-
-
 
 **Diagram 8.3.7-B — Szkielet systemów autonomicznych i przełączania L2.** <a id="fig-diagram-8-3-7-b-szkielet-system-w-autonomicznych-i-prze-czania-l2"></a>
 
@@ -1783,8 +1747,6 @@ To rysunek pojęciowy, a nie kompletna konfiguracja. Fizyczne połączenie dwóc
 W prostym przykładzie dwóch routerów wartości z tablicy można czytać jako parę końców jednego łącza: lokalny adres `1.0.0.1/30` i zdalny `1.0.0.2/30`, lokalny AS12 i zdalny AS13 (na drugim routerze role LOCAL/REMOTE są odwrotne). Schematy podają również `2.0.0.1/30` i `2.0.0.2/30` dla pary AS15–AS16. Nie kopiujemy tych adresów do konfiguracji rzeczywistej: bloki `1.0.0.0/8` i `2.0.0.0/8` nie są prywatnymi zakresami RFC 1918 ani blokami dokumentacyjnymi. W przykładach i laboratoriach należy używać adresów zarezerwowanych do dokumentacji, np. `192.0.2.0/24`, `198.51.100.0/24` i `203.0.113.0/24`, albo własnych adresów laboratoryjnych.
 
 **Schemat B — sieci końcowe i punkty dostępu.** W rozwiniętych szkicach AS12 ma przyłączony przełącznik dostępowy i trzy hosty; AS18 ma dwie gałęzie przez dodatkowe przełączniki. To ilustracja, że system autonomiczny może ogłaszać wiele prefiksów pochodzących z własnych sieci, a nie tylko podsieć łącza tranzytowego. Hosty nie zestawiają sesji BGP: ich brama routuje ruch, a BGP działa pomiędzy routerami.
-
-
 
 **Diagram 8.3.7-C — Sieci dostępowe ogłaszane przez router brzegowy.** <a id="fig-diagram-8-3-7-c-sieci-dost-powe-og-aszane-przez-router-brzegowy"></a>
 
@@ -1808,8 +1770,6 @@ W oryginalnym rysunku przy tych gałęziach zapisano m.in. `18.0.0.2/29`, `18.0.
 
 **Schemat C — polityka IMPORT i EXPORT.** Końcowy rysunek umieszcza polityki obok routera AS13. Kierunki należy zawsze rozumieć z perspektywy konkretnego routera:
 
-
-
 **Diagram 8.3.7-D — Przepływ tras przez filtry IMPORT i EXPORT.** <a id="fig-diagram-8-3-7-d-przep-yw-tras-przez-filtry-import-i-export"></a>
 
 ```mermaid
@@ -1827,44 +1787,44 @@ flowchart LR
 - **EXPORT** określa, które trasy wolno ogłosić danemu sąsiadowi. Reguła `AS_PATH prepend` dopisuje własny ASN do ścieżki przy ogłaszaniu, aby wpływać na postrzeganą długość trasy przez innych; nie stanowi gwarancji wyboru przez zewnętrzne AS.
 - Na tablicy przy IMPORT zapisano prefiksy `16.0.0.0/24`, `18.0.0.0/24`, `17.0.0.0/24`, `14.0.0.0/24`, `15.0.0.0/24` i `LOCAL PREF 2000`; przy EXPORT zapisano m.in. `12.0.0.0/24`, `12.12.0.0/24` oraz prepend ASN12. To przykładowa treść filtra, ale nie można potwierdzić, że te konkretne publiczne prefiksy należą do wymienionych systemów autonomicznych. Należy traktować je jako etykiety ćwiczeniowe, nie wzorzec produkcyjny.
 
-| Wersja źródłowa z `ADD3/img4` | Co wnosi do scalonego omówienia | Co wymaga ostrożności |
-|---|---|---|
-| Odręczny schemat topologii BGP | Bazowy układ domen AS i łączy. | Odręczny numer po prawej jest nieczytelny na fotografii; użytkownik potwierdził, że prowadzący zapisał AS18. Prefiks IPv4 nie pozwala ustalić ASN. |
-| Schemat źródłowy S2 | Szkielet AS12–AS18, przełącznik L2 oraz podstawowe prefiksy. | Linie przez SW nie dowodzą wspólnej podsieci ani sąsiedztwa BGP. |
-| Schemat źródłowy S3 | Ramki z Router ID, LOCAL AS, REMOTE AS oraz LOCAL/REMOTE IP; przykłady łączy `/30`. | Router ID nie jest adresem peer-a; etykiety z zakresów publicznych są ćwiczeniowe. |
-| Schemat źródłowy S4 | Dodatkowe przełączniki i sieci końcowe w AS12 i AS18. | Część masek, VLAN-ów i adresów w rysunkach jest niespójna albo nakładająca się. |
-| Schemat źródłowy S5 | Listy IMPORT/EXPORT, LOCAL_PREF i AS_PATH prepend. | Nieczytelne/nieuzasadnione prefiksy nie są dowodem własności ani uprawnienia do ogłaszania. |
-| Dodatkowe warianty przerysowane | Powielają te same etapy topologii. | Nie są niezależnym źródłem; ewentualne różnice porównano z zapisem tablicy. |
+| Wersja źródłowa z `ADD3/img4`   | Co wnosi do scalonego omówienia                                                     | Co wymaga ostrożności                                                                                                                              |
+| ------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Odręczny schemat topologii BGP  | Bazowy układ domen AS i łączy.                                                      | Odręczny numer po prawej jest nieczytelny na fotografii; użytkownik potwierdził, że prowadzący zapisał AS18. Prefiks IPv4 nie pozwala ustalić ASN. |
+| Schemat źródłowy S2             | Szkielet AS12–AS18, przełącznik L2 oraz podstawowe prefiksy.                        | Linie przez SW nie dowodzą wspólnej podsieci ani sąsiedztwa BGP.                                                                                   |
+| Schemat źródłowy S3             | Ramki z Router ID, LOCAL AS, REMOTE AS oraz LOCAL/REMOTE IP; przykłady łączy `/30`. | Router ID nie jest adresem peer-a; etykiety z zakresów publicznych są ćwiczeniowe.                                                                 |
+| Schemat źródłowy S4             | Dodatkowe przełączniki i sieci końcowe w AS12 i AS18.                               | Część masek, VLAN-ów i adresów w rysunkach jest niespójna albo nakładająca się.                                                                    |
+| Schemat źródłowy S5             | Listy IMPORT/EXPORT, LOCAL_PREF i AS_PATH prepend.                                  | Nieczytelne/nieuzasadnione prefiksy nie są dowodem własności ani uprawnienia do ogłaszania.                                                        |
+| Dodatkowe warianty przerysowane | Powielają te same etapy topologii.                                                  | Nie są niezależnym źródłem; ewentualne różnice porównano z zapisem tablicy.                                                                        |
 
 W ten sposób zachowujemy wszystkie odrębne elementy widoczne na kolejnych wersjach schematu: hierarchię AS, przełączanie L2, sąsiedztwa i parametry BGP, hostowe sieci brzegowe oraz polityki importu/eksportu. Powtarzające się przerysowania nie są kopiowane jako osobne, sprzeczne „prawdziwe” topologie.
 
-#### 8.3.8. Przykład routingu symetrycznego i asymetrycznego <a id="sec-8-3-8"></a>
+#### Przykład routingu symetrycznego i asymetrycznego <a id="sec-8-3-8"></a>
 
 Routing jest kierunkowy: router podejmuje decyzję osobno dla każdego pakietu na podstawie własnej tablicy i polityki. Trasa z A do B może więc przebiegać przez inne routery niż trasa powrotna z B do A. Nazywa się to routingiem asymetrycznym. To samo w sobie nie jest błędem, ale zapory stanowe, NAT, filtrowanie źródeł lub niesymetryczne ścieżki operatora mogą wymagać, aby ruch powrotny był osiągalny i zgodny z regułami. „Połączenie zapasowe” istnieje dopiero wtedy, gdy jest alternatywna trasa i mechanizm, który może ją wybrać po awarii; sam drugi kabel nie gwarantuje przełączenia.
 
-### 8.4. Technologie operatorskie: MPLS oraz VPLS <a id="sec-8-4"></a>
+### Technologie operatorskie: MPLS oraz VPLS <a id="sec-8-4"></a>
 
-#### 8.4.1. MPLS (Multiprotocol Label Switching) <a id="sec-8-4-1"></a>
+#### MPLS (Multiprotocol Label Switching) <a id="sec-8-4-1"></a>
 
 **MPLS** dodaje do pakietu etykietę, na podstawie której routery w domenie operatora przekazują ruch wzdłuż skonfigurowanej lub sygnalizowanej ścieżki. Typowy wpis stosu etykiet ma 32 bity: 20 bitów etykiety, 3 bity klasy ruchu, 1 bit dna stosu i 8 bitów TTL. Na brzegu sieci operatora etykieta może zostać nałożona (**push**), w rdzeniu zamieniona (**swap**), a na wyjściu zdjęta (**pop**). MPLS nie jest samo w sobie protokołem routingu klienta ani synonimem VPN.
 
-#### 8.4.2. VPLS (Virtual Private LAN Service) <a id="sec-8-4-2"></a>
+#### VPLS (Virtual Private LAN Service) <a id="sec-8-4-2"></a>
 
 **VPLS** jest usługą L2 VPN, która może połączyć oddziały klienta w emulowaną sieć Ethernet przez sieć operatora. W podstawowym modelu VPLS routery PE operatora tworzą pseudowire i uczą się adresów MAC klienta. Klient może zachować wspólny segment L2 pomiędzy lokalizacjami, dlatego mechanizmy takie jak rozgłoszenia Ethernet mogą przechodzić przez usługę. To nie oznacza, że każdy tunel MPLS automatycznie jest VPLS ani że operator zawsze przenosi pojedynczy VLAN bez dodatkowej konfiguracji.
 
-#### 8.4.3. EVPN (Ethernet VPN) <a id="sec-8-4-3"></a>
+#### EVPN (Ethernet VPN) <a id="sec-8-4-3"></a>
 
 **EVPN** jest płaszczyzną sterowania do ogłaszania osiągalności Ethernet. Może działać nad MPLS lub VXLAN; nie jest nazwą jednego konkretnego transportu ani synonimem VPLS.
 
-#### 8.4.4. VXLAN (Virtual Extensible LAN) <a id="sec-8-4-4"></a>
+#### VXLAN (Virtual Extensible LAN) <a id="sec-8-4-4"></a>
 
-**VXLAN** przenosi ramki warstwy 2 jako enkapsulowany ruch UDP przez sieć IP. 24-bitowy identyfikator VNI pozwala utworzyć około 16,7 miliona segmentów logicznych. Więcej o warstwach fizycznej i nakładkowej w topologii centrum danych opisano w [sekcji o praktyce operatorskiej](#114-praktyka-eksploatacji-sieci-produkcyjnych-okna-serwisowe-i-noc-wykład).
+**VXLAN** przenosi ramki warstwy 2 jako enkapsulowany ruch UDP przez sieć IP. 24-bitowy identyfikator VNI pozwala utworzyć około 16,7 miliona segmentów logicznych. Więcej o warstwach fizycznej i nakładkowej w topologii centrum danych opisano w [sekcji o praktyce operatorskiej](#sec-11-4).
 
-| Pojęcie | Co zapewnia | Czego samo nie zapewnia |
-|---|---|---|
-| MPLS | Przekazywanie ruchu według etykiet wewnątrz domeny operatora; może być podstawą różnych usług. | Nie tworzy automatycznie wspólnej domeny Ethernet ani bezpośredniej sesji OSPF CE–CE. |
-| VPLS | Emuluje usługę Ethernet L2 pomiędzy lokalizacjami; umożliwia przenoszenie ramek klienta przez pseudowire. | Nie gwarantuje właściwej adresacji, MTU ani poprawnej konfiguracji STP/OSPF po stronie klienta. |
-| EVPN | Płaszczyzna sterowania do ogłaszania osiągalności Ethernet; może działać nad MPLS lub VXLAN. | Nie należy traktować go jako jednego konkretnego transportu ani jako nazwy innej dla VPLS. |
+| Pojęcie | Co zapewnia                                                                                               | Czego samo nie zapewnia                                                                         |
+| ------- | --------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| MPLS    | Przekazywanie ruchu według etykiet wewnątrz domeny operatora; może być podstawą różnych usług.            | Nie tworzy automatycznie wspólnej domeny Ethernet ani bezpośredniej sesji OSPF CE–CE.           |
+| VPLS    | Emuluje usługę Ethernet L2 pomiędzy lokalizacjami; umożliwia przenoszenie ramek klienta przez pseudowire. | Nie gwarantuje właściwej adresacji, MTU ani poprawnej konfiguracji STP/OSPF po stronie klienta. |
+| EVPN    | Płaszczyzna sterowania do ogłaszania osiągalności Ethernet; może działać nad MPLS lub VXLAN.              | Nie należy traktować go jako jednego konkretnego transportu ani jako nazwy innej dla VPLS.      |
 
 **MTU ma znaczenie w usługach MPLS/VPLS.** Każda etykieta i dodatkowy nagłówek zużywają miejsce w ramce transportowej. Operator musi zapewnić wystarczające MTU dla maksymalnej ramki klienta wraz z narzutem usługi. Jeśli nie, część dużych ramek lub pakietów może być odrzucana. Przy OSPF uruchomionym między routerami klienta przez VPLS trzeba dodatkowo uzgodnić MTU IP prezentowane interfejsom oraz ustawienia OSPF; dostęp do wspólnego L2 nie usuwa pozostałych wymagań sąsiedztwa.
 
@@ -1884,23 +1844,23 @@ Odpowiedź: Tak, jeśli RT1 i RT3 oraz RT3 i RT5 tworzą wymagane przyległości
 
 Odpowiedź: LOCAL_PREF wyraża preferencję wyjścia z jednego AS; wyższa wartość jest preferowana i atrybut służy polityce wewnętrznej. MED jest wskazówką dla sąsiedniego AS dotyczącą punktu wejścia; niższa wartość jest zwykle preferowana, ale porównanie i wynik zależą od polityki oraz implementacji.
 
-## 9. Warstwa transportowa: protokoły TCP i UDP oraz fragmentacja IP <a id="sec-9"></a>
+## Warstwa transportowa: protokoły TCP i UDP oraz fragmentacja IP <a id="sec-9"></a>
 
-### 9.1. Porównanie protokołów TCP i UDP <a id="sec-9-1"></a>
+### Porównanie protokołów TCP i UDP <a id="sec-9-1"></a>
 
 Zadaniem warstwy transportowej (L4) jest zapewnienie logicznej komunikacji pomiędzy konkretnymi procesami (aplikacjami) uruchomionymi na hostach końcowych. Adresacja w tej warstwie odbywa się za pomocą 16-bitowych numerów portów (zakres 0–65535).
 
-| **Cecha / Parametr**                | **TCP (Transmission Control Protocol – RFC 9293)**                                                     | **UDP (User Datagram Protocol – RFC 768)**                                                                |
-|-------------------------------------|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| **Numer protokołu IP**              | 6                                                                                                      | 17                                                                                                        |
-| **Charakter połączenia**            | Połączeniowy (wymaga nawiązania sesji przed wysłaniem danych i jej formalnego zamknięcia).             | Bezpołączeniowy (wysyła datagramy natychmiast bez wcześniejszego uzgadniania sesji).                      |
-| **Obsługa utraty danych**            | Potwierdzenia (ACK) i retransmisje pomagają wykrywać i odzyskiwać utracone segmenty podczas działającego połączenia; awaria lub zerwanie sesji może zakończyć się błędem aplikacji. | UDP nie retransmituje datagramów w samym protokole; może to robić warstwa aplikacji. |
-| **Kolejność danych**                | Dane przekazywane aplikacji są uporządkowane według numerów sekwencyjnych. | UDP nie zapewnia kolejności ani ochrony przed duplikatami. |
-| **Kontrola przepływu i przeciążeń** | TCP ma kontrolę przepływu i przeciążenia. | UDP nie ma tych mechanizmów w samym protokole; aplikacja lub protokół nad nim może je wdrażać (np. QUIC). |
-| **Rozmiar nagłówka**                | Minimum 20 bajtów (do 60 B z opcjami).                                                                 | Stały: dokładnie 8 bajtów (port źródłowy, docelowy, długość, suma kontrolna).                             |
-| **Typowe zastosowania**             | WWW (HTTP/1.1, HTTP/2), poczta (SMTP, IMAP, POP3), SSH, FTP, transfer plików, bazy danych.             | DNS (zapytania), DHCP, strumieniowanie wideo/audio (VoIP, RTP), gry sieciowe online, SNMP, QUIC (HTTP/3). |
+| **Cecha / Parametr**                | **TCP (Transmission Control Protocol – RFC 9293)**                                                                                                                                  | **UDP (User Datagram Protocol – RFC 768)**                                                                |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Numer protokołu IP**              | 6                                                                                                                                                                                   | 17                                                                                                        |
+| **Charakter połączenia**            | Połączeniowy (wymaga nawiązania sesji przed wysłaniem danych i jej formalnego zamknięcia).                                                                                          | Bezpołączeniowy (wysyła datagramy natychmiast bez wcześniejszego uzgadniania sesji).                      |
+| **Obsługa utraty danych**           | Potwierdzenia (ACK) i retransmisje pomagają wykrywać i odzyskiwać utracone segmenty podczas działającego połączenia; awaria lub zerwanie sesji może zakończyć się błędem aplikacji. | UDP nie retransmituje datagramów w samym protokole; może to robić warstwa aplikacji.                      |
+| **Kolejność danych**                | Dane przekazywane aplikacji są uporządkowane według numerów sekwencyjnych.                                                                                                          | UDP nie zapewnia kolejności ani ochrony przed duplikatami.                                                |
+| **Kontrola przepływu i przeciążeń** | TCP ma kontrolę przepływu i przeciążenia.                                                                                                                                           | UDP nie ma tych mechanizmów w samym protokole; aplikacja lub protokół nad nim może je wdrażać (np. QUIC). |
+| **Rozmiar nagłówka**                | Minimum 20 bajtów (do 60 B z opcjami).                                                                                                                                              | Stały: dokładnie 8 bajtów (port źródłowy, docelowy, długość, suma kontrolna).                             |
+| **Typowe zastosowania**             | WWW (HTTP/1.1, HTTP/2), poczta (SMTP, IMAP, POP3), SSH, FTP, transfer plików, bazy danych.                                                                                          | DNS (zapytania), DHCP, strumieniowanie wideo/audio (VoIP, RTP), gry sieciowe online, SNMP, QUIC (HTTP/3). |
 
-#### 9.1.1. Segment TCP wewnątrz pakietu IP <a id="sec-9-1-1"></a>
+#### Segment TCP wewnątrz pakietu IP <a id="sec-9-1-1"></a>
 
 W warstwie transportowej jednostką TCP jest **segment**: nagłówek TCP wraz z fragmentem strumienia danych. Całość jest przenoszona w **pakiecie IP**. Diagram przedstawia pola nagłówka w grupach, nie ich dokładne położenie bit po bicie.
 
@@ -1940,9 +1900,9 @@ W warstwie transportowej jednostką TCP jest **segment**: nagłówek TCP wraz z 
 </svg>
 </div>
 
-Numer sekwencyjny i potwierdzenia TCP pomagają odtworzyć uporządkowany strumień bajtów; **TCP nie zachowuje granic komunikatów aplikacji**. Flagi `SYN`, `ACK`, `FIN` i `RST` opisano przy [zestawianiu i zamykaniu połączenia TCP](#92-mechanizm-działania-tcp-3-way-handshake-flagi-i-potwierdzenia-ack), a numery portów — w [tabeli usług](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład).
+Numer sekwencyjny i potwierdzenia TCP pomagają odtworzyć uporządkowany strumień bajtów; **TCP nie zachowuje granic komunikatów aplikacji**. Flagi `SYN`, `ACK`, `FIN` i `RST` opisano przy [zestawianiu i zamykaniu połączenia TCP](#sec-9-2), a numery portów — w [tabeli usług](#sec-9-3).
 
-#### 9.1.2. Datagram UDP wewnątrz pakietu IP <a id="sec-9-1-2"></a>
+#### Datagram UDP wewnątrz pakietu IP <a id="sec-9-1-2"></a>
 
 UDP przenosi **datagram**: stały ośmiobajtowy nagłówek i dane aplikacji. Datagram UDP jest ładunkiem pakietu IP; porty wskazują procesy po obu stronach, a pole Length obejmuje nagłówek UDP i dane.
 
@@ -1972,17 +1932,15 @@ UDP przenosi **datagram**: stały ośmiobajtowy nagłówek i dane aplikacji. Dat
 </svg>
 </div>
 
-UDP nie zapewnia w samym protokole retransmisji ani uporządkowania datagramów; aplikacja może zbudować te funkcje osobno. Suma kontrolna UDP jest wymagana w IPv6 (z wyjątkami dla szczególnych tuneli), a w IPv4 może być pominięta. Działanie UDP dobrze porównać z [TCP](#911-segment-tcp-wewnątrz-pakietu-ip) i z [portami DNS oraz DHCP](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład).
+UDP nie zapewnia w samym protokole retransmisji ani uporządkowania datagramów; aplikacja może zbudować te funkcje osobno. Suma kontrolna UDP jest wymagana w IPv6 (z wyjątkami dla szczególnych tuneli), a w IPv4 może być pominięta. Działanie UDP dobrze porównać z [TCP](#sec-9-1-1) i z [portami DNS oraz DHCP](#sec-9-3).
 
-### 9.2. Mechanizm działania TCP: 3-Way Handshake, flagi i potwierdzenia ACK <a id="sec-9-2"></a>
+### Mechanizm działania TCP: 3-Way Handshake, flagi i potwierdzenia ACK <a id="sec-9-2"></a>
 
 Każdy bajt danych przesyłany w połączeniu TCP jest numerowany. W nagłówku TCP znajdują się dwa kluczowe pola 32-bitowe: Sequence Number (SEQ – numer sekwencyjny pierwszego bajtu danych w bieżącym segmencie) oraz Acknowledgment Number (ACK – numer kolejnego bajtu, którego odbiorca oczekuje; jest to potwierdzenie kumulatywne oznaczające, że wszystkie bajty aż do ACK−1 zostały poprawnie odebrane) \[Wykład\].
 
 - **Najważniejsze flagi sterujące w nagłówku TCP:** SYN (Synchronize – synchronizacja numerów sekwencyjnych przy otwieraniu połączenia), ACK (Acknowledgment – pole potwierdzenia jest ważne), FIN (Finish – poprawne zakończenie wysyłania danych), RST (Reset – natychmiastowe, awaryjne zerwanie połączenia), PSH (Push – wskazówka dotycząca przekazywania danych do aplikacji; nie definiuje granic komunikatów i nie gwarantuje natychmiastowego odczytu), URG (Urgent – dane priorytetowe).
 
 **Odczyt flag TCP w Wiresharku:** po rozwinięciu nagłówka TCP można sprawdzić, które flagi ustawiono w danym segmencie. Filtry wyświetlania pozwalają zawęzić listę, np. `tcp.flags.syn == 1` pokazuje segmenty z SYN, `tcp.flags.ack == 1` z ACK, a `tcp.flags.reset == 1` z RST. Przykład `tcp.flags.syn == 1 && tcp.flags.ack == 0` wybiera żądania SYN bez potwierdzenia SYN/ACK. Filtr wyświetlania działa na już zarejestrowanym przechwyceniu; nie należy mylić go z filtrem przechwytywania, który ogranicza pakiety zapisywane podczas rejestracji.
-
-
 
 **Diagram 9.2-A — Trójfazowe zestawienie połączenia TCP.** <a id="fig-diagram-9-2-a-tr-jfazowe-zestawienie-po-czenia-tcp"></a>
 
@@ -2000,9 +1958,7 @@ sequenceDiagram
   C-->>S: ACK · zamknięcie połączenia
 ```
 
-
-
-### 9.3. Zakresy portów i zestawienie portów znanych usług \[Wykład\] <a id="sec-9-3"></a>
+### Zakresy portów i zestawienie portów znanych usług \[Wykład\] <a id="sec-9-3"></a>
 
 > [!IMPORTANT]
 > **MATERIAŁ DO SAMODZIELNEGO PRZYGOTOWANIA** — w transkrypcji pierwszego wykładu prowadzący pytał o porty usług i prosił, by przygotować je na kolejne zajęcia. Szczególnie zwrócił uwagę na FTP; poniższa tabela podaje standardowe porty, ale port usługi może być zmieniony w konfiguracji.
@@ -2010,9 +1966,9 @@ sequenceDiagram
 Zgodnie z wytycznymi IANA (RFC 6335) przestrzeń 16-bitowych numerów portów dzieli się na trzy zakresy: Porty dobrze znane (Well-Known Ports: 0–1023 – przydzielane usługom systemowym przez IANA), Porty zarejestrowane (Registered Ports: 1024–49151) oraz Porty dynamiczne/efemeryczne (Dynamic/Private Ports: 49152–65535 – używane tymczasowo po stronie klienta).
 
 | **Numer portu** | **Protokół L4** | **Usługa / Protokół aplikacji** | **Opis i uwagi egzaminacyjne \[Wykład\]**                                                                                                          |
-|-----------------|-----------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| --------------- | --------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **20 / 21**     | TCP             | FTP (File Transfer Protocol)    | Port 21: kanał sterujący (komendy); Port 20: kanał transmisji danych (w trybie aktywnym). Nieszyfrowany.                                           |
-| **22**          | TCP             | SSH; SFTP/SCP                   | Zdalna powłoka i transfer plików przez SSH. SFTP i SCP nie są odmianami FTP.                                                                |
+| **22**          | TCP             | SSH; SFTP/SCP                   | Zdalna powłoka i transfer plików przez SSH. SFTP i SCP nie są odmianami FTP.                                                                       |
 | **23**          | TCP             | Telnet                          | Zdalny dostęp terminalowy bez szyfrowania (cały ruch, w tym hasła, idzie otwartym tekstem).                                                        |
 | **25**          | TCP             | SMTP                            | Wysyłanie i przekazywanie poczty elektronicznej pomiędzy serwerami pocztowymi (MTA).                                                               |
 | **53**          | UDP oraz TCP    | DNS (Domain Name System)        | UDP/53: standardowe zapytania o nazwy domenowe; TCP/53: transfery stref (AXFR/IXFR) oraz duże odpowiedzi (powyżej limitu UDP / DNSSEC) \[Wykład\]. |
@@ -2025,10 +1981,10 @@ Zgodnie z wytycznymi IANA (RFC 6335) przestrzeń 16-bitowych numerów portów dz
 | **179**         | TCP             | BGP                             | Wymiana tablic routingu między systemami autonomicznymi.                                                                                           |
 | **443**         | TCP oraz UDP    | HTTPS (HTTP over TLS / QUIC)    | TCP/443: HTTP/1.1 i HTTP/2 szyfrowane TLS; UDP/443: protokół QUIC / HTTP/3.                                                                        |
 | **445**         | TCP             | SMB / CIFS                      | Współdzielenie plików i drukarek w sieciach Windows / Samba w Linux.                                                                               |
-| **853**         | TCP             | DoT (DNS over TLS)              | DNS przez TLS; standardowy port DoT to TCP/853. |
-| **853**         | UDP             | DoQ (DNS over QUIC)             | DNS przez QUIC; standardowy port DoQ to UDP/853. |
+| **853**         | TCP             | DoT (DNS over TLS)              | DNS przez TLS; standardowy port DoT to TCP/853.                                                                                                    |
+| **853**         | UDP             | DoQ (DNS over QUIC)             | DNS przez QUIC; standardowy port DoQ to UDP/853.                                                                                                   |
 
-### 9.4. Fragmentacja pakietów IP (IPv4 a IPv6) <a id="sec-9-4"></a>
+### Fragmentacja pakietów IP (IPv4 a IPv6) <a id="sec-9-4"></a>
 
 [Uzupełnienie techniczne] Fragmentacja IP to proces dzielenia pakietu na mniejsze części (fragmenty), gdy jego rozmiar przekracza ograniczenie MTU na trasie.
 
@@ -2052,11 +2008,11 @@ Odpowiedź: Nie. UDP nie potwierdza ani nie retransmituje utraconych datagramów
 
 Odpowiedź: Router nie fragmentuje go. Wysyła ICMPv6 Packet Too Big, a nadawca powinien zmniejszyć rozmiar pakietu zgodnie z Path MTU Discovery; zablokowanie tych komunikatów może powodować trudne do wykrycia problemy.
 
-## 10. Warstwa aplikacji, system nazw domenowych (DNS) i protokół HTTP <a id="sec-10"></a>
+## Warstwa aplikacji, system nazw domenowych (DNS) i protokół HTTP <a id="sec-10"></a>
 
-### 10.1. System nazw domenowych DNS (Domain Name System) <a id="sec-10-1"></a>
+### System nazw domenowych DNS (Domain Name System) <a id="sec-10-1"></a>
 
-Hasło: [DNS](#1314-dns). Konfigurację serwera BIND opisuje [następna podsekcja](#1011-bind-nasłuch-na-interfejsie-zapytania-i-rekurencja); port 53 zestawiono w [tabeli usług](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład).
+Hasło: [DNS](#term-dns). Konfigurację serwera BIND opisuje [następna podsekcja](#sec-10-1-1); port 53 zestawiono w [tabeli usług](#sec-9-3).
 
 DNS (RFC 1034, RFC 1035) to hierarchiczna, rozproszona baza danych tłumacząca czytelne dla człowieka nazwy domenowe (FQDN – Fully Qualified Domain Name, np. www.uniwersytetradom.pl.) na adresy IPv4/IPv6 oraz przechowująca inne rekordy konfiguracyjne.
 
@@ -2065,7 +2021,7 @@ DNS (RFC 1034, RFC 1035) to hierarchiczna, rozproszona baza danych tłumacząca 
 - **Rozwiązywanie nazw (rekurencyjne i iteracyjne):** Komputer klienta wysyła zapytanie rekurencyjne do lokalnego serwera DNS (Recursive Resolver, np. u operatora ISP lub 1.1.1.1 / 8.8.8.8). Jeśli resolver nie ma odpowiedzi w pamięci podręcznej (Cache, kontrolowanej przez parametr TTL rekordu), odpytuje iteracyjnie kolejne serwery: serwer Root zwraca referral do serwerów TLD (np. `.pl`), serwer TLD wskazuje serwery autorytatywne domeny, a jeden z nich zwraca żądany rekord.
 
 | **Typ rekordu DNS** | **Pełna nazwa**       | **Przeznaczenie i przykład**                                                                                                                                                           |
-|---------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **A**               | Address (IPv4)        | Odwzorowuje nazwę domenową na 32-bitowy adres IPv4 (np. serwer.firma.pl -\> 192.0.2.10).                                                                                               |
 | **AAAA**            | Quad-A Address (IPv6) | Odwzorowuje nazwę domenową na 128-bitowy adres IPv6 (np. serwer.firma.pl -\> 2001:db8::10).                                                                                            |
 | **CNAME**           | Canonical Name        | Alias wskazujący na inną nazwę kanoniczną (np. www.firma.pl -\> serwer.firma.pl).                                                                                                      |
@@ -2074,8 +2030,6 @@ DNS (RFC 1034, RFC 1035) to hierarchiczna, rozproszona baza danych tłumacząca 
 | **PTR**             | Pointer               | Odwzorowanie odwrotne (Reverse DNS) – tłumaczy adres IP na nazwę domenową w strefach in-addr.arpa (IPv4) oraz ip6.arpa (IPv6).                                                         |
 | **SOA**             | Start of Authority    | Rekord początkowy strefy zawierający podstawowy serwer NS, kontakt do administratora, numer seryjny strefy (Serial – 32-bitowa liczba, standardowo RRRRMMDDnn) oraz czasy odświeżania. |
 | **TXT**             | Text Record           | Dowolny tekst wykorzystywany m.in. do weryfikacji własności domeny oraz zabezpieczeń poczty e-mail (SPF, DKIM, DMARC).                                                                 |
-
-
 
 **Diagram 10.1-A — Rekurencyjne rozwiązywanie nazwy DNS.** <a id="fig-diagram-10-1-a-rekurencyjne-rozwi-zywanie-nazwy-dns"></a>
 
@@ -2096,16 +2050,16 @@ sequenceDiagram
   R-->>U: Odpowiedź (z cache na czas TTL)
 ```
 
-#### 10.1.1. BIND: nasłuch na interfejsie, zapytania i rekurencja <a id="sec-10-1-1"></a>
+#### BIND: nasłuch na interfejsie, zapytania i rekurencja <a id="sec-10-1-1"></a>
 
-**BIND** (*Berkeley Internet Name Domain*) to popularna implementacja serwera DNS; proces serwera nazywa się zwykle `named`. Poprawny ping do maszyny nie potwierdza, że DNS odpowiada z sieci: proces może nasłuchiwać tylko na `127.0.0.1`, zapora może blokować port 53, a reguły serwera mogą odmawiać zapytań lub rekurencji. DNS używa UDP/53; pełna implementacja DNS musi obsługiwać także TCP/53, np. dla większych odpowiedzi ([RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html)). Porównaj [porty usług](#93-zakresy-portów-i-zestawienie-portów-znanych-usług-wykład) i [diagnostykę warstwową](#121-metodyka-diagnostyki-od-l1-do-l7).
+**BIND** (*Berkeley Internet Name Domain*) to popularna implementacja serwera DNS; proces serwera nazywa się zwykle `named`. Poprawny ping do maszyny nie potwierdza, że DNS odpowiada z sieci: proces może nasłuchiwać tylko na `127.0.0.1`, zapora może blokować port 53, a reguły serwera mogą odmawiać zapytań lub rekurencji. DNS używa UDP/53; pełna implementacja DNS musi obsługiwać także TCP/53, np. dla większych odpowiedzi ([RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html)). Porównaj [porty usług](#sec-9-3) i [diagnostykę warstwową](#sec-12-1).
 
-| Ustawienie / stan | Co kontroluje | Jak interpretować |
-|---|---|---|
-| `listen-on` | Adresy IPv4 interfejsów, na których `named` przyjmuje zapytania. | `127.0.0.1` oznacza dostęp lokalny; `192.168.0.2` wiąże usługę z tym adresem; `any` oznacza wszystkie interfejsy IPv4; domyślne zachowanie zależy od konfiguracji i pakietu. |
-| `allow-query` | Klientów, którzy mogą wysłać zapytanie do serwera. | Nie włącza nasłuchu na interfejsie; ogranicza dostęp na poziomie konfiguracji BIND. |
-| `recursion` | Czy serwer rozwiązuje zapytania rekurencyjnie dla klientów, odpytując dalsze serwery. | Dla resolvera sieci lokalnej zwykle `yes`; dla serwera autorytatywnego, który nie świadczy rekurencji, `no`. |
-| `allow-recursion` i `allow-query-cache` | Kto może korzystać z rekurencji i pamięci podręcznej. | Ogranicz do zaufanej sieci lub hostów; otwarty resolver może zostać wykorzystany do odbitego i wzmacnianego ataku DDoS. |
+| Ustawienie / stan                       | Co kontroluje                                                                         | Jak interpretować                                                                                                                                                            |
+| --------------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `listen-on`                             | Adresy IPv4 interfejsów, na których `named` przyjmuje zapytania.                      | `127.0.0.1` oznacza dostęp lokalny; `192.168.0.2` wiąże usługę z tym adresem; `any` oznacza wszystkie interfejsy IPv4; domyślne zachowanie zależy od konfiguracji i pakietu. |
+| `allow-query`                           | Klientów, którzy mogą wysłać zapytanie do serwera.                                    | Nie włącza nasłuchu na interfejsie; ogranicza dostęp na poziomie konfiguracji BIND.                                                                                          |
+| `recursion`                             | Czy serwer rozwiązuje zapytania rekurencyjnie dla klientów, odpytując dalsze serwery. | Dla resolvera sieci lokalnej zwykle `yes`; dla serwera autorytatywnego, który nie świadczy rekurencji, `no`.                                                                 |
+| `allow-recursion` i `allow-query-cache` | Kto może korzystać z rekurencji i pamięci podręcznej.                                 | Ogranicz do zaufanej sieci lub hostów; otwarty resolver może zostać wykorzystany do odbitego i wzmacnianego ataku DDoS.                                                      |
 
 Poniższy **przykład laboratoryjny** zakłada serwer `192.168.0.2/24` i zaufanych klientów z `192.168.0.0/24`. Ścieżka pliku zależy od dystrybucji; na Debianie/Ubuntu często zmienia się `/etc/bind/named.conf.options`, a na systemach z rodziny RHEL konfiguracja zwykle znajduje się w `/etc/named.conf`.
 
@@ -2130,7 +2084,7 @@ Przydatna kolejność sprawdzeń:
 
 Nie każdy serwer DNS jest resolverem dla użytkowników. **Serwer autorytatywny** odpowiada za dane swojej strefy; **resolver rekurencyjny** wykonuje wyszukiwanie w imieniu klienta i może używać cache. Ustaw rekurencję tylko dla przewidzianych klientów. Otwarty resolver UDP może odbijać zapytania ze sfałszowanym adresem źródłowym i wysyłać większe odpowiedzi do ofiary; ograniczanie dostępu do rekursji opisuje [RFC 5358](https://www.rfc-editor.org/rfc/rfc5358.html), a składnię opcji dokumentacja [BIND 9](https://bind9.readthedocs.io/en/stable/reference.html).
 
-### 10.2. Przebieg połączenia HTTP/HTTPS krok po kroku \[Wykład\] <a id="sec-10-2"></a>
+### Przebieg połączenia HTTP/HTTPS krok po kroku \[Wykład\] <a id="sec-10-2"></a>
 
 Gdy użytkownik wpisuje w przeglądarce adres strony internetowej (np. https://example.com), w stosie sieciowym zachodzi ściśle uporządkowana sekwencja zdarzeń obejmująca wszystkie warstwy:
 
@@ -2162,11 +2116,11 @@ Odpowiedź: Resolver przyjmuje zapytanie klienta, sprawdza cache i w razie potrz
 
 Odpowiedź: HTTPS to HTTP przenoszony przez zabezpieczony kanał TLS, który zapewnia poufność i uwierzytelnienie serwera, a w określonych konfiguracjach także klienta. Sam HTTP nie szyfruje treści.
 
-## 11. Bezpieczeństwo sieciowe, NAT, Firewalle oraz praktyka inżynierska (NOC) <a id="sec-11"></a>
+## Bezpieczeństwo sieciowe, NAT, Firewalle oraz praktyka inżynierska (NOC) <a id="sec-11"></a>
 
-### 11.1. Translacja adresów sieciowych NAT / PAT \[Tablica / notatki\] <a id="sec-11-1"></a>
+### Translacja adresów sieciowych NAT / PAT \[Tablica / notatki\] <a id="sec-11-1"></a>
 
-Hasła: [NAT](#1325-nat), [PAT](#1326-pat).
+Hasła: [NAT](#term-nat), [PAT](#term-pat).
 
 NAT (Network Address Translation, RFC 3022) to mechanizm modyfikacji adresów IP (oraz numerów portów) w nagłówkach pakietów przechodzących przez router lub zaporę sieciową. Częstym zastosowaniem jest współdzielenie publicznych adresów IPv4 przez hosty sieci prywatnej. NAT jest translacją, a nie zamiennikiem zapory ani samodzielną gwarancją bezpieczeństwa.
 
@@ -2188,7 +2142,7 @@ iptables -t nat -A POSTROUTING -s 192.168.100.0/26 -o eth0 -j MASQUERADE
 
 > **Uwaga do przykładu z tablicy:** reguła używa źródła `192.168.100.0/26`, podczas gdy na schemacie topologii H1/H4 zapisano z maską `/24`. Nie wiadomo, czy to dwa niezależne przykłady, czy niespójność notatki; nie należy przenosić maski z tej reguły na hosty.
 
-### 11.2. Zapory sieciowe (Firewalle) i listy kontroli dostępu (ACL) <a id="sec-11-2"></a>
+### Zapory sieciowe (Firewalle) i listy kontroli dostępu (ACL) <a id="sec-11-2"></a>
 
 - **Listy kontroli dostępu ACL (Access Control Lists):** Uporządkowane zestawy reguł filtrujących ruch na interfejsach routerów i przełączników (na podstawie adresów źródłowych/docelowych IP, protokołów i portów). Reguły ACL przetwarzane są sekwencyjnie od góry do dołu do momentu pierwszego dopasowania (First Match), a na samym końcu każdej listy ACL znajduje się niejawna reguła blokująca cały pozostały ruch (Implicit Deny Any). Do definiowania podsieci w ACL używa się masek odwrotnych (Wildcard).
 
@@ -2196,7 +2150,7 @@ iptables -t nat -A POSTROUTING -s 192.168.100.0/26 -o eth0 -j MASQUERADE
 
 - **NGFW oraz WAF \[Wykład\]:** NGFW (Next-Generation Firewall) łączy zaporę stanową z głęboką inspekcją pakietów w warstwie aplikacji (DPI), identyfikacją użytkowników, systemem IPS (Intrusion Prevention System) oraz filtrowaniem treści. WAF (Web Application Firewall) to wyspecjalizowana zapora chroniąca aplikacje HTTP/HTTPS przed atakami na warstwę aplikacji (np. SQL Injection, Cross-Site Scripting – XSS, CSRF).
 
-### 11.3. Bezpieczeństwo w warstwie 2: IEEE 802.1X oraz MACsec (802.1AE) \[Wykład\] <a id="sec-11-3"></a>
+### Bezpieczeństwo w warstwie 2: IEEE 802.1X oraz MACsec (802.1AE) \[Wykład\] <a id="sec-11-3"></a>
 
 Standardowe szyfrowanie TLS lub IPsec zabezpiecza komunikację na wyższych warstwach, pozostawiając lokalne ramki warstwy 2 (oraz protokoły takie jak ARP, DHCP, STP czy LLDP) poza ochroną end-to-end. W infrastrukturze szkieletowej, centrach danych i sieciach korporacyjnych stosuje się parę komplementarnych standardów IEEE:
 
@@ -2206,7 +2160,7 @@ Standardowe szyfrowanie TLS lub IPsec zabezpiecza komunikację na wyższych wars
 
 **IPsec a MACsec:** IPsec (*Internet Protocol Security*) chroni pakiety IP na warstwie 3, np. między hostami lub bramami VPN; w trybie tunelowym może przenosić chroniony pakiet IP wewnątrz nowego pakietu. IPsec może obejmować wiele przeskoków między punktami końcowymi, natomiast MACsec chroni ramki Ethernet na konkretnym łączu i jest zwykle kończony na bezpośrednio połączonych urządzeniach \[RFC 4301\].
 
-### 11.4. Praktyka eksploatacji sieci produkcyjnych: Okna serwisowe i NOC \[Wykład\] <a id="sec-11-4"></a>
+### Praktyka eksploatacji sieci produkcyjnych: Okna serwisowe i NOC \[Wykład\] <a id="sec-11-4"></a>
 
 W środowiskach produkcyjnych (np. zakłady przemysłowe pracujące w trybie 24/7, operatorzy telekomunikacyjni, banki) każda ingerencja w konfigurację lub okablowanie wiąże się z ryzykiem przestoju i strat finansowych:
 
@@ -2238,11 +2192,11 @@ Odpowiedź: MASQUERADE wykonuje translację źródłowego adresu w odpowiednim �
 
 Odpowiedź: 802.1X kontroluje, czy urządzenie może uzyskać dostęp do portu sieciowego. MACsec chroni ramki Ethernet na łączu przez uwierzytelnianie i szyfrowanie zgodnie z obsługiwanym profilem.
 
-## 12. Diagnostyka warstwowa sieci (metodyka L1 → L7) \[Wykład\] <a id="sec-12"></a>
+## Diagnostyka warstwowa sieci (metodyka L1 → L7) \[Wykład\] <a id="sec-12"></a>
 
 Jedną z najważniejszych zasad przekazanych na wykładach jest prowadzenie diagnostyki sieciowej od najniższej warstwy modelu ISO/OSI ku górze: L1 → L2 → L3 → L4 → L5/L6 → L7. Rozpoczynanie diagnozy od polecenia ping (L3) lub badania aplikacji (L7) jest błędem metodycznym – jak wykazał prowadzący na przykładzie laboratorium z dwiema maszynami wirtualnymi VirtualBox oraz awarii klastra FortiGate, „wszystko może się pingować, a usługa i tak nie działa” (np. z powodu błędnego przypisania drugiego adresu IP na tym samym hoście lub problemu w L2) \[Wykład\].
 
-### 12.1. Metodyka diagnostyki od L1 do L7 <a id="sec-12-1"></a>
+### Metodyka diagnostyki od L1 do L7 <a id="sec-12-1"></a>
 
 <table>
 <colgroup>
@@ -2319,8 +2273,6 @@ curl -v http://...</td>
 </tbody>
 </table>
 
-
-
 **Diagram 12.1-A — Metodyczna diagnostyka od warstwy fizycznej do aplikacji.** <a id="fig-diagram-12-1-a-metodyczna-diagnostyka-od-warstwy-fizycznej-do-aplikacji"></a>
 
 ```mermaid
@@ -2338,12 +2290,14 @@ flowchart TD
   F -. problem .-> X
 ```
 
-### 12.2. Pytanie z wykładu: adresacja IP jest poprawna, ale ping nie działa — co sprawdzić? <a id="sec-12-2"></a>
+### Pytanie z wykładu: adresacja IP jest poprawna, ale ping nie działa — co sprawdzić? <a id="sec-12-2"></a>
 
 Jeśli warstwy fizyczna i łącza działają, a adresy IP oraz maski są poprawne, sprawdź kolejno:
 
 1. **Filtrowanie ICMP.** Zapora na hoście wysyłającym, docelowym albo po drodze może blokować żądanie `ICMP Echo Request` lub odpowiedź `ICMP Echo Reply`. Sprawdź reguły zapory, np. `iptables`/`ufw` w Linuksie lub zapory systemu Windows.
+
 2. **Trasę powrotną.** Host docelowy może otrzymać żądanie, ale nie mieć bramy domyślnej albo trasy do hosta źródłowego. Przy routingu asymetrycznym odpowiedź może wracać inną drogą i zostać zablokowana.
+
 3. **Konflikt adresów lub wpis ARP.** Sprawdź, czy adres IP nie jest używany przez inne urządzenie i czy tablica sąsiadów wskazuje właściwy adres MAC. W Linuksie pomogą `ip neigh`, `arping` oraz przechwycenie ruchu:
 
    ```bash
@@ -2353,9 +2307,10 @@ Jeśli warstwy fizyczna i łącza działają, a adresy IP oraz maski są poprawn
    ```
 
    Zastąp `eth0` nazwą właściwego interfejsu. `arping` i filtr `arp` w `tcpdump` sprawdzają ruch ARP; filtr `icmp` pozwala zobaczyć żądania i odpowiedzi ping.
+
 4. **Połączenie maszyn wirtualnych.** W VirtualBox sprawdź, czy obie maszyny są podłączone do tej samej sieci wewnętrznej i czy jej nazwa jest identyczna. W trybie NAT maszyny mogą być od siebie odizolowane; do komunikacji VM–VM użyj odpowiedniej wspólnej sieci, np. NAT Network.
 
-### 12.3. Laboratorium sieciowe w Linuxie: plan pracy i testy usług <a id="sec-12-3"></a>
+### Laboratorium sieciowe w Linuxie: plan pracy i testy usług <a id="sec-12-3"></a>
 
 Sylabus przewiduje pracę w Linuxie z adresacją, filtrowaniem pakietów, DNS, serwerami WWW Apache2/Nginx, współdzieleniem zasobów i szyfrowaną administracją zdalną. Poniższy plan łączy te zadania z narzędziami diagnostycznymi opisanymi wyżej. Dokładne nazwy interfejsów, pakietów i usług zależą od dystrybucji oraz konfiguracji laboratorium.
 
@@ -2398,179 +2353,179 @@ Odpowiedź: Ping może dotrzeć do adresu IP niezależnie od tego, czy nazwa roz
 
 Odpowiedź: Najpierw sprawdź adresy i trasy (`ip addr`, `ip route`, `ip neigh`) oraz osiągalność kolejnych przeskoków. Potem sprawdź, czy proces nasłuchuje (`ss -lntup`) i czy zapora dopuszcza połączenie. Na końcu przetestuj żądanie aplikacyjne i przechwyć ruch, jeśli przyczyna nadal niejasna.
 
-## 13. Słownik najważniejszych pojęć, skrótów i protokołów <a id="sec-13"></a>
+## Słownik najważniejszych pojęć, skrótów i protokołów <a id="sec-13"></a>
 
 Każde hasło ma własną podsekcję. Krótka definicja prowadzi do rozdziału, w którym temat jest omówiony szerzej. Najważniejsze skróty z OSPF, BGP i IPv6 mają dodatkowe podsekcje w rozdziale 8 lub 6.
 
-### 13.1. ACL <a id="term-access-control-list"></a> <a id="sec-13-1"></a>
+### ACL <a id="term-access-control-list"></a> <a id="sec-13-1"></a>
 
-**Access Control List.** Lista reguł filtrujących pakiety lub prefiksy tras według warunków takich jak adres, protokół i port. Szczegóły: [ACL i filtry tras BGP](#8366-acl-i-filtry-tras) oraz [firewall](#112-zapory-sieciowe-firewalle-i-listy-kontroli-dostępu-acl).
+**Access Control List.** Lista reguł filtrujących pakiety lub prefiksy tras według warunków takich jak adres, protokół i port. Szczegóły: [ACL i filtry tras BGP](#sec-8-3-6-6) oraz [firewall](#sec-11-2).
 
-### 13.2. ARP <a id="term-arp"></a> <a id="sec-13-2"></a>
+### ARP <a id="term-arp"></a> <a id="sec-13-2"></a>
 
-**Address Resolution Protocol.** Protokół IPv4, który w lokalnym segmencie pomaga ustalić adres MAC odpowiadający adresowi IPv4. [Więcej o ARP i NDP](#44-protokół-arp-address-resolution-protocol-oraz-ndp).
+**Address Resolution Protocol.** Protokół IPv4, który w lokalnym segmencie pomaga ustalić adres MAC odpowiadający adresowi IPv4. [Więcej o ARP i NDP](#sec-4-4).
 
-### 13.3. AS <a id="term-as"></a> <a id="sec-13-3"></a>
+### AS <a id="term-as"></a> <a id="sec-13-3"></a>
 
-**Autonomous System.** Zbiór sieci IP zarządzanych według wspólnej polityki routingu. [Więcej](#8351-system-autonomiczny-as).
+**Autonomous System.** Zbiór sieci IP zarządzanych według wspólnej polityki routingu. [Więcej](#sec-8-3-5-1).
 
-### 13.4. ASN <a id="term-asn"></a> <a id="sec-13-4"></a>
+### ASN <a id="term-asn"></a> <a id="sec-13-4"></a>
 
-**Autonomous System Number.** Numer identyfikujący system autonomiczny w BGP; może być publiczny albo prywatny. [Więcej](#8352-numer-systemu-autonomicznego-asn).
+**Autonomous System Number.** Numer identyfikujący system autonomiczny w BGP; może być publiczny albo prywatny. [Więcej](#sec-8-3-5-2).
 
-### 13.5. BGP <a id="term-bgp"></a> <a id="sec-13-5"></a>
+### BGP <a id="term-bgp"></a> <a id="sec-13-5"></a>
 
-**Border Gateway Protocol.** Protokół routingu między systemami autonomicznymi oparty na ścieżce i politykach; standardowo używa TCP/179. [Więcej](#835-bgp-systemy-autonomiczne-sąsiedzi-i-asn).
+**Border Gateway Protocol.** Protokół routingu między systemami autonomicznymi oparty na ścieżce i politykach; standardowo używa TCP/179. [Więcej](#sec-8-3-5).
 
-### 13.6. BPDU <a id="term-bpdu"></a> <a id="sec-13-6"></a>
+### BPDU <a id="term-bpdu"></a> <a id="sec-13-6"></a>
 
-**Bridge Protocol Data Unit.** Ramka kontrolna używana przez STP i pokrewne protokoły do wymiany informacji o topologii L2. [Więcej o STP](#55-pętle-w-warstwie-2-i-protokoły-z-rodziny-stp-spanning-tree-protocol).
+**Bridge Protocol Data Unit.** Ramka kontrolna używana przez STP i pokrewne protokoły do wymiany informacji o topologii L2. [Więcej o STP](#sec-5-5).
 
-### 13.7. CAM <a id="term-cam"></a> <a id="sec-13-7"></a>
+### CAM <a id="term-cam"></a> <a id="sec-13-7"></a>
 
-**Content Addressable Memory.** Rodzaj pamięci używanej w przełącznikach do szybkiego wyszukiwania wpisów; potocznie nazwą CAM określa się też tablicę MAC. [FDB](#138-fdb) opisuje same wpisy i ich znaczenie.
+**Content Addressable Memory.** Rodzaj pamięci używanej w przełącznikach do szybkiego wyszukiwania wpisów; potocznie nazwą CAM określa się też tablicę MAC. [FDB](#term-fdb) opisuje same wpisy i ich znaczenie.
 
-### 13.8. FDB <a id="term-fdb"></a> <a id="sec-13-8"></a>
+### FDB <a id="term-fdb"></a> <a id="sec-13-8"></a>
 
-**Forwarding Database.** Tablica przełącznika wiążąca adres MAC i VLAN z portem wyjściowym. [Więcej o uczeniu i przekazywaniu ramek](#51-zasada-działania-przełącznika-switcha-i-tablica-adresów-mac).
+**Forwarding Database.** Tablica przełącznika wiążąca adres MAC i VLAN z portem wyjściowym. [Więcej o uczeniu i przekazywaniu ramek](#sec-5-1).
 
-### 13.9. CIDR <a id="term-cidr"></a> <a id="sec-13-9"></a>
+### CIDR <a id="term-cidr"></a> <a id="sec-13-9"></a>
 
-**Classless Inter-Domain Routing.** Bezklasowy zapis prefiksu sieci, np. `/24`, określający liczbę bitów części sieciowej adresu. [Więcej](#63-cidr-formaty-zapisu-maski-podsieci-oraz-obliczanie-adresów).
+**Classless Inter-Domain Routing.** Bezklasowy zapis prefiksu sieci, np. `/24`, określający liczbę bitów części sieciowej adresu. [Więcej](#sec-6-3).
 
-### 13.10. CRC <a id="term-crc"></a> <a id="sec-13-10"></a>
+### CRC <a id="term-crc"></a> <a id="sec-13-10"></a>
 
-**Cyclic Redundancy Check.** Algorytm wykrywania błędów używany m.in. do obliczenia kontrolnej wartości FCS ramki Ethernet. [FCS i ramka](#411-ramka-ethernet-ii-bez-znacznika-vlan).
+**Cyclic Redundancy Check.** Algorytm wykrywania błędów używany m.in. do obliczenia kontrolnej wartości FCS ramki Ethernet. [FCS i ramka](#sec-4-1-1).
 
-### 13.11. FCS <a id="term-fcs"></a> <a id="sec-13-11"></a>
+### FCS <a id="term-fcs"></a> <a id="sec-13-11"></a>
 
-**Frame Check Sequence.** Pole kontrolne na końcu ramki Ethernet, zawierające wynik CRC do wykrywania przekłamań transmisji. [Więcej](#411-ramka-ethernet-ii-bez-znacznika-vlan).
+**Frame Check Sequence.** Pole kontrolne na końcu ramki Ethernet, zawierające wynik CRC do wykrywania przekłamań transmisji. [Więcej](#sec-4-1-1).
 
-### 13.12. CSMA/CD <a id="term-csmacd"></a> <a id="sec-13-12"></a>
+### CSMA/CD <a id="term-csmacd"></a> <a id="sec-13-12"></a>
 
-**Carrier Sense Multiple Access with Collision Detection.** Historyczna metoda współdzielenia medium Ethernet z wykrywaniem kolizji; nie jest normalnym mechanizmem nowoczesnych łączy full-duplex. [Więcej](#52-domeny-kolizyjne-i-domeny-rozgłoszeniowe).
+**Carrier Sense Multiple Access with Collision Detection.** Historyczna metoda współdzielenia medium Ethernet z wykrywaniem kolizji; nie jest normalnym mechanizmem nowoczesnych łączy full-duplex. [Więcej](#sec-5-2).
 
-### 13.13. DHCP <a id="term-dhcp"></a> <a id="sec-13-13"></a>
+### DHCP <a id="term-dhcp"></a> <a id="sec-13-13"></a>
 
-**Dynamic Host Configuration Protocol.** Protokół automatycznego przydzielania konfiguracji IP, maski, bramy i serwerów DNS. [Więcej o DHCP i SLAAC](#73-protokół-dhcp-dynamic-host-configuration-protocol-i-slaac).
+**Dynamic Host Configuration Protocol.** Protokół automatycznego przydzielania konfiguracji IP, maski, bramy i serwerów DNS. [Więcej o DHCP i SLAAC](#sec-7-3).
 
-### 13.14. DNS <a id="term-dns"></a> <a id="sec-13-14"></a>
+### DNS <a id="term-dns"></a> <a id="sec-13-14"></a>
 
-**Domain Name System.** Hierarchiczny system nazw przechowujący m.in. rekordy adresów, serwerów pocztowych i delegacji. [Więcej](#101-system-nazw-domenowych-dns-domain-name-system).
+**Domain Name System.** Hierarchiczny system nazw przechowujący m.in. rekordy adresów, serwerów pocztowych i delegacji. [Więcej](#sec-10-1).
 
-### 13.15. EtherType <a id="term-ethertype"></a> <a id="sec-13-15"></a>
+### EtherType <a id="term-ethertype"></a> <a id="sec-13-15"></a>
 
-**Ethernet Type Field.** Dwubajtowe pole ramki Ethernet II identyfikujące protokół przenoszony w polu danych, np. IPv4 `0x0800`, ARP `0x0806` lub IPv6 `0x86DD`. [Więcej oraz TPID](#413-ethertype-i-tpid).
+**Ethernet Type Field.** Dwubajtowe pole ramki Ethernet II identyfikujące protokół przenoszony w polu danych, np. IPv4 `0x0800`, ARP `0x0806` lub IPv6 `0x86DD`. [Więcej oraz TPID](#sec-4-1-3).
 
-### 13.16. FIB <a id="term-fib"></a> <a id="sec-13-16"></a>
+### FIB <a id="term-fib"></a> <a id="sec-13-16"></a>
 
-**Forwarding Information Base.** Tablica używana przy przekazywaniu pakietów, zwykle tworzona na podstawie wybranych tras z RIB. [Więcej o tablicy routingu](#82-tablica-routingu-trasy-connected-statyczne-i-dynamiczne-oraz-ad).
+**Forwarding Information Base.** Tablica używana przy przekazywaniu pakietów, zwykle tworzona na podstawie wybranych tras z RIB. [Więcej o tablicy routingu](#sec-8-2).
 
-### 13.17. ICMP <a id="term-icmp"></a> <a id="sec-13-17"></a>
+### ICMP <a id="term-icmp"></a> <a id="sec-13-17"></a>
 
-**Internet Control Message Protocol.** Protokół komunikatów diagnostycznych i błędów IP; korzystają z niego m.in. ping i część odmian traceroute. [Więcej](#71-protokół-icmp-internet-control-message-protocol).
+**Internet Control Message Protocol.** Protokół komunikatów diagnostycznych i błędów IP; korzystają z niego m.in. ping i część odmian traceroute. [Więcej](#sec-7-1).
 
-### 13.18. IGMP <a id="term-igmp"></a> <a id="sec-13-18"></a>
+### IGMP <a id="term-igmp"></a> <a id="sec-13-18"></a>
 
-**Internet Group Management Protocol.** Protokół IPv4 używany do sygnalizowania członkostwa hosta w grupie multicastowej. [Więcej](#72-protokół-igmp-internet-group-management-protocol).
+**Internet Group Management Protocol.** Protokół IPv4 używany do sygnalizowania członkostwa hosta w grupie multicastowej. [Więcej](#sec-7-2).
 
-### 13.19. IPsec <a id="term-ipsec"></a> <a id="sec-13-19"></a>
+### IPsec <a id="term-ipsec"></a> <a id="sec-13-19"></a>
 
-**Internet Protocol Security.** Zestaw mechanizmów ochrony pakietów IP, używany m.in. w VPN host–host i brama–brama. [Porównanie z MACsec](#113-bezpieczeństwo-w-warstwie-2-ieee-8021x-oraz-macsec-8021ae-wykład).
+**Internet Protocol Security.** Zestaw mechanizmów ochrony pakietów IP, używany m.in. w VPN host–host i brama–brama. [Porównanie z MACsec](#sec-11-3).
 
-### 13.20. MAC <a id="term-mac"></a> <a id="sec-13-20"></a>
+### MAC <a id="term-mac"></a> <a id="sec-13-20"></a>
 
-**Media Access Control.** Adres warstwy łącza, zwykle 48-bitowy EUI-48 w Ethernet; może być globalnie lub lokalnie administrowany. [Więcej](#43-adres-fizyczny-mac-media-access-control).
+**Media Access Control.** Adres warstwy łącza, zwykle 48-bitowy EUI-48 w Ethernet; może być globalnie lub lokalnie administrowany. [Więcej](#sec-4-3).
 
-### 13.21. MACsec <a id="term-macsec"></a> <a id="sec-13-21"></a>
+### MACsec <a id="term-macsec"></a> <a id="sec-13-21"></a>
 
-**Media Access Control Security.** Standard ochrony ramek Ethernet na łączu warstwy 2; zakres szyfrowania zależy od konfiguracji. [Porównanie z IPsec](#113-bezpieczeństwo-w-warstwie-2-ieee-8021x-oraz-macsec-8021ae-wykład).
+**Media Access Control Security.** Standard ochrony ramek Ethernet na łączu warstwy 2; zakres szyfrowania zależy od konfiguracji. [Porównanie z IPsec](#sec-11-3).
 
-### 13.22. MPLS <a id="term-mpls"></a> <a id="sec-13-22"></a>
+### MPLS <a id="term-mpls"></a> <a id="sec-13-22"></a>
 
-**Multiprotocol Label Switching.** Technika przekazywania ruchu w domenie operatora na podstawie etykiet. [Więcej](#841-mpls-multiprotocol-label-switching).
+**Multiprotocol Label Switching.** Technika przekazywania ruchu w domenie operatora na podstawie etykiet. [Więcej](#sec-8-4-1).
 
-### 13.23. MSS <a id="term-mss"></a> <a id="sec-13-23"></a>
+### MSS <a id="term-mss"></a> <a id="sec-13-23"></a>
 
-**Maximum Segment Size.** Maksymalny rozmiar danych TCP w segmencie, bez nagłówków IP i TCP. [Więcej o narzucie](#33-enkapsulacja-i-dekapsulacja-danych) i [TCP](#911-segment-tcp-wewnątrz-pakietu-ip).
+**Maximum Segment Size.** Maksymalny rozmiar danych TCP w segmencie, bez nagłówków IP i TCP. [Więcej o narzucie](#sec-3-3) i [TCP](#sec-9-1-1).
 
-### 13.24. MTU <a id="term-mtu"></a> <a id="sec-13-24"></a>
+### MTU <a id="term-mtu"></a> <a id="sec-13-24"></a>
 
-**Maximum Transmission Unit.** Maksymalny rozmiar pakietu warstwy sieciowej, który łącze może przenieść w jednej ramce bez fragmentacji. [Więcej](#42-mtu-i-ramki-jumbo-jumbo-frames).
+**Maximum Transmission Unit.** Maksymalny rozmiar pakietu warstwy sieciowej, który łącze może przenieść w jednej ramce bez fragmentacji. [Więcej](#sec-4-2).
 
-### 13.25. NAT <a id="term-nat"></a> <a id="sec-13-25"></a>
+### NAT <a id="term-nat"></a> <a id="sec-13-25"></a>
 
-**Network Address Translation.** Translacja adresów IP w pakietach przechodzących przez router lub zaporę. [Więcej o NAT i PAT](#111-translacja-adresów-sieciowych-nat-pat-tablica-notatki).
+**Network Address Translation.** Translacja adresów IP w pakietach przechodzących przez router lub zaporę. [Więcej o NAT i PAT](#sec-11-1).
 
-### 13.26. PAT <a id="term-pat"></a> <a id="sec-13-26"></a>
+### PAT <a id="term-pat"></a> <a id="sec-13-26"></a>
 
-**Port Address Translation.** Odmiana translacji, która rozróżnia wiele połączeń także za pomocą numerów portów transportowych. [Więcej](#111-translacja-adresów-sieciowych-nat-pat-tablica-notatki).
+**Port Address Translation.** Odmiana translacji, która rozróżnia wiele połączeń także za pomocą numerów portów transportowych. [Więcej](#sec-11-1).
 
-### 13.27. NDP <a id="term-ndp"></a> <a id="sec-13-27"></a>
+### NDP <a id="term-ndp"></a> <a id="sec-13-27"></a>
 
-**Neighbor Discovery Protocol.** Mechanizm IPv6 oparty na ICMPv6, obejmujący m.in. ustalanie sąsiadów i wykrywanie routerów; zastępuje część funkcji ARP. [Więcej](#44-protokół-arp-address-resolution-protocol-oraz-ndp).
+**Neighbor Discovery Protocol.** Mechanizm IPv6 oparty na ICMPv6, obejmujący m.in. ustalanie sąsiadów i wykrywanie routerów; zastępuje część funkcji ARP. [Więcej](#sec-4-4).
 
-### 13.28. NGFW <a id="term-ngfw"></a> <a id="sec-13-28"></a>
+### NGFW <a id="term-ngfw"></a> <a id="sec-13-28"></a>
 
-**Next-Generation Firewall.** Klasa zapór łączących filtrowanie stanowe z dodatkowymi funkcjami inspekcji lub ochrony aplikacji; zestaw funkcji zależy od produktu. [Więcej](#112-zapory-sieciowe-firewalle-i-listy-kontroli-dostępu-acl).
+**Next-Generation Firewall.** Klasa zapór łączących filtrowanie stanowe z dodatkowymi funkcjami inspekcji lub ochrony aplikacji; zestaw funkcji zależy od produktu. [Więcej](#sec-11-2).
 
-### 13.29. NOC <a id="term-noc"></a> <a id="sec-13-29"></a>
+### NOC <a id="term-noc"></a> <a id="sec-13-29"></a>
 
-**Network Operations Center.** Zespół lub centrum operacyjne monitorujące i obsługujące sieć. [Więcej o zmianach i pracy operatorskiej](#114-praktyka-eksploatacji-sieci-produkcyjnych-okna-serwisowe-i-noc-wykład).
+**Network Operations Center.** Zespół lub centrum operacyjne monitorujące i obsługujące sieć. [Więcej o zmianach i pracy operatorskiej](#sec-11-4).
 
-### 13.30. OSPF <a id="term-ospf"></a> <a id="sec-13-30"></a>
+### OSPF <a id="term-ospf"></a> <a id="sec-13-30"></a>
 
-**Open Shortest Path First.** Wewnętrzny protokół routingu stanu łącza, który buduje bazę stanu łączy i oblicza trasy algorytmem SPF. [Więcej](#831-ospf-lsdb-lsa-i-obliczanie-tras).
+**Open Shortest Path First.** Wewnętrzny protokół routingu stanu łącza, który buduje bazę stanu łączy i oblicza trasy algorytmem SPF. [Więcej](#sec-8-3-1).
 
-### 13.31. PDU <a id="term-pdu"></a> <a id="sec-13-31"></a>
+### PDU <a id="term-pdu"></a> <a id="sec-13-31"></a>
 
-**Protocol Data Unit.** Jednostka danych obsługiwana przez daną warstwę, np. ramka na L2, pakiet IP na L3, segment TCP lub datagram UDP na L4. [Więcej](#31-model-odniesienia-isoosi-7-warstw).
+**Protocol Data Unit.** Jednostka danych obsługiwana przez daną warstwę, np. ramka na L2, pakiet IP na L3, segment TCP lub datagram UDP na L4. [Więcej](#sec-3-1).
 
-### 13.32. RFC <a id="term-rfc"></a> <a id="sec-13-32"></a>
+### RFC <a id="term-rfc"></a> <a id="sec-13-32"></a>
 
-**Request for Comments.** Seria publikacji technicznych i standardów internetowych. Samo RFC nie zawsze jest standardem; dokument może mieć także status informacyjny. [Więcej](#12-geneza-internetu-arpanet-i-dokumenty-rfc).
+**Request for Comments.** Seria publikacji technicznych i standardów internetowych. Samo RFC nie zawsze jest standardem; dokument może mieć także status informacyjny. [Więcej](#sec-1-2).
 
-### 13.33. RSTP <a id="term-rstp"></a> <a id="sec-13-33"></a>
+### RSTP <a id="term-rstp"></a> <a id="sec-13-33"></a>
 
-**Rapid Spanning Tree Protocol.** Szybszy wariant drzewa rozpinającego ograniczający pętle w sieci przełączanej. [Więcej o rodzinie STP](#55-pętle-w-warstwie-2-i-protokoły-z-rodziny-stp-spanning-tree-protocol).
+**Rapid Spanning Tree Protocol.** Szybszy wariant drzewa rozpinającego ograniczający pętle w sieci przełączanej. [Więcej o rodzinie STP](#sec-5-5).
 
-### 13.34. SFD <a id="term-sfd"></a> <a id="sec-13-34"></a>
+### SFD <a id="term-sfd"></a> <a id="sec-13-34"></a>
 
-**Start Frame Delimiter.** Znacznik wskazujący początek ramki Ethernet po preambule; bajt SFD to `0xD5`. [Więcej](#411-ramka-ethernet-ii-bez-znacznika-vlan).
+**Start Frame Delimiter.** Znacznik wskazujący początek ramki Ethernet po preambule; bajt SFD to `0xD5`. [Więcej](#sec-4-1-1).
 
-### 13.35. STP <a id="term-stp"></a> <a id="sec-13-35"></a>
+### STP <a id="term-stp"></a> <a id="sec-13-35"></a>
 
-**Spanning Tree Protocol.** Rodzina protokołów tworzących logiczną topologię bez pętli w nadmiarowo połączonej sieci L2. [Więcej](#55-pętle-w-warstwie-2-i-protokoły-z-rodziny-stp-spanning-tree-protocol).
+**Spanning Tree Protocol.** Rodzina protokołów tworzących logiczną topologię bez pętli w nadmiarowo połączonej sieci L2. [Więcej](#sec-5-5).
 
-### 13.36. VLAN <a id="term-vlan"></a> <a id="sec-13-36"></a>
+### VLAN <a id="term-vlan"></a> <a id="sec-13-36"></a>
 
-**Virtual Local Area Network.** Logicznie wydzielona domena rozgłoszeniowa warstwy 2, zwykle przenoszona między urządzeniami tagiem IEEE 802.1Q. [Więcej](#54-sieci-wirtualne-vlan-ieee-8021q-wykład-tablica).
+**Virtual Local Area Network.** Logicznie wydzielona domena rozgłoszeniowa warstwy 2, zwykle przenoszona między urządzeniami tagiem IEEE 802.1Q. [Więcej](#sec-5-4).
 
-### 13.37. VPLS <a id="term-vpls"></a> <a id="sec-13-37"></a>
+### VPLS <a id="term-vpls"></a> <a id="sec-13-37"></a>
 
-**Virtual Private LAN Service.** Usługa L2 VPN, która może emulować sieć Ethernet łączącą lokalizacje przez sieć operatora. [Więcej](#842-vpls-virtual-private-lan-service).
+**Virtual Private LAN Service.** Usługa L2 VPN, która może emulować sieć Ethernet łączącą lokalizacje przez sieć operatora. [Więcej](#sec-8-4-2).
 
-### 13.38. VXLAN <a id="term-vxlan"></a> <a id="sec-13-38"></a>
+### VXLAN <a id="term-vxlan"></a> <a id="sec-13-38"></a>
 
-**Virtual Extensible LAN.** Tunelowanie ramek L2 przez sieć IP/UDP z użyciem 24-bitowego identyfikatora VNI. [Więcej](#844-vxlan-virtual-extensible-lan).
+**Virtual Extensible LAN.** Tunelowanie ramek L2 przez sieć IP/UDP z użyciem 24-bitowego identyfikatora VNI. [Więcej](#sec-8-4-4).
 
-### 13.39. WAF <a id="term-waf"></a> <a id="sec-13-39"></a>
+### WAF <a id="term-waf"></a> <a id="sec-13-39"></a>
 
-**Web Application Firewall.** Zapora aplikacyjna przeznaczona do inspekcji i ochrony ruchu WWW, np. HTTP. [Więcej](#112-zapory-sieciowe-firewalle-i-listy-kontroli-dostępu-acl).
+**Web Application Firewall.** Zapora aplikacyjna przeznaczona do inspekcji i ochrony ruchu WWW, np. HTTP. [Więcej](#sec-11-2).
 
-### 13.40. Unicast <a id="term-unicast"></a> <a id="sec-13-40"></a>
+### Unicast <a id="term-unicast"></a> <a id="sec-13-40"></a>
 
-**Unicast.** Sposób adresowania jeden-do-jednego. [Więcej o unicast IPv4](#621-unicast-ipv4).
+**Unicast.** Sposób adresowania jeden-do-jednego. [Więcej o unicast IPv4](#sec-6-2-1).
 
-### 13.41. Broadcast <a id="term-broadcast"></a> <a id="sec-13-41"></a>
+### Broadcast <a id="term-broadcast"></a> <a id="sec-13-41"></a>
 
-**Broadcast.** Wysłanie komunikatu do hostów w lokalnej domenie rozgłoszeniowej; routery nie przekazują ograniczonego broadcastu IPv4. [Więcej](#622-broadcast-ipv4).
+**Broadcast.** Wysłanie komunikatu do hostów w lokalnej domenie rozgłoszeniowej; routery nie przekazują ograniczonego broadcastu IPv4. [Więcej](#sec-6-2-2).
 
-### 13.42. Multicast <a id="term-multicast"></a> <a id="sec-13-42"></a>
+### Multicast <a id="term-multicast"></a> <a id="sec-13-42"></a>
 
-**Multicast.** Dostarczanie ruchu do odbiorców należących do wybranej grupy, a nie do wszystkich hostów. [Więcej](#623-multicast-ip).
+**Multicast.** Dostarczanie ruchu do odbiorców należących do wybranej grupy, a nie do wszystkich hostów. [Więcej](#sec-6-2-3).
 
-## 14. Najważniejsze informacje i zagadnienia do powtórki <a id="sec-14"></a>
+## Najważniejsze informacje i zagadnienia do powtórki <a id="sec-14"></a>
 
 Poniższy zestaw syntetyzuje zagadnienia wymienione w sylabusie oraz powracające w dostępnych notatkach i transkrypcjach. Pomaga w powtórce, ale nie jest gwarantowaną listą pytań egzaminacyjnych:
 
@@ -2581,8 +2536,6 @@ Poniższe podrozdziały rozwijają zagadnienia oznaczone w materiałach jako wym
 #### Warstwa fizyczna, logiczne interfejsy i VLAN
 
 **Interfejs fizyczny** to port urządzenia i jego medium, np. port Ethernet oraz kabel światłowodowy. **Interfejs logiczny** może być podinterfejsem VLAN, SVI/IRB, interfejsem tunelowym albo logicznym punktem końcowym usługi. Jeden port fizyczny może przenosić wiele odseparowanych logicznych sieci. Stan „link up” potwierdza warstwę fizyczną, ale nie dowodzi poprawnej konfiguracji VLAN-u, adresacji IP, routingu ani sąsiedztwa.
-
-
 
 **Diagram 14-A — Od portu access przez trunk do bram VLAN.** <a id="fig-diagram-14-a-od-portu-access-przez-trunk-do-bram-vlan"></a>
 
@@ -2596,20 +2549,18 @@ flowchart LR
 
 Port access przypisuje urządzenie końcowe do jednego VLAN-u. Trunk przenosi wiele VLAN-ów, zwykle oznaczając ramki tagiem 802.1Q. QinQ (802.1ad/provider bridging) dodaje zewnętrzny tag operatora do ramki z tagiem klienta, aby wiele sieci klienta przewieźć przez sieć dostawcy. Dodatkowe tagi zwiększają rozmiar ramki; wszystkie porty i urządzenia na ścieżce muszą obsługiwać wymagane MTU. Dwie różne podsieci IP nie komunikują się przez sam switch L2: potrzebują bramy L3 i jawnej polityki routingu/filtracji.
 
-| Pojęcie | Co opisuje | Czego samo nie gwarantuje |
-|---|---|---|
-| Link up | Nośną i warstwę fizyczną | Zgodności VLAN, IP ani działania usługi |
-| VLAN | Oddzielną domenę rozgłoszeniową L2 | Izolacji routowanej, jeśli istnieje dozwolona brama między VLAN-ami |
-| Trunk | Przenoszenie wielu VLAN-ów przez łącze | Że po obu stronach dozwolono te same VLAN-y |
-| QinQ | Zagnieżdżone tagi klienta i operatora | Nieograniczonego MTU; tagi dodają narzut |
+| Pojęcie | Co opisuje                             | Czego samo nie gwarantuje                                           |
+| ------- | -------------------------------------- | ------------------------------------------------------------------- |
+| Link up | Nośną i warstwę fizyczną               | Zgodności VLAN, IP ani działania usługi                             |
+| VLAN    | Oddzielną domenę rozgłoszeniową L2     | Izolacji routowanej, jeśli istnieje dozwolona brama między VLAN-ami |
+| Trunk   | Przenoszenie wielu VLAN-ów przez łącze | Że po obu stronach dozwolono te same VLAN-y                         |
+| QinQ    | Zagnieżdżone tagi klienta i operatora  | Nieograniczonego MTU; tagi dodają narzut                            |
 
 #### Jak router wybiera trasę: prefiks, metryka, AD i zbieżność
 
 Router najpierw wybiera **najbardziej szczegółową pasującą trasę** (Longest Prefix Match). Dopiero przy równoważnych trasach do tego samego prefiksu porównuje preferencję źródła i metrykę zgodnie z implementacją. Metryka porównuje kandydatów wewnątrz danego protokołu, np. koszt OSPF. Administrative Distance (AD) jest umowną preferencją źródła trasy w danym systemie operacyjnym routera; nie jest częścią protokołu IP ani wspólną miarą porównywaną między różnymi producentami. Konkretne wartości AD są zależne od platformy.
 
 **Zbieżność (convergence)** to czas i proces, w którym routery po zmianie topologii aktualizują informacje i uzgadniają użyteczne trasy. Detekcja awarii, propagacja aktualizacji, obliczenia oraz instalacja wpisów zajmują czas. Krótka zbieżność zmniejsza przerwę, ale agresywne timery mogą powodować fałszywe wykrywanie awarii. Trasa zapasowa pomaga tylko wtedy, gdy jest poprawna, dopuszczona przez politykę i może zostać zainstalowana.
-
-
 
 **Diagram 14-B — Kolejność wyboru i instalacji tras w routerze.** <a id="fig-diagram-14-b-kolejno-wyboru-i-instalacji-tras-w-routerze"></a>
 
@@ -2627,14 +2578,14 @@ flowchart TD
 
 OSPF jest protokołem stanu łącza. Routery w obszarze rozsyłają informacje LSA, budują wspólną bazę stanu łączy (LSDB), a następnie obliczają najkrótsze ścieżki algorytmem SPF. Zwykła droga od sąsiada do pełnej wymiany obejmuje stany Down, Init, 2-Way, ExStart, Exchange, Loading i Full; nie każda para routerów musi przejść do Full (na sieci broadcast routery niebędące DR/BDR mogą pozostać w 2-Way).
 
-| Rola/pojęcie | Znaczenie |
-|---|---|
-| Area 0 | Szkielet OSPF; pozostałe obszary łączy się z nim zgodnie z regułami projektu |
-| ABR | Router brzegowy obszaru, utrzymuje interfejsy w różnych obszarach i wymienia informacje między nimi |
-| ASBR | Router wprowadzający do OSPF trasy zewnętrzne, np. z BGP lub routingu statycznego, przez redystrybucję |
-| DR / BDR | Na sieci wielodostępowej ograniczają liczbę relacji wymiany; BDR przejmuje rolę po awarii DR |
-| Cost | Metryka OSPF; suma kosztów interfejsów na trasie, wyznaczana według konfiguracji/implementacji |
-| Neighbor / adjacency | Sąsiadstwo wykryte przez Hello / pełna synchronizacja LSDB; terminy nie są równoważne |
+| Rola/pojęcie         | Znaczenie                                                                                              |
+| -------------------- | ------------------------------------------------------------------------------------------------------ |
+| Area 0               | Szkielet OSPF; pozostałe obszary łączy się z nim zgodnie z regułami projektu                           |
+| ABR                  | Router brzegowy obszaru, utrzymuje interfejsy w różnych obszarach i wymienia informacje między nimi    |
+| ASBR                 | Router wprowadzający do OSPF trasy zewnętrzne, np. z BGP lub routingu statycznego, przez redystrybucję |
+| DR / BDR             | Na sieci wielodostępowej ograniczają liczbę relacji wymiany; BDR przejmuje rolę po awarii DR           |
+| Cost                 | Metryka OSPF; suma kosztów interfejsów na trasie, wyznaczana według konfiguracji/implementacji         |
+| Neighbor / adjacency | Sąsiadstwo wykryte przez Hello / pełna synchronizacja LSDB; terminy nie są równoważne                  |
 
 OSPFv2 używa IP protocol number 89 (nie portu TCP/UDP) i adresów multicast `224.0.0.5` (AllSPFRouters) oraz `224.0.0.6` (AllDRouters) w typowej sieci IPv4. Parametry Hello/Dead, area ID, typ sieci, uwierzytelnianie i zgodność MTU wpływają na utworzenie sąsiedztwa. `mtu-ignore` w wybranych systemach pomija część kontroli MTU podczas synchronizacji, ale nie naprawia zbyt małego MTU na ścieżce i może ukryć problem, który ujawni się przy przesyłaniu większych pakietów.
 
@@ -2644,20 +2595,18 @@ Przykład z tablicy RT1–RT3–RT5: przez zwykłe łącza routowane RT1 może o
 
 System autonomiczny (AS) to domena routingu zarządzana według wspólnej polityki zewnętrznego routingu; ASN jest jej numerem. **eBGP** łączy różne AS, a **iBGP** rozprowadza trasy BGP wewnątrz jednego AS. Historyczny protokół o nazwie EGP jest czym innym niż współczesna kategoria protokołów między AS. Sesja BGP działa zwykle przez TCP/179. Router ID identyfikuje uczestnika protokołu, a adres sąsiada wskazuje osiągalny endpoint TCP — to odrębne wartości.
 
-| Element | Funkcja | Typowe pułapki |
-|---|---|---|
-| LOCAL_PREF | Wybór wyjścia z własnego AS; wyższa wartość jest zwykle preferowana | Nie jest zwykle wysyłany do sąsiada eBGP |
-| AS_PATH | Historia ASN przechodzących przez ogłoszenie i podstawowy mechanizm wykrywania pętli | Krótsza ścieżka nie zawsze wygrywa z lokalną polityką |
-| MED | Sugestia sąsiedniemu AS, którym wejściem kierować ruch; zwykle niższy jest lepszy | Zakres porównania zależy od konfiguracji |
-| Community | Etykieta do grupowania tras i stosowania polityk | Sama etykieta nie ma skutku, dopóki operator nie przypisze jej znaczenia |
-| ACL / prefix-list / route policy | Filtruje ruch albo ogłoszenia tras (zależnie od typu listy) | ACL pakietów nie należy mylić z filtrem prefiksów BGP |
-| Bogon | Adres/prefiks lub ASN z zakresu specjalnego, nieprzydzielonego bądź niedozwolonego w danej polityce | Lista wymaga aktualizacji i świadomego zakresu |
+| Element                          | Funkcja                                                                                             | Typowe pułapki                                                           |
+| -------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| LOCAL_PREF                       | Wybór wyjścia z własnego AS; wyższa wartość jest zwykle preferowana                                 | Nie jest zwykle wysyłany do sąsiada eBGP                                 |
+| AS_PATH                          | Historia ASN przechodzących przez ogłoszenie i podstawowy mechanizm wykrywania pętli                | Krótsza ścieżka nie zawsze wygrywa z lokalną polityką                    |
+| MED                              | Sugestia sąsiedniemu AS, którym wejściem kierować ruch; zwykle niższy jest lepszy                   | Zakres porównania zależy od konfiguracji                                 |
+| Community                        | Etykieta do grupowania tras i stosowania polityk                                                    | Sama etykieta nie ma skutku, dopóki operator nie przypisze jej znaczenia |
+| ACL / prefix-list / route policy | Filtruje ruch albo ogłoszenia tras (zależnie od typu listy)                                         | ACL pakietów nie należy mylić z filtrem prefiksów BGP                    |
+| Bogon                            | Adres/prefiks lub ASN z zakresu specjalnego, nieprzydzielonego bądź niedozwolonego w danej polityce | Lista wymaga aktualizacji i świadomego zakresu                           |
 
 Każda sesja ma dwa niezależne kierunki kontroli: **IMPORT** decyduje, które otrzymane ogłoszenia zaakceptować, a **EXPORT** — które wysłać sąsiadowi. Bez jawnego eksportu nie wolno zakładać, że trasy będą bezpiecznie rozgłaszane; RFC 8212 określa domyślne zachowanie eBGP bez skonfigurowanej polityki. Limity prefiksów, filtry prefiksów i AS_PATH, kontrola źródła, zgodność z umową i monitorowanie pomagają zapobiegać wyciekom. RFC 9234 definiuje role sąsiedztwa BGP oraz atrybut OTC jako dodatkowe narzędzia ograniczania/wykrywania części wycieków; nie zastępują one kompletnej polityki.
 
 RPKI Origin Validation sprawdza, czy origin ASN i maksymalna długość prefiksu zgadzają się z ROA. Wynik `Valid`, `Invalid` albo `NotFound` dotyczy pochodzenia prefiksu, a nie prawdziwości całej ścieżki AS_PATH. ASPA ma wspierać walidację relacji dostawców i ścieżki; na dzień 12.12.2026 [profil ASPA jest aktywnym Internet-Draftem w ocenie IESG](https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/), nie opublikowanym RFC — status może się zmienić. Nie jest to więc gwarancja prawidłowości całej trasy.
-
-
 
 **Diagram 14-C — Polityka BGP: odbiór, walidacja, wybór i eksport tras.** <a id="fig-diagram-14-c-polityka-bgp-odbi-r-walidacja-wyb-r-i-eksport-tras"></a>
 
@@ -2675,8 +2624,6 @@ flowchart LR
 
 **Tranzyt IP** daje klientowi osiągalność przez sieć operatora do dalszej części Internetu; dostawca zwykle przekazuje pełną tablicę, trasę domyślną albo uzgodniony zestaw tras. **Peering** to wymiana ruchu między sieciami, najczęściej do ich własnych klientów i prefiksów, bez automatycznego zapewnienia globalnej osiągalności. **IXP** (punkt wymiany ruchu) dostarcza wspólną infrastrukturę L2 i często route server, który ułatwia zestawianie wielu sesji. Samo podłączenie do IXP nie daje tranzytu do całego Internetu: potrzebne są sesje/umowy z uczestnikami lub osobny dostawca tranzytu.
 
-
-
 **Diagram 14-D — Relacje tranzytu, peeringu i punktu IXP.** <a id="fig-diagram-14-d-relacje-tranzytu-peeringu-i-punktu-ixp"></a>
 
 ```mermaid
@@ -2690,25 +2637,25 @@ flowchart LR
 
 Koszt usługi nie sprowadza się do „ceny BGP”. Wypowiedzi w `ADD3/srt2/siec5.txt` wymieniają modele opłat za przepustowość/transit, port IXP, transport i dosył (backhaul), kolokację, routery/licencje, przełączniki, energię, chłodzenie, obsługę i redundancję. Kwoty z transkrypcji są zniekształcone lub zależne od czasu, lokalizacji i umowy, więc nie należy traktować ich jako aktualnego cennika.
 
-| Składnik | Co kupuje operator/klient | Pytanie projektowe |
-|---|---|---|
-| Transit / capacity | Dostęp do sieci dostawcy, często rozliczany wg przepustowości/modelu umowy | Czy potrzebny jest full feed, default, czy zestaw ograniczony? |
-| IXP | Port w punkcie wymiany, a czasem dodatkowe opłaty członkowskie | Czy docelowe sieci są obecne i czy zestawimy z nimi sesje? |
-| Transport / backhaul | Łącze do operatora lub IXP | Jaka jest trasa, opóźnienie, przepustowość i niezależność fizyczna? |
-| Kolokacja i sprzęt | Miejsce, zasilanie, routery, optyka, licencje i utrzymanie | Czy urządzenie obsłuży tablicę tras i ruch po awarii? |
-| Redundancja i personel | Drugie niezależne ścieżki, monitoring i obsługa | Czy awarie wspólnego kanału, budynku lub dostawcy są wyeliminowane? |
+| Składnik               | Co kupuje operator/klient                                                  | Pytanie projektowe                                                  |
+| ---------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Transit / capacity     | Dostęp do sieci dostawcy, często rozliczany wg przepustowości/modelu umowy | Czy potrzebny jest full feed, default, czy zestaw ograniczony?      |
+| IXP                    | Port w punkcie wymiany, a czasem dodatkowe opłaty członkowskie             | Czy docelowe sieci są obecne i czy zestawimy z nimi sesje?          |
+| Transport / backhaul   | Łącze do operatora lub IXP                                                 | Jaka jest trasa, opóźnienie, przepustowość i niezależność fizyczna? |
+| Kolokacja i sprzęt     | Miejsce, zasilanie, routery, optyka, licencje i utrzymanie                 | Czy urządzenie obsłuży tablicę tras i ruch po awarii?               |
+| Redundancja i personel | Drugie niezależne ścieżki, monitoring i obsługa                            | Czy awarie wspólnego kanału, budynku lub dostawcy są wyeliminowane? |
 
 #### Weryfikacja schematów `ADD3`: co da się wywnioskować
 
 Rysunek topologii trzeba czytać w warstwach: najpierw fizyczne połączenie, potem segment/VLAN i adresacja IP, następnie osiągalność sąsiadów, sesja BGP, zaakceptowane trasy i na końcu polityka eksportu. Brak danych na wcześniejszym poziomie uniemożliwia pewne wnioskowanie o późniejszym.
 
-| Fragment ze zdjęć | Ocena | Uzasadnienie |
-|---|---|---|
-| AS12–AS13: `1.0.0.1/30` i `1.0.0.2/30` | Matematycznie para hostów jednej podsieci `/30`; nie jest to adresacja prywatna ani dokumentacyjna | Obie końcówki są w `1.0.0.0/30`, ale to przykład nieprzeznaczony do kopiowania do sieci publicznej |
-| AS15–AS16: `2.0.0.1/30` i `2.0.0.2/30` | Matematycznie para hostów jednej podsieci `/30`; ten sam problem z zakresem | Wspólna podsieć nie dowodzi, że sesja BGP została skonfigurowana |
-| Pozostałe linie przez SW | Brak danych do potwierdzenia sesji | Nie podano pełnej adresacji, masek i reguł VLAN; switch L2 nie tworzy automatycznie sąsiedztw BGP |
-| Gałąź `18.0.0.2/29` oraz brama `18.0.0.129/29` | Niespójna dla zwykłej bramy w tej samej podsieci | Pierwszy adres jest w `18.0.0.0/29`, drugi w `18.0.0.128/29` |
-| Węzeł po prawej stronie rysunku | ASN to AS18 | Odczyt potwierdził użytkownik; fotografia nie oddaje czytelnie ręcznego zapisu. Numer ASN i prefiks 18.x są odrębne. |
+| Fragment ze zdjęć                              | Ocena                                                                                              | Uzasadnienie                                                                                                         |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| AS12–AS13: `1.0.0.1/30` i `1.0.0.2/30`         | Matematycznie para hostów jednej podsieci `/30`; nie jest to adresacja prywatna ani dokumentacyjna | Obie końcówki są w `1.0.0.0/30`, ale to przykład nieprzeznaczony do kopiowania do sieci publicznej                   |
+| AS15–AS16: `2.0.0.1/30` i `2.0.0.2/30`         | Matematycznie para hostów jednej podsieci `/30`; ten sam problem z zakresem                        | Wspólna podsieć nie dowodzi, że sesja BGP została skonfigurowana                                                     |
+| Pozostałe linie przez SW                       | Brak danych do potwierdzenia sesji                                                                 | Nie podano pełnej adresacji, masek i reguł VLAN; switch L2 nie tworzy automatycznie sąsiedztw BGP                    |
+| Gałąź `18.0.0.2/29` oraz brama `18.0.0.129/29` | Niespójna dla zwykłej bramy w tej samej podsieci                                                   | Pierwszy adres jest w `18.0.0.0/29`, drugi w `18.0.0.128/29`                                                         |
+| Węzeł po prawej stronie rysunku                | ASN to AS18                                                                                        | Odczyt potwierdził użytkownik; fotografia nie oddaje czytelnie ręcznego zapisu. Numer ASN i prefiks 18.x są odrębne. |
 
 Poprawne sprawdzenie `/30`: maska to `255.255.255.252`, bloki mają po cztery adresy; w `1.0.0.0/30` adresem sieci jest `.0`, hostami `.1–.2`, a broadcastem `.3`. Poprawne sprawdzenie `/29`: maska `255.255.255.248`, osiem adresów na blok. W `18.0.0.0/29` hosty to `.1–.6`, zaś `18.0.0.128/29` ma hosty `.129–.134`. Te rachunki opisują matematykę adresacji, nie uprawnienie do użycia lub publicznego ogłaszania danego prefiksu.
 
@@ -2719,7 +2666,6 @@ IPv6 nie oznacza wyłącznie adresów globalnie routowalnych: GUA zwykle mieszcz
 DNS rozdziela nazwę od adresu: klient pyta resolver, który może odpowiedzieć z cache albo wykonać rekurencję. Port 53 może używać UDP (typowe zapytania) i TCP (m.in. duże odpowiedzi oraz transfery stref); DoT używa domyślnie TCP/853, DoQ UDP/853. W BIND `listen-on` ogranicza lokalne interfejsy nasłuchu, natomiast uprawnienie do rekurencji i zapytań kontrolują odrębne ustawienia — nasłuch na interfejsie nie jest równoznaczny z otwartym resolverem dla wszystkich.
 
 Gdy adresacja wydaje się poprawna, diagnozuj od najbliższego elementu: link i VLAN → ARP/NDP i brama → tablica routingu obu stron → zapora/ACL/NAT → ścieżka powrotna → ICMP i aplikacja. Ping może być blokowany mimo działającej usługi, dlatego testuj także TCP do właściwego portu, rozwiązywanie DNS i trasę (`traceroute`/`tracepath`). Dla NAT sprawdź osobno regułę translacji i regułę zezwalającą na forwarding; są to różne funkcje.
-
 
 - **1. Wymień wszystkie 7 warstw modelu ISO/OSI od dołu do góry wraz z jednostkami PDU:** L1 Fizyczna (bity) -\> L2 Łącza danych (ramka) -\> L3 Sieciowa (pakiet) -\> L4 Transportowa (segment TCP / datagram UDP) -\> L5 Sesji (dane) -\> L6 Prezentacji (dane) -\> L7 Aplikacji (dane).
 
@@ -2741,7 +2687,7 @@ Gdy adresacja wydaje się poprawna, diagnozuj od najbliższego elementu: link i 
 
 - **10. Czym różni się MACsec od IPsec?** MACsec (IEEE 802.1AE) chroni komunikację Ethernet na łączu hop-by-hop i — zależnie od konfiguracji — zapewnia poufność oraz integralność ramek. IPsec zabezpiecza pakiety IP na warstwie 3, np. między hostami lub bramami VPN.
 
-## 15. Pytania powracające, przewidywanie kolejnych zajęć i temat dodatkowy <a id="sec-15"></a>
+## Pytania powracające, przewidywanie kolejnych zajęć i temat dodatkowy <a id="sec-15"></a>
 
 Poniższy zestaw powstał z porównania transkrypcji wykładów 1–5, wariantów z laptopa i telefonu oraz aktualnego podręcznika. Wiele plików `.srt` i `.txt` jest różnymi eksportami tych samych nagrań albo powtórzonymi rozpoznaniami; dlatego powtórzenia liczę **tematycznie**, a nie jako surowe wystąpienia słów. Rozpoznawanie mowy myli nazwy protokołów i liczby, więc odpowiedzi podają sens zagadnienia, a nie niepewny cytat.
 
@@ -2749,24 +2695,24 @@ Poniższy zestaw powstał z porównania transkrypcji wykładów 1–5, wariantó
 
 Pytania są uporządkowane według tego, jak często wracały jako sprawdzenie wcześniejszego materiału lub były podstawą dalszego wywodu. To jakościowa ocena po połączeniu duplikatów, nie statystyka automatycznego rozpoznawania.
 
-| Pytanie | Odpowiedź do powiedzenia własnymi słowami |
-|---|---|
-| **Czym różni się hub od switcha?** | Hub działa w warstwie fizycznej i powiela sygnał na pozostałe porty. Switch uczy się źródłowych adresów MAC w FDB i przekazuje znany unicast do właściwego portu; nieznany unicast i broadcast zalewa w obrębie danego VLAN-u. Switch nie staje się przez to dosłownie hubem. [Rozdz. 5.1](#51-zasada-działania-przełącznika-switcha-i-tablica-adresów-mac) |
-| **Czy dwa hosty mogą się komunikować bez routera?** | Jeśli mają zgodny prefiks i są w tej samej domenie L2, host rozwiązuje adres drugiego urządzenia do MAC przez ARP (IPv4) lub NDP (IPv6) i wysyła ramkę bezpośrednio. Gdy cel jest poza lokalną podsiecią, wysyła pakiet do bramy; potrzebne są trasy także w kierunku powrotnym. [ARP/NDP](#44-protokół-arp-address-resolution-protocol-oraz-ndp), [routing](#82-tablica-routingu-trasy-connected-statyczne-i-dynamiczne-oraz-ad) |
-| **Co daje VLAN i jak połączyć dwa VLAN-y?** | VLAN tworzy osobną domenę rozgłoszeniową L2. Port access przypisuje zwykle urządzenie końcowe do jednego VLAN-u, a trunk może przenosić wiele VLAN-ów. Komunikację między VLAN-ami wykonuje router lub przełącznik L3; w typowym projekcie każdemu VLAN-owi przypisuje się własną, niepokrywającą się podsieć. [Rozdz. 5.4](#54-sieci-wirtualne-vlan-ieee-8021q-wykład-tablica), [inter-VLAN](#81-komunikacja-między-vlan-ami-inter-vlan-routing-wykład-tablica) |
-| **Jak obliczyć sieć z adresu i maski?** | Dla `10.10.10.77/27` maska to `255.255.255.224`; operacja IP AND maska daje `10.10.10.64`. Blok ma 32 adresy: sieć `.64`, hosty `.65–.94`, broadcast `.95`. [CIDR i metoda obliczeń](#63-cidr-formaty-zapisu-maski-podsieci-oraz-obliczanie-adresów), [Diagram 6.3-A](#fig-diagram-6-3-a-podzia-puli-24-na-coraz-mniejsze-prefiksy-cidr) |
-| **Czym CIDR różni się od adresowania klasowego?** | Klasy A/B/C miały historyczne granice `/8`, `/16`, `/24`. CIDR pozwala wybrać dowolną długość prefiksu, np. `/27`, dopasować rozmiar do potrzeb i agregować tylko właściwie wyrównane bloki. Współczesny routing działa na prefiksach, nie na sztywnych klasach. [Rozdz. 6.3](#63-cidr-formaty-zapisu-maski-podsieci-oraz-obliczanie-adresów) |
-| **Ile adresów mieści IPv6 `/64`?** | Matematycznie `2⁶⁴` kombinacji adresu interfejsu. To nie znaczy, że każdy dostawca przydziela dokładnie `/64` klientowi: delegowany prefiks może obejmować kilka podsieci `/64`. Na przykład z `/56` można utworzyć 256 podsieci `/64`. Hosty nie muszą używać identyfikatora wyprowadzanego z MAC. [IPv6](#65-protokół-ipv6-internet-protocol-version-6) |
-| **Jak opisać trasę statyczną?** | Podaj sieć docelową wraz z prefiksem oraz next hop albo interfejs wyjściowy. Upewnij się, że next hop jest osiągalny i że router po drugiej stronie ma trasę zwrotną. Sama trasa w jednym kierunku nie gwarantuje dwukierunkowej komunikacji. [Rozdz. 8.2](#82-tablica-routingu-trasy-connected-statyczne-i-dynamiczne-oraz-ad) |
-| **Czym różnią się metryka, AD i LPM?** | Metryka porównuje trasy wewnątrz danego protokołu, AD (jeśli platforma go używa) wybiera preferowane źródło trasy do tego samego prefiksu, a LPM wybiera w FIB najdłuższy pasujący prefiks dla adresu konkretnego pakietu. To różne etapy. [Diagram 8.2-A](#fig-diagram-8-2-a-od-kandydat-w-routingu-do-przekazania-pakietu), [Diagram 8.2-B](#fig-diagram-8-2-b-lpm-wybiera-najbardziej-szczeg-ow-pasuj-c-tras) |
-| **Czy RT1 ma bezpośrednią przyległość OSPF z RT5, jeśli trasa biegnie przez RT3?** | Nie przez zwykły routing L3: RT1 może otrzymać trasę przez RT3, ale nie staje się bezpośrednim sąsiadem RT5. Wspólna usługa L2, np. odpowiednio skonfigurowany VPLS, może umożliwić bezpośrednią wymianę Hello, jeśli zgadza się też adresacja, area, timery, uwierzytelnianie i MTU. [Rozdz. 8.3.4](#834-ospf-a-mtu-oraz-przykład-rt1rt3rt5) |
-| **Dlaczego poprawny adres IP nie wystarcza, żeby działał ping albo usługa?** | Sprawdź kolejno: link i VLAN, adres/maskę, ARP/NDP, bramę, trasę w obu kierunkach, ACL/firewall/NAT, a potem ICMP i właściwy port aplikacji. Ping może być blokowany mimo działającej usługi; udany ping nie potwierdza, że DNS ani serwer aplikacyjny odpowiada. [Diagnostyka warstwowa](#121-metodyka-diagnostyki-od-l1-do-l7), [pytanie z wykładu](#122-pytanie-z-wykładu-adresacja-ip-jest-poprawna-ale-ping-nie-działa-co-sprawdzić) |
-| **Kiedy użyć TCP, a kiedy UDP?** | TCP daje uporządkowany strumień bajtów, potwierdzenia i retransmisje. UDP przenosi niezależne datagramy bez zapewniania dostarczenia i kolejności przez sam protokół; aplikacja może potrzebować własnych mechanizmów niezawodności. Sprawdź też port i wymagania konkretnej usługi. [Rozdz. 9.1](#91-porównanie-protokołów-tcp-i-udp) |
-| **Co jest potrzebne, aby BGP zestawił sesję?** | Routery muszą mieć osiągalne endpointy IP; konfiguruje się adres sąsiada i oczekiwany ASN drugiej strony, a następnie uzgadnia sesję przez TCP/179. Po stanie `Established` trzeba jeszcze zweryfikować politykę, otrzymane i zaakceptowane trasy oraz eksport. [BGP w praktyce](#8371-bgp-w-praktyce-operatorskiej-sesja-prefiksy-i-polityka) |
-| **Czym różnią się eBGP i iBGP?** | eBGP wymienia trasy między różnymi AS, iBGP między routerami tego samego AS. Historyczny protokół o nazwie EGP jest czym innym niż eBGP. [Rozdz. 8.3.5](#835-bgp-systemy-autonomiczne-sąsiedzi-i-asn) |
-| **Co robią LOCAL_PREF, AS_PATH i MED?** | LOCAL_PREF ustala preferowane wyjście wewnątrz własnego AS (zwykle wyższa wartość wygrywa); AS_PATH opisuje przejście przez ASN i pomaga wykrywać pętle; MED może sugerować sąsiedniemu AS punkt wejścia (zwykle niższy jest preferowany). Polityka i implementacja wpływają na porównanie. [Atrybuty BGP](#836-atrybuty-bgp-i-polityka-wyboru-tras) |
-| **Czy podłączenie do IXP zapewnia dostęp do całego Internetu?** | Nie. IXP daje wspólną infrastrukturę do peeringu; zasięg zależy od sieci, z którymi zestawiono sesje i uzgodniono wymianę tras. Tranzyt IP od dostawcy zapewnia osiągalność dalej zgodnie z umową. [Tranzyt, peering i IXP](#tranzyt-peering-ixp-i-koszty-połączenia) |
-| **Co trzeba sprawdzić przed restartem przełącznika lub routera?** | Zakres urządzenia, uplinki i zależne usługi, ścieżki zapasowe, kopię konfiguracji, uzgodnione okno, plan testów i sposób cofnięcia. Po restarcie weryfikuje się porty, VLAN-y, routing i usługi — nie tylko to, czy urządzenie odpowiada. [Operacje NOC](#sec-11-4) |
+| Pytanie                                                                            | Odpowiedź do powiedzenia własnymi słowami                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Czym różni się hub od switcha?**                                                 | Hub działa w warstwie fizycznej i powiela sygnał na pozostałe porty. Switch uczy się źródłowych adresów MAC w FDB i przekazuje znany unicast do właściwego portu; nieznany unicast i broadcast zalewa w obrębie danego VLAN-u. Switch nie staje się przez to dosłownie hubem. [Rozdz. 5.1](#sec-5-1)                                                                                                      |
+| **Czy dwa hosty mogą się komunikować bez routera?**                                | Jeśli mają zgodny prefiks i są w tej samej domenie L2, host rozwiązuje adres drugiego urządzenia do MAC przez ARP (IPv4) lub NDP (IPv6) i wysyła ramkę bezpośrednio. Gdy cel jest poza lokalną podsiecią, wysyła pakiet do bramy; potrzebne są trasy także w kierunku powrotnym. [ARP/NDP](#sec-4-4), [routing](#sec-8-2)                                |
+| **Co daje VLAN i jak połączyć dwa VLAN-y?**                                        | VLAN tworzy osobną domenę rozgłoszeniową L2. Port access przypisuje zwykle urządzenie końcowe do jednego VLAN-u, a trunk może przenosić wiele VLAN-ów. Komunikację między VLAN-ami wykonuje router lub przełącznik L3; w typowym projekcie każdemu VLAN-owi przypisuje się własną, niepokrywającą się podsieć. [Rozdz. 5.4](#sec-5-4), [inter-VLAN](#sec-8-1) |
+| **Jak obliczyć sieć z adresu i maski?**                                            | Dla `10.10.10.77/27` maska to `255.255.255.224`; operacja IP AND maska daje `10.10.10.64`. Blok ma 32 adresy: sieć `.64`, hosty `.65–.94`, broadcast `.95`. [CIDR i metoda obliczeń](#sec-6-3), [Diagram 6.3-A](#fig-diagram-6-3-a-podzia-puli-24-na-coraz-mniejsze-prefiksy-cidr)                                                                                                                         |
+| **Czym CIDR różni się od adresowania klasowego?**                                  | Klasy A/B/C miały historyczne granice `/8`, `/16`, `/24`. CIDR pozwala wybrać dowolną długość prefiksu, np. `/27`, dopasować rozmiar do potrzeb i agregować tylko właściwie wyrównane bloki. Współczesny routing działa na prefiksach, nie na sztywnych klasach. [Rozdz. 6.3](#sec-6-3)                                                                                                                    |
+| **Ile adresów mieści IPv6 `/64`?**                                                 | Matematycznie `2⁶⁴` kombinacji adresu interfejsu. To nie znaczy, że każdy dostawca przydziela dokładnie `/64` klientowi: delegowany prefiks może obejmować kilka podsieci `/64`. Na przykład z `/56` można utworzyć 256 podsieci `/64`. Hosty nie muszą używać identyfikatora wyprowadzanego z MAC. [IPv6](#sec-6-5)                                                                                                        |
+| **Jak opisać trasę statyczną?**                                                    | Podaj sieć docelową wraz z prefiksem oraz next hop albo interfejs wyjściowy. Upewnij się, że next hop jest osiągalny i że router po drugiej stronie ma trasę zwrotną. Sama trasa w jednym kierunku nie gwarantuje dwukierunkowej komunikacji. [Rozdz. 8.2](#sec-8-2)                                                                                                                                  |
+| **Czym różnią się metryka, AD i LPM?**                                             | Metryka porównuje trasy wewnątrz danego protokołu, AD (jeśli platforma go używa) wybiera preferowane źródło trasy do tego samego prefiksu, a LPM wybiera w FIB najdłuższy pasujący prefiks dla adresu konkretnego pakietu. To różne etapy. [Diagram 8.2-A](#fig-diagram-8-2-a-od-kandydat-w-routingu-do-przekazania-pakietu), [Diagram 8.2-B](#fig-diagram-8-2-b-lpm-wybiera-najbardziej-szczeg-ow-pasuj-c-tras)                                                 |
+| **Czy RT1 ma bezpośrednią przyległość OSPF z RT5, jeśli trasa biegnie przez RT3?** | Nie przez zwykły routing L3: RT1 może otrzymać trasę przez RT3, ale nie staje się bezpośrednim sąsiadem RT5. Wspólna usługa L2, np. odpowiednio skonfigurowany VPLS, może umożliwić bezpośrednią wymianę Hello, jeśli zgadza się też adresacja, area, timery, uwierzytelnianie i MTU. [Rozdz. 8.3.4](#sec-8-3-4)                                                                                                                    |
+| **Dlaczego poprawny adres IP nie wystarcza, żeby działał ping albo usługa?**       | Sprawdź kolejno: link i VLAN, adres/maskę, ARP/NDP, bramę, trasę w obu kierunkach, ACL/firewall/NAT, a potem ICMP i właściwy port aplikacji. Ping może być blokowany mimo działającej usługi; udany ping nie potwierdza, że DNS ani serwer aplikacyjny odpowiada. [Diagnostyka warstwowa](#sec-12-1), [pytanie z wykładu](#sec-12-2)                        |
+| **Kiedy użyć TCP, a kiedy UDP?**                                                   | TCP daje uporządkowany strumień bajtów, potwierdzenia i retransmisje. UDP przenosi niezależne datagramy bez zapewniania dostarczenia i kolejności przez sam protokół; aplikacja może potrzebować własnych mechanizmów niezawodności. Sprawdź też port i wymagania konkretnej usługi. [Rozdz. 9.1](#sec-9-1)                                                                                                                           |
+| **Co jest potrzebne, aby BGP zestawił sesję?**                                     | Routery muszą mieć osiągalne endpointy IP; konfiguruje się adres sąsiada i oczekiwany ASN drugiej strony, a następnie uzgadnia sesję przez TCP/179. Po stanie `Established` trzeba jeszcze zweryfikować politykę, otrzymane i zaakceptowane trasy oraz eksport. [BGP w praktyce](#sec-8-3-7-1)                                                                                                                   |
+| **Czym różnią się eBGP i iBGP?**                                                   | eBGP wymienia trasy między różnymi AS, iBGP między routerami tego samego AS. Historyczny protokół o nazwie EGP jest czym innym niż eBGP. [Rozdz. 8.3.5](#sec-8-3-5)                                                                                                                                                                                                                                                            |
+| **Co robią LOCAL_PREF, AS_PATH i MED?**                                            | LOCAL_PREF ustala preferowane wyjście wewnątrz własnego AS (zwykle wyższa wartość wygrywa); AS_PATH opisuje przejście przez ASN i pomaga wykrywać pętle; MED może sugerować sąsiedniemu AS punkt wejścia (zwykle niższy jest preferowany). Polityka i implementacja wpływają na porównanie. [Atrybuty BGP](#sec-8-3-6)                                                                                                             |
+| **Czy podłączenie do IXP zapewnia dostęp do całego Internetu?**                    | Nie. IXP daje wspólną infrastrukturę do peeringu; zasięg zależy od sieci, z którymi zestawiono sesje i uzgodniono wymianę tras. Tranzyt IP od dostawcy zapewnia osiągalność dalej zgodnie z umową. [Tranzyt, peering i IXP](#tranzyt-peering-ixp-i-koszty-połączenia)                                                                                                                                                                                            |
+| **Co trzeba sprawdzić przed restartem przełącznika lub routera?**                  | Zakres urządzenia, uplinki i zależne usługi, ścieżki zapasowe, kopię konfiguracji, uzgodnione okno, plan testów i sposób cofnięcia. Po restarcie weryfikuje się porty, VLAN-y, routing i usługi — nie tylko to, czy urządzenie odpowiada. [Operacje NOC](#sec-11-4)                                                                                                                                                                                              |
 
 ### Co wynika z kontekstu kolejnych wykładów
 
@@ -2783,26 +2729,26 @@ Poniższe wnioski są syntezą układu tematów, przykładów i pytań kontrolny
 
 To prognoza na podstawie ostatniego dostępnego nagrania z BGP oraz powtarzającego się zwyczaju sprawdzania poprzednich zajęć. Nie jest zapowiedzią prowadzącego ani pewną listą egzaminacyjną. W transkrypcji komputerowej wypowiedź o egzaminie rozpoznano jako „zestawienie sesji WGP”; kontekst wykładu i pozostałe rozpoznania wskazują, że chodzi o **sesję BGP**, lecz sam skrót w tym jednym miejscu jest błędem ASR.
 
-| Prawdopodobne pytanie na wejściu | Krótka odpowiedź |
-|---|---|
-| **Jakie informacje wpiszesz, by skonfigurować sąsiada eBGP?** | Lokalny ASN, adres IP sąsiada, oczekiwany zdalny ASN, stabilny router ID i reguły importu/eksportu; wcześniej zapewnij łączność IP i dostęp do TCP/179. Konkretna składnia zależy od producenta. |
-| **Co oznaczają LOCAL i REMOTE w ramce konfiguracji?** | LOCAL to adres i ASN routera, na którym pracujesz; REMOTE to adres i ASN peer-a. Na drugim routerze perspektywa LOCAL/REMOTE odwraca się. Router ID nie jest adresem peer-a. |
-| **Czy stan `Established` oznacza, że sieć ma łączność z każdym prefiksem?** | Nie. Oznacza, że sesja protokołu działa. Trasy mogą być odrzucone przez filtry, niewybrane, niezainstalowane w FIB albo nieogłoszone drugiej stronie. |
-| **Jakie trasy przyjmiesz od operatora: pełną tablicę czy default?** | Zależy od potrzeb polityki, liczby łączy, pamięci i mocy routera. Trasa domyślna jest prostsza, full feed daje więcej wyboru ścieżek, a zestaw ograniczony obejmuje tylko uzgodnione prefiksy. |
-| **Co musi chronić polityka importu i eksportu?** | Import powinien dopuścić tylko uzgodnione, poprawne trasy; eksport tylko własne lub umownie dozwolone. Kontroluj prefiksy, długości, ASN/AS_PATH, limity i wyniki RPKI. |
+| Prawdopodobne pytanie na wejściu                                            | Krótka odpowiedź                                                                                                                                                                                 |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Jakie informacje wpiszesz, by skonfigurować sąsiada eBGP?**               | Lokalny ASN, adres IP sąsiada, oczekiwany zdalny ASN, stabilny router ID i reguły importu/eksportu; wcześniej zapewnij łączność IP i dostęp do TCP/179. Konkretna składnia zależy od producenta. |
+| **Co oznaczają LOCAL i REMOTE w ramce konfiguracji?**                       | LOCAL to adres i ASN routera, na którym pracujesz; REMOTE to adres i ASN peer-a. Na drugim routerze perspektywa LOCAL/REMOTE odwraca się. Router ID nie jest adresem peer-a.                     |
+| **Czy stan `Established` oznacza, że sieć ma łączność z każdym prefiksem?** | Nie. Oznacza, że sesja protokołu działa. Trasy mogą być odrzucone przez filtry, niewybrane, niezainstalowane w FIB albo nieogłoszone drugiej stronie.                                            |
+| **Jakie trasy przyjmiesz od operatora: pełną tablicę czy default?**         | Zależy od potrzeb polityki, liczby łączy, pamięci i mocy routera. Trasa domyślna jest prostsza, full feed daje więcej wyboru ścieżek, a zestaw ograniczony obejmuje tylko uzgodnione prefiksy.   |
+| **Co musi chronić polityka importu i eksportu?**                            | Import powinien dopuścić tylko uzgodnione, poprawne trasy; eksport tylko własne lub umownie dozwolone. Kontroluj prefiksy, długości, ASN/AS_PATH, limity i wyniki RPKI.                          |
 
 ### Temat dodatkowy: od wymagań klienta do bezpiecznej sesji BGP
 
 Transkrypcja ostatniego wykładu przechodzi od konfiguracji sąsiada do perspektywy operatora: przed doborem połączenia trzeba dowiedzieć się, czego klient oczekuje. To ważne, bo technicznie działający BGP może nadal realizować złą usługę, jeśli klient potrzebował redundancji, kontroli tras albo IPv6, a otrzymał tylko prostą trasę domyślną.
 
-| Pytanie projektowe | Co trzeba ustalić | Jak wpływa na rozwiązanie |
-|---|---|---|
-| Jakie miejsca i sieci mają być osiągalne? | Lokalizacje, IPv4/IPv6, prefiksy własne i odbierane | Zakres tras, liczba peerów i potrzeba osobnych sesji |
-| Jak klient chce wybierać wyjście? | Jedno łącze czy multihoming, preferowany operator, ruch krytyczny | Default, ograniczony zestaw lub full feed; ewentualnie LOCAL_PREF i polityka |
-| Jaką osiągalność kupuje? | Tranzyt globalny, peering do wybranych sieci czy oba | Sam port IXP nie jest globalnym tranzytem; relacje muszą być zawarte i skonfigurowane |
-| Co klient może ogłaszać? | ASN, przydział prefiksów, uprawnienie do ich ogłoszenia i maksymalne długości | Jawne filtry eksportu, weryfikacja originu, limity i dokumentacja uzgodnień |
-| Jak ma wyglądać odporność? | Niezależni dostawcy, fizycznie różne trasy, zachowanie po awarii | Testy failover, routing zwrotny, monitoring i plan utrzymania |
-| Jakie są ograniczenia operacyjne? | Sprzęt, pamięć, przepustowość, obsługa i budżet | Możliwość obsługi full feed oraz całkowity koszt usługi, nie tylko cena portu |
+| Pytanie projektowe                        | Co trzeba ustalić                                                             | Jak wpływa na rozwiązanie                                                             |
+| ----------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Jakie miejsca i sieci mają być osiągalne? | Lokalizacje, IPv4/IPv6, prefiksy własne i odbierane                           | Zakres tras, liczba peerów i potrzeba osobnych sesji                                  |
+| Jak klient chce wybierać wyjście?         | Jedno łącze czy multihoming, preferowany operator, ruch krytyczny             | Default, ograniczony zestaw lub full feed; ewentualnie LOCAL_PREF i polityka          |
+| Jaką osiągalność kupuje?                  | Tranzyt globalny, peering do wybranych sieci czy oba                          | Sam port IXP nie jest globalnym tranzytem; relacje muszą być zawarte i skonfigurowane |
+| Co klient może ogłaszać?                  | ASN, przydział prefiksów, uprawnienie do ich ogłoszenia i maksymalne długości | Jawne filtry eksportu, weryfikacja originu, limity i dokumentacja uzgodnień           |
+| Jak ma wyglądać odporność?                | Niezależni dostawcy, fizycznie różne trasy, zachowanie po awarii              | Testy failover, routing zwrotny, monitoring i plan utrzymania                         |
+| Jakie są ograniczenia operacyjne?         | Sprzęt, pamięć, przepustowość, obsługa i budżet                               | Możliwość obsługi full feed oraz całkowity koszt usługi, nie tylko cena portu         |
 
 **Diagram 15-A — Od wymagań klienta do sprawdzenia przepływu tras BGP.** <a id="fig-diagram-15-a-od-wymaga-klienta-do-sprawdzenia-przep-ywu-tras-bgp"></a>
 
@@ -2852,7 +2798,7 @@ flowchart LR
 
 <a id="fig-diagram-15-b-pi-c-kolejnych-warstw-sprawdzanych-przy-komunikacji-aplikacji"></a> Gdy usługa nie działa, nie przeskakuj od razu do aplikacji: weryfikuj od warstwy fizycznej w górę, a potem sprawdź drogę powrotną. To streszcza wspólną logikę pytań z wykładów o linku, VLAN, adresacji, trasach, DNS i portach.
 
-## 16. Korekty materiałów wejściowych <a id="sec-16"></a>
+## Korekty materiałów wejściowych <a id="sec-16"></a>
 
 Najważniejsze wykryte rozbieżności opisano w osobnym pliku `Technologie_sieciowe_B1-16_KOREKTY.md`. Warto zapamiętać:
 
@@ -2865,37 +2811,35 @@ Najważniejsze wykryte rozbieżności opisano w osobnym pliku `Technologie_sieci
 - W zapisie tablicy z 27.11 H1/H4 mają adresy `192.168.100.10/24` i `192.168.100.11/24`. Poprzedni DOCX podawał `/26`; trasy `/32` na routerach nie zmieniają jednak decyzji tych hostów o ARP dla adresu z ich własnego `/24`.
 - Wzmianka z wykładu o trasie do `192.168.100.11/32` i NAT na tablicy wymaga rozdzielenia: trasa `/32` jest statyczną trasą hostową; `MASQUERADE` w Linuksie należy do tabeli `nat`, łańcucha `POSTROUTING`, a nie do zwykłego `FORWARD` w tabeli `filter`.
 
-
-
-## 17. Źródła i literatura <a id="sec-17"></a>
+## Źródła i literatura <a id="sec-17"></a>
 
 Rozdział gromadzi dokumenty normatywne, rejestry i dokumentację techniczną przywołane w podręczniku. RFC opisują standard lub praktykę protokołu; dokumentacja producenta opisuje konkretną implementację. Linki sprawdzono przy opracowaniu materiału, a dokumenty robocze IETF mogą się zmieniać.
 
 ### Dokumenty IETF i RFC
 
-| Temat | Źródło | Zakres wykorzystania |
-|---|---|---|
-| IPv4, podsieci i sieci prywatne | [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html) | Prywatne zakresy adresów IPv4 |
-| NAT | [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022.html) | Translacja adresów IPv4 |
-| DNS | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034.html), [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html), [RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html) | Architektura, komunikaty oraz wymóg obsługi TCP |
-| DNS i ryzyko otwartej rekurencji | [RFC 5358](https://www.rfc-editor.org/rfc/rfc5358.html) | Ograniczanie nadużyć resolverów rekurencyjnych |
-| Historyczny protokół EGP | [RFC 904](https://www.rfc-editor.org/rfc/rfc904.html) | Odróżnienie EGP od współczesnego eBGP |
-| OSPFv2 | [RFC 2328](https://www.rfc-editor.org/rfc/rfc2328.html) | Stany łącza, obszary, LSA i obliczanie tras |
-| BGP-4 | [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html) | Sesje, komunikaty i wymiana tras BGP |
-| BGP Identifier | [RFC 6286](https://www.rfc-editor.org/rfc/rfc6286.html) | Identyfikator BGP i jego unikalność w AS |
-| Polityka eBGP | [RFC 8212](https://www.rfc-editor.org/rfc/rfc8212.html) | Domyślne zachowanie bez jawnych filtrów importu/eksportu |
-| BGP route leak | [RFC 7908](https://www.rfc-editor.org/rfc/rfc7908.html) | Definicja i klasyfikacja wycieków tras |
-| Role BGP i OTC | [RFC 9234](https://www.rfc-editor.org/rfc/rfc9234.html) | Mechanizmy ograniczania i wykrywania części wycieków tras |
-| RPKI Origin Validation | [RFC 6811](https://www.rfc-editor.org/rfc/rfc6811.html), [RFC 8481](https://www.rfc-editor.org/rfc/rfc8481.html), [RFC 8893](https://www.rfc-editor.org/rfc/rfc8893.html) | Walidacja originu prefiksu i aktualizacje reguł |
-| ASPA | [Profil ASPA w IETF Datatracker](https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/) | Status dokumentu roboczego i model autoryzacji dostawców; status zmienny |
-| DHCP | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html) | Dzierżawa konfiguracji IPv4 |
-| IPv6 i SLAAC | [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html), [RFC 4862](https://www.rfc-editor.org/rfc/rfc4862.html) | IPv6 i autokonfiguracja bezstanowa |
-| ICMP i Neighbor Discovery | [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html), [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html) | Diagnostyka IPv4 oraz rozpoznawanie sąsiadów IPv6 |
-| IGMP | [RFC 3376](https://www.rfc-editor.org/rfc/rfc3376.html) | Zarządzanie członkostwem grup multicast IPv4 |
-| Porty usług | [RFC 6335](https://www.rfc-editor.org/rfc/rfc6335.html) | Rejestracja i zakresy numerów portów |
-| UDP i TCP | [RFC 768](https://www.rfc-editor.org/rfc/rfc768.html), [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html) | Specyfikacje transportu datagramowego i strumieniowego |
-| IPv6 DNS transport | [RFC 7858](https://www.rfc-editor.org/rfc/rfc7858.html), [RFC 9250](https://www.rfc-editor.org/rfc/rfc9250.html) | DNS over TLS i DNS over QUIC |
-| VXLAN | [RFC 7348](https://www.rfc-editor.org/rfc/rfc7348.html) | Enkapsulacja sieci nakładkowej VXLAN |
+| Temat                            | Źródło                                                                                                                                                                    | Zakres wykorzystania                                                     |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| IPv4, podsieci i sieci prywatne  | [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html)                                                                                                                   | Prywatne zakresy adresów IPv4                                            |
+| NAT                              | [RFC 3022](https://www.rfc-editor.org/rfc/rfc3022.html)                                                                                                                   | Translacja adresów IPv4                                                  |
+| DNS                              | [RFC 1034](https://www.rfc-editor.org/rfc/rfc1034.html), [RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html), [RFC 7766](https://www.rfc-editor.org/rfc/rfc7766.html) | Architektura, komunikaty oraz wymóg obsługi TCP                          |
+| DNS i ryzyko otwartej rekurencji | [RFC 5358](https://www.rfc-editor.org/rfc/rfc5358.html)                                                                                                                   | Ograniczanie nadużyć resolverów rekurencyjnych                           |
+| Historyczny protokół EGP         | [RFC 904](https://www.rfc-editor.org/rfc/rfc904.html)                                                                                                                     | Odróżnienie EGP od współczesnego eBGP                                    |
+| OSPFv2                           | [RFC 2328](https://www.rfc-editor.org/rfc/rfc2328.html)                                                                                                                   | Stany łącza, obszary, LSA i obliczanie tras                              |
+| BGP-4                            | [RFC 4271](https://www.rfc-editor.org/rfc/rfc4271.html)                                                                                                                   | Sesje, komunikaty i wymiana tras BGP                                     |
+| BGP Identifier                   | [RFC 6286](https://www.rfc-editor.org/rfc/rfc6286.html)                                                                                                                   | Identyfikator BGP i jego unikalność w AS                                 |
+| Polityka eBGP                    | [RFC 8212](https://www.rfc-editor.org/rfc/rfc8212.html)                                                                                                                   | Domyślne zachowanie bez jawnych filtrów importu/eksportu                 |
+| BGP route leak                   | [RFC 7908](https://www.rfc-editor.org/rfc/rfc7908.html)                                                                                                                   | Definicja i klasyfikacja wycieków tras                                   |
+| Role BGP i OTC                   | [RFC 9234](https://www.rfc-editor.org/rfc/rfc9234.html)                                                                                                                   | Mechanizmy ograniczania i wykrywania części wycieków tras                |
+| RPKI Origin Validation           | [RFC 6811](https://www.rfc-editor.org/rfc/rfc6811.html), [RFC 8481](https://www.rfc-editor.org/rfc/rfc8481.html), [RFC 8893](https://www.rfc-editor.org/rfc/rfc8893.html) | Walidacja originu prefiksu i aktualizacje reguł                          |
+| ASPA                             | [Profil ASPA w IETF Datatracker](https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/)                                                                       | Status dokumentu roboczego i model autoryzacji dostawców; status zmienny |
+| DHCP                             | [RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html)                                                                                                                   | Dzierżawa konfiguracji IPv4                                              |
+| IPv6 i SLAAC                     | [RFC 8200](https://www.rfc-editor.org/rfc/rfc8200.html), [RFC 4862](https://www.rfc-editor.org/rfc/rfc4862.html)                                                          | IPv6 i autokonfiguracja bezstanowa                                       |
+| ICMP i Neighbor Discovery        | [RFC 792](https://www.rfc-editor.org/rfc/rfc792.html), [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861.html)                                                            | Diagnostyka IPv4 oraz rozpoznawanie sąsiadów IPv6                        |
+| IGMP                             | [RFC 3376](https://www.rfc-editor.org/rfc/rfc3376.html)                                                                                                                   | Zarządzanie członkostwem grup multicast IPv4                             |
+| Porty usług                      | [RFC 6335](https://www.rfc-editor.org/rfc/rfc6335.html)                                                                                                                   | Rejestracja i zakresy numerów portów                                     |
+| UDP i TCP                        | [RFC 768](https://www.rfc-editor.org/rfc/rfc768.html), [RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html)                                                            | Specyfikacje transportu datagramowego i strumieniowego                   |
+| IPv6 DNS transport               | [RFC 7858](https://www.rfc-editor.org/rfc/rfc7858.html), [RFC 9250](https://www.rfc-editor.org/rfc/rfc9250.html)                                                          | DNS over TLS i DNS over QUIC                                             |
+| VXLAN                            | [RFC 7348](https://www.rfc-editor.org/rfc/rfc7348.html)                                                                                                                   | Enkapsulacja sieci nakładkowej VXLAN                                     |
 
 ### Rejestry i standardy organizacji
 
