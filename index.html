@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notatki HTML</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f6fa;
+            color: #20232a;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 35px 8%;
+            background: #ffffff;
+            border-bottom: 1px solid #e8e8ed;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #777b86;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 70px auto;
+            padding: 0 25px;
+        }
+
+        .intro {
+            margin-bottom: 35px;
+        }
+
+        .intro h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .intro p {
+            color: #777b86;
+            line-height: 1.6;
+        }
+
+        .notes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .note-card {
+            display: block;
+            padding: 30px;
+            background: white;
+            border: 1px solid #e8e8ed;
+            border-radius: 14px;
+            text-decoration: none;
+            color: inherit;
+            transition: 0.2s ease;
+        }
+
+        .note-card:hover {
+            transform: translateY(-4px);
+            border-color: #8b9cf7;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+        }
+
+        .note-icon {
+            font-size: 32px;
+            margin-bottom: 22px;
+        }
+
+        .note-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .note-card p {
+            color: #777b86;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .arrow {
+            display: inline-block;
+            margin-top: 22px;
+            color: #586be0;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #999da7;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 25px;
+            }
+
+            main {
+                margin: 45px auto;
+            }
+
+            .intro h2 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Notatki HTML</h1>
+        <p>Materiały i notatki do nauki</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Wybierz notatki</h2>
+            <p>
+                Witaj w zbiorze materiałów edukacyjnych.
+                Wybierz poniżej interesujący Cię dział,
+                aby przejść do notatek.
+            </p>
+        </section>
+
+        <section class="notes-container">
+
+            <a href="Technologie_sieciowe_B1-16.html" class="note-card">
+                <div class="note-icon">📚</div>
+
+                <h3>Technologie sieciowe</h3>
+
+                <p>
+                    Notatki dotyczące technologii sieciowych,
+                    zagadnień oraz schematów.
+                </p>
+
+                <span class="arrow">Otwórz notatki →</span>
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Notatki HTML · Materiały edukacyjne
+    </footer>
+
+</body>
+</html>
