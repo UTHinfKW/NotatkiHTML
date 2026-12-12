@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 920" width="1640" height="920" role="img" aria-labelledby="title5 desc5">
+  <title id="title5">Schemat końcowy z tablicy z politykami IMPORT i EXPORT</title>
+  <desc id="desc5">Końcowy schemat sieci z tablicy: AS12–AS18, główny SW, mały SW przy AS12, sieci 12.12.0.0/24 i 13.13.0.0/24 oraz polityki IMPORT i EXPORT po prawej stronie.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .as-box { fill: #e8f2fc; stroke: #0b63ce; stroke-width: 2.4; rx: 8; }
+      .as-text { font-family: "Segoe UI", Arial, sans-serif; font-size: 21px; font-weight: 500; fill: #1d4ed8; text-anchor: middle; dominant-baseline: central; }
+      .sw-box { fill: #fef1e1; stroke: #ea580c; stroke-width: 2.2; rx: 7; }
+      .sw-text { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; font-weight: 500; fill: #c2410c; text-anchor: middle; dominant-baseline: central; }
+      .sw-main-text { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 500; fill: #c2410c; text-anchor: middle; dominant-baseline: central; }
+      .host-box { fill: #f1f8e9; stroke: #3f6212; stroke-width: 2; rx: 4; }
+      .cfg-box { fill: #f4f6f9; stroke: #94a3b8; stroke-width: 1.2; rx: 5; }
+      .cfg-text { font-family: "Segoe UI", Consolas, monospace; font-size: 13.5px; fill: #1e293b; }
+      .link { stroke: #334155; stroke-width: 2.3; fill: none; stroke-linecap: round; }
+      .ip-label { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; fill: #1e293b; }
+      .vlan-label { font-family: "Segoe UI", Arial, sans-serif; font-size: 13.5px; fill: #334155; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1640" height="920" />
+
+  
+  <rect class="cfg-box" x="28" y="210" width="192" height="166" />
+  <text class="cfg-text" x="40" y="234">RT ID: 12.0.0.1</text>
+  <text class="cfg-text" x="40" y="255">LOCAL AS: 12</text>
+  <text class="cfg-text" x="40" y="276">REMOTE AS: 13</text>
+  <text class="cfg-text" x="40" y="297">LOCAL IP: 1.0.0.1</text>
+  <text class="cfg-text" x="40" y="318">REMOTE IP: 1.0.0.2</text>
+  <text class="cfg-text" x="40" y="339">IMPORT FI: IMPORT</text>
+  <text class="cfg-text" x="40" y="360">EXPORT FI: ANNOUNCE</text>
+
+  <rect class="cfg-box" x="28" y="545" width="192" height="128" />
+  <text class="cfg-text" x="40" y="569">RT ID: 13.0.0.1</text>
+  <text class="cfg-text" x="40" y="590">LOCAL AS: 13</text>
+  <text class="cfg-text" x="40" y="611">REMOTE AS: 12</text>
+  <text class="cfg-text" x="40" y="632">LOCAL IP: 1.0.0.2</text>
+  <text class="cfg-text" x="40" y="653">REMOTE IP: 1.0.0.1</text>
+
+  <rect class="cfg-box" x="545" y="42" width="192" height="128" />
+  <text class="cfg-text" x="557" y="66">RT ID: 15.0.0.0</text>
+  <text class="cfg-text" x="557" y="87">LOCAL AS: 15</text>
+  <text class="cfg-text" x="557" y="108">REMOTE AS: 16</text>
+  <text class="cfg-text" x="557" y="129">LOCAL IP: 2.0.0.1</text>
+  <text class="cfg-text" x="557" y="150">REMOTE IP: 2.0.0.2</text>
+
+  <rect class="cfg-box" x="975" y="42" width="192" height="128" />
+  <text class="cfg-text" x="987" y="66">RT ID: 16.0.0.0</text>
+  <text class="cfg-text" x="987" y="87">LOCAL AS: 16</text>
+  <text class="cfg-text" x="987" y="108">REMOTE AS: 15</text>
+  <text class="cfg-text" x="987" y="129">LOCAL IP: 2.0.0.2</text>
+  <text class="cfg-text" x="987" y="150">REMOTE IP: 2.0.0.1</text>
+
+  
+  <rect class="cfg-box" x="1285" y="160" width="325" height="335" />
+  <text class="cfg-text" x="1300" y="186">IMPORT-IPv4-AS13-1</text>
+  <text class="cfg-text" x="1320" y="212">16.0.0.0/24</text>
+  <text class="cfg-text" x="1320" y="234">18.0.0.0/24</text>
+  <text class="cfg-text" x="1320" y="256">17.0.0.0/24</text>
+  <text class="cfg-text" x="1320" y="278">14.0.0.0/24</text>
+  <text class="cfg-text" x="1320" y="300">15.0.0.0/24</text>
+  <text class="cfg-text" x="1300" y="328">LOC PREF 2000</text>
+  <text class="cfg-text" x="1300" y="350">ACCEPT REJECT/DROP ...</text>
+  <text class="cfg-text" x="1300" y="388">EXPORT - ... - AS-13-1</text>
+  <text class="cfg-text" x="1320" y="414">12.0.0.0/24</text>
+  <text class="cfg-text" x="1320" y="436">12.12.0.0/24</text>
+  <text class="cfg-text" x="1300" y="466">PREPEND AS12, AS12 [AS12]</text>
+
+  
+  <line class="link" x1="355" y1="275" x2="435" y2="275" />
+  <line class="link" x1="503" y1="264" x2="548" y2="232" />
+  <line class="link" x1="503" y1="275" x2="548" y2="275" />
+  <line class="link" x1="503" y1="286" x2="548" y2="318" />
+
+  <line class="link" x1="330" y1="325" x2="485" y2="465" />
+  <line class="link" x1="355" y1="595" x2="485" y2="515" />
+  <line class="link" x1="585" y1="455" x2="695" y2="315" />
+  <line class="link" x1="585" y1="520" x2="730" y2="665" />
+  <line class="link" x1="820" y1="275" x2="925" y2="275" />
+  <line class="link" x1="850" y1="685" x2="975" y2="685" />
+  <line class="link" x1="1050" y1="315" x2="1145" y2="455" />
+  <line class="link" x1="1095" y1="665" x2="1145" y2="535" />
+
+  
+  <rect class="as-box" x="235" y="225" width="120" height="100" />
+  <text class="as-text" x="295" y="275">AS12</text>
+
+  <rect class="sw-box" x="435" y="248" width="68" height="54" />
+  <text class="sw-text" x="469" y="275">SW</text>
+  <rect class="host-box" x="548" y="218" width="26" height="24" />
+  <rect class="host-box" x="548" y="263" width="26" height="24" />
+  <rect class="host-box" x="548" y="308" width="26" height="24" />
+
+  <rect class="as-box" x="235" y="555" width="120" height="100" />
+  <text class="as-text" x="295" y="605">AS13</text>
+
+  <rect class="sw-box" x="485" y="438" width="100" height="100" />
+  <text class="sw-main-text" x="535" y="488">SW</text>
+
+  <rect class="as-box" x="695" y="225" width="125" height="100" />
+  <text class="as-text" x="757" y="275">AS15</text>
+
+  <rect class="as-box" x="925" y="225" width="125" height="100" />
+  <text class="as-text" x="987" y="275">AS16</text>
+
+  <rect class="as-box" x="730" y="635" width="120" height="100" />
+  <text class="as-text" x="790" y="685">AS14</text>
+
+  <rect class="as-box" x="975" y="635" width="120" height="100" />
+  <text class="as-text" x="1035" y="685">AS17</text>
+
+  <rect class="as-box" x="1135" y="438" width="120" height="100" />
+  <text class="as-text" x="1195" y="488">AS18</text>
+
+  
+  <text class="ip-label" x="295" y="186" text-anchor="middle">12.12.0.0/24</text>
+  <text class="ip-label" x="295" y="210" text-anchor="middle">12.0.0.0/24</text>
+
+  <text class="vlan-label" x="396" y="264" text-anchor="middle">V100</text>
+  <text class="vlan-label" x="446" y="482">V100</text>
+  <text class="ip-label" x="345" y="388">1.0.0.1/30</text>
+  <text class="ip-label" x="295" y="540" text-anchor="middle">1.0.0.2/30</text>
+
+  <text class="ip-label" x="295" y="682" text-anchor="middle">13.0.0.0/24</text>
+  <text class="ip-label" x="295" y="706" text-anchor="middle">13.13.0.0/24</text>
+
+  <text class="ip-label" x="757" y="210" text-anchor="middle">15.0.0.0/24</text>
+  <text class="ip-label" x="785" y="355">2.0.0.1/30</text>
+
+  <text class="ip-label" x="987" y="210" text-anchor="middle">16.0.0.0/24</text>
+  <text class="ip-label" x="945" y="355">2.0.0.2/30</text>
+</svg>
