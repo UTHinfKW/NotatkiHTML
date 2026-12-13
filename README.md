@@ -1,9 +1,6 @@
 # Notatki HTML
 
-Repozytorium zawierające notatki i materiały edukacyjne z zakresu technologii sieciowych.
+Zbiór notatek HTML do nauki wybranych przedmiotów. Notatki są dostępne na [stronie WWW](TUTAJ_WSTAW_LINK_DO_STRONY_WWW), a strona główna `index.html` pozwala szybko przejść do poszczególnych materiałów.
 
-Materiały obejmują zagadnienia teoretyczne oraz schematy pomocne w nauce i utrwalaniu wiedzy.
-
-Strona została przygotowana w oparciu o HTML i CSS oraz udostępniona za pomocą GitHub Pages.
-
-**Dostęp do notatek:** https://uthinfkw.github.io/NotatkiHTML/
+* Technologie sieciowe
+* CMAiPS
