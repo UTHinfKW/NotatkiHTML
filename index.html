@@ -63,7 +63,8 @@
         }
 
         .note-card {
-            display: block;
+            display: flex;
+            flex-direction: column;
             padding: 30px;
             background: white;
             border: 1px solid #e8e8ed;
@@ -93,6 +94,7 @@
             color: #777b86;
             font-size: 14px;
             line-height: 1.6;
+            flex-grow: 1;
         }
 
         .arrow {
@@ -150,35 +152,46 @@
             <p>
                 Witaj w zbiorze materiałów edukacyjnych.
                 Wybierz poniżej interesujący Cię dział,
-                aby przejść do notatek.
+                aby przejść do opracowań.
             </p>
         </section>
 
         <section class="notes-container">
 
             <a href="Technologie_sieciowe_B1-16.html" class="note-card">
-                <div class="note-icon">📚</div>
+                <div class="note-icon">🌐</div>
 
                 <h3>Technologie sieciowe</h3>
 
                 <p>
-                    Notatki dotyczące technologii sieciowych,
-                    zagadnień oraz schematów.
+                    Od fizycznego kabla po warstwy modeli – sprawdź, jak dane naprawdę znajdują drogę w sieci.
                 </p>
 
                 <span class="arrow">Otwórz notatki →</span>
             </a>
 
             <a href="Notatki_CMAiPS.html" class="note-card">
-                <div class="note-icon">📝</div>
+                <div class="note-icon">⚙️</div>
 
                 <h3>Notatki CMAiPS</h3>
 
                 <p>
-                    Materiały i notatki z zakresu CMAiPS.
+                    Zrozum architekturę, algorytmy i logikę stojącą za działaniem systemów.
                 </p>
 
                 <span class="arrow">Otwórz notatki →</span>
+            </a>
+
+            <a href="linki.html" class="note-card">
+                <div class="note-icon">🔗</div>
+
+                <h3>Zasoby wspólne</h3>
+
+                <p>
+                    Niezbędnik każdego przedmiotu – najważniejsze pliki, narzędzia i odnośniki w jednym miejscu.
+                </p>
+
+                <span class="arrow">Przejdź do linków →</span>
             </a>
 
         </section>
