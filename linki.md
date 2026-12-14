@@ -2,11 +2,9 @@
 
 Ale najpierw najważniejsze...
 
-<img src="./kotek.svg" title="" alt="Ładny Kotek" data-align="center" />
+<img title="" src="./kotek.svg" alt="Ładny Kotek" data-align="center" />
 
 Noiz 😎
-
-
 
 ## Bałagan — czyli, wszytko co mogę dać 😏
 
@@ -31,5 +29,3 @@ Noiz 😎
 - Wykłady z `Cyberbezpieczeństwo`: [Cyber/Wyk](https://mega.nz/folder/eWxFwC4I#Xv0ymbHV5rtuSX5jhC8FTA)
 
 - Wykłady z `CMAiPS`: [CMAiPS/Wyk](https://mega.nz/folder/bTIhCDyQ#N06UBozyg-hPrYqc9ub8-g)
-
-
