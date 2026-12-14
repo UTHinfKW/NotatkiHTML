@@ -2,7 +2,7 @@
 
 Ale najpierw najważniejsze...
 
-<img title="" src="./kotek.svg" alt="Ładny Kotek" data-align="center" />
+<img title="" src="kotek.svg" alt="Ładny Kotek" data-align="center" />
 
 Noiz 😎
 
