@@ -29,3 +29,13 @@ Noiz 😎
 - Wykłady z `Cyberbezpieczeństwo`: [Cyber/Wyk](https://mega.nz/folder/eWxFwC4I#Xv0ymbHV5rtuSX5jhC8FTA)
 
 - Wykłady z `CMAiPS`: [CMAiPS/Wyk](https://mega.nz/folder/bTIhCDyQ#N06UBozyg-hPrYqc9ub8-g)
+
+- Kopia tego  repo: [NotatkiHTML](https://mega.nz/folder/2a5wBSya#NDP-P1Z3GEVOEFcut1bKOQ)
+
+- AI generate Koty: [kot](https://mega.nz/folder/uDwjxDTS#XQLLsRuHYLr1Ur-ReOitsQ)
+
+- `Aplikacje mobilne`: [APK](https://mega.nz/folder/6S431DhC#bSbcP3CDLnQ-Vzr0l25NlQ)
+
+- Katalog z duplikatem plików od `Aplikacji mobilnych`na potrzeby generowania notatek AI: [mobilkiNote](https://mega.nz/folder/jXBHhZJT#ULvj3ZIR3-ch_lQHo7kOlA)
+
+  
