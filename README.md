@@ -5,3 +5,4 @@ Zbiór notatek HTML do nauki wybranych przedmiotów. Notatki są dostępne na [s
 * Technologie sieciowe
 * CMAiPS
 * Cyberbezpieczeństwo
+* Aplikacje mobilne
