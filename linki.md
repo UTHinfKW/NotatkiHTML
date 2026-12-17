@@ -6,6 +6,18 @@ Ale najpierw najważniejsze...
 
 Noiz 😎
 
+## Ważnie linki 🧐
+
+Tu są linki ważniejsze (z tej dolniej listy):
+
+- Archiwum od `starszych roczników`: [Starsze roczniki.zip](https://mega.nz/file/J2Y0WQqT#lqOn2TiMMhePuna7p_9Fx-6yfsEizXQ3sTV7iMGW_cA)
+
+- Katalog roboczy dla transkrypcji (w `Project` są surowe nagrania z pc i tel): [Audacity4](https://mega.nz/folder/iHpQEKTD#qGK5OscEQMS0XQ8S5IjqLA)
+
+- Wykłady z `CMAiPS`: [CMAiPS/Wyk](https://mega.nz/folder/bTIhCDyQ#N06UBozyg-hPrYqc9ub8-g)
+
+- Wszystkie notatki z labów i wykładów dla `Technologi siecowych`: [TechSiec](https://mega.nz/folder/7TYiET5B#UrLNj1q1JitFIK7YJ2Behw)
+
 ## Bałagan — czyli, wszytko co mogę dać 😏
 
 - Katalog roboczy dla transkrypcji (w `Project` są surowe nagrania z pc i tel): [Audacity4](https://mega.nz/folder/iHpQEKTD#qGK5OscEQMS0XQ8S5IjqLA)
@@ -37,5 +49,27 @@ Noiz 😎
 - `Aplikacje mobilne`: [APK](https://mega.nz/folder/6S431DhC#bSbcP3CDLnQ-Vzr0l25NlQ)
 
 - Katalog z duplikatem plików od `Aplikacji mobilnych`na potrzeby generowania notatek AI: [mobilkiNote](https://mega.nz/folder/jXBHhZJT#ULvj3ZIR3-ch_lQHo7kOlA)
+
+- Katalog z fragmentem mojej nauki od `Matematyka dyskretna`: [cMD](https://mega.nz/folder/lR1FkbDD#lFzIDkFo5_beRD2r8O_ZVQ)
+
+- Notatki `Matematyka Dyskretna`: [MD](https://mega.nz/folder/kI0CHaID#CWeuoRbkdXF81ICmx2Hz2Q)
+
+- Notatki `Języki i Paradygmaty Programowania`: [JiPP](https://mega.nz/folder/BBEhCR4T#v_I9kcetNtlSUoLciAmOEA)
+
+- Notatki z `Projektowania fukcjonalnych stron internetowych`: [PFSI](https://mega.nz/folder/VFElDTBC#Hd_IWxelsR6N7CMGwJmT-A)
+
+- Wszystkie moje notatki z `3 semestru`: [3sem](https://mega.nz/folder/4csVFZpS#T672dAla-QV3qN0Uq2CBJQ)
+
+- Angielski: [ang](https://mega.nz/folder/5Ec2nSzI#y-pe3yHfW2T3_WtZdaI96A)
+
+- Notatki `Aplikacje frontendowe`: [aplikacje frontedowe](https://mega.nz/folder/NAkU0YhD#iha6QCi9ODlBjIycRYCV1g)
+
+- Notatki `bazy danych`: [bazy danych](https://mega.nz/folder/FB9l0QRS#Q1kpC2LpO1Ynm_XZEUfCpw)
+
+- `grafika komputerowa`: [grafika komputerowa](https://mega.nz/folder/MEd13CoS#DcDqJ5-aQAZdbK87CGb_zQ)
+
+- `metody numeryczne`: [metody numeryczne](https://mega.nz/folder/sM0nkKqQ#m4DzWXWnN62Mc8nDAXvIzQ)
+
+- `mat dyskretnia` - powtarzanie przedmiotu: [mat dyskretnia](https://mega.nz/folder/AUM1zDCQ#MO_K9_JUdVnAqkLN6wKEgw)
 
 - Archiwum od `starszych roczników`: [Starsze roczniki.zip](https://mega.nz/file/J2Y0WQqT#lqOn2TiMMhePuna7p_9Fx-6yfsEizXQ3sTV7iMGW_cA)
