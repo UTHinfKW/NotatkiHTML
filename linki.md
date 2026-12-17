@@ -38,4 +38,4 @@ Noiz 😎
 
 - Katalog z duplikatem plików od `Aplikacji mobilnych`na potrzeby generowania notatek AI: [mobilkiNote](https://mega.nz/folder/jXBHhZJT#ULvj3ZIR3-ch_lQHo7kOlA)
 
-  
+- Archiwum od `starszych roczników`: [Starsze roczniki.zip](https://mega.nz/file/J2Y0WQqT#lqOn2TiMMhePuna7p_9Fx-6yfsEizXQ3sTV7iMGW_cA)
