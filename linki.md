@@ -18,6 +18,8 @@ Tu są linki ważniejsze (z tej dolniej listy):
 
 - Wszystkie notatki z labów i wykładów dla `Technologi siecowych`: [TechSiec](https://mega.nz/folder/7TYiET5B#UrLNj1q1JitFIK7YJ2Behw)
 
+- Link do biblioteki naukowej `z-lib`: [pl.z-lib.sk](https://pl.z-lib.sk/)
+
 ## Bałagan — czyli, wszytko co mogę dać 😏
 
 - Katalog roboczy dla transkrypcji (w `Project` są surowe nagrania z pc i tel): [Audacity4](https://mega.nz/folder/iHpQEKTD#qGK5OscEQMS0XQ8S5IjqLA)
@@ -73,3 +75,5 @@ Tu są linki ważniejsze (z tej dolniej listy):
 - `mat dyskretnia` - powtarzanie przedmiotu: [mat dyskretnia](https://mega.nz/folder/AUM1zDCQ#MO_K9_JUdVnAqkLN6wKEgw)
 
 - Archiwum od `starszych roczników`: [Starsze roczniki.zip](https://mega.nz/file/J2Y0WQqT#lqOn2TiMMhePuna7p_9Fx-6yfsEizXQ3sTV7iMGW_cA)
+
+- Link do biblioteki naukowej `z-lib`: [pl.z-lib.sk](https://pl.z-lib.sk/)
